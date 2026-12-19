@@ -1,0 +1,107 @@
+{
+  "created_utc": "2026-11-12T14:22:27+00:00",
+  "git_commit": "0ae527417c441d5e58a50f46cb681bd5b4f8e9fc",
+  "seed": 20261111,
+  "prereg": "docs/handoff_fable/PRERREGISTRO_TECHO.md",
+  "prereg_sha256": "962a58cb8070bcaf1ba7141796dbe8c37dad22897671f985bc05bc3ec4e28e51",
+  "prereg_approved_sha256": "aa3737ce7cbe0fda79085deedf82f4bdaa8ab0feb50fcb7aacd34a9d8a9dd9a9",
+  "cohort_sha256": "38f5dbaf9cfeb951e23ca2af4f326514aba068ed6f16acd8b166d37264c5adf9",
+  "code_hashes": {
+    "src/memebot/__init__.py": "07e5ccfa4a2abe79eb0c4bfc1bf45433c25fdad72af91ecbdb92f38a6c6a535d",
+    "src/memebot/chain/__init__.py": "8828cddf8312700cabb3aefeb46d4607fac6d608d11bb2608b986671f67d7f04",
+    "src/memebot/chain/codec.py": "3d8b4974da25de1938ad353571733369ddb03c3fabbb0a773bd9ec361b01e851",
+    "src/memebot/chain/pumpswap.py": "f0a9183f68556d639998364cce2ccb0cf4b55e0d70412593124bb7ca25cb8985",
+    "src/memebot/chain/rpc.py": "daa9edc56157f346a9a7e2f7127beac6a5d8abded8ca6b0c57511d378c90b874",
+    "src/memebot/collect/__init__.py": "01011c5b8b2eb174314329887156b3ed43f7d7f32dd2525c75b0b7293540a07d",
+    "src/memebot/collect/dexscreener_signals.py": "7b703cd0b31e722f7fe0dce70c84bbc6c9955bb73e61adcd1377809306c5852f",
+    "src/memebot/config.py": "0b4c949fd4fc2a0e27fe966d429d93cca6a9aaf47a981e03fd2d3c8e4135a9d5",
+    "src/memebot/execution/__init__.py": "b87d124b03d645f9f2ac4fc5c3cb0e5030d85f1d3d5dfaa60e2486a594808cf1",
+    "src/memebot/execution/amm.py": "e887fc947aee3acfeba01ebe1e4028240e519dcb06fe25e7d1afa965e33bac75",
+    "src/memebot/execution/costs.py": "14137b3e95b2c74b32c1fdefae9f9c18c2a3e066454fe622e41cf9a9392df798",
+    "src/memebot/execution/fees.py": "b6529c66f9ece296bf52a9ebc4292161392d20d536bb8fd06674b8456adea76d",
+    "src/memebot/execution/orders.py": "4307b63fc69cc95d7e937730d76b085a5590e7ebf833fb50cc8d05b2aa6df9f4",
+    "src/memebot/execution/sizing.py": "c1ed070ab14bf9d646e9bf864ddfa02e0c82ba4118079d2c180b06293bdf8cfe",
+    "src/memebot/frozen.py": "903795cb1f2c8afac1b40059c177e93a36b30be0d1bd006a9ba81d0f710aea52",
+    "src/memebot/logging_setup.py": "f0df6dd3a308df6eb92f517698c956a181c28a02a0094c2d974350251eb57ee7",
+    "src/memebot/study/__init__.py": "996200b43e455bc56e0c9ba960d0dad4c8c2a728ff73e71f0b0274c56e9d2a86",
+    "src/memebot/study/analysis/__init__.py": "b8e880357997621893a1414bc5ff831ec0f3c5c067e3ca58a1d6fe9911462e4d",
+    "src/memebot/study/analysis/__main__.py": "b3d5aa5dc96ecac2f444291148516a29d7be0cfeb80d614f41aece8e328ebaf6",
+    "src/memebot/study/analysis/descriptive.py": "73dbe6ff10f5213b16e9dd47faf0986fed356e75ab627efa7f6c599016b5650f",
+    "src/memebot/study/analysis/h1.py": "a37735e4d0844b3256a0429f4c69cfd161e51d3d86d825b7940ced2525cb3868",
+    "src/memebot/study/analysis/h2.py": "deff61bfa3db1fc112b7d43611eb9a4d8d6b6130edbb8f9c65080360ba116802",
+    "src/memebot/study/analysis/report.py": "002b63ff7aff4f8ffedf1ee201a8867618497270ca95a0c71b16395c9d34ce98",
+    "src/memebot/study/analysis/sale.py": "9b99e0a689cf1d13f2aaf926c98cfca534302e9a4eaa62303747a5d09c1dcce8",
+    "src/memebot/study/analysis/stages.py": "da967fecbe4887893f1c37fdaa9644669f6a4c5136bfa8362a8e1d04aef22296",
+    "src/memebot/study/analysis/stats.py": "96a9b0c85b1af47381d77a70c50f671f6c4b3873ae7b3cb801eb8cb86453862f",
+    "src/memebot/study/candles.py": "c920c058ed1040c419313642d04bfbabb4643cba10c63ed08cee3f52aa6095a4",
+    "src/memebot/study/classify.py": "2934b4eb62a9973e71bb1667305afd6636cca0980f2ffbf534926847f486c8d2",
+    "src/memebot/study/cohort.py": "cc6db358da56fec92a3ed22bd9b873eb4ea6b3e87b513ebc387d4adb833c9759",
+    "src/memebot/study/paths.py": "2e9e2f738b8a7a3279ff83a4e64c5354aea1a84533ebc89658a72d466c05d297",
+    "src/memebot/study/swaps.py": "ea5f3bcf1491577daaf0522aa0c89180203aac45c11615cb13c2579afb36a09c",
+    "src/memebot/trials.py": "1bb7f96dac97f0605fd8968840fbe803f4c65f2400c5f55517b65cd1ffd80220",
+    "config/pumpswap_fee_schedule.json": "151ae15eecafdb72bdcf778825e9fc53a0bd1bb2147bd0801893c471164c86b3"
+  },
+  "trials": {
+    "puerta_a_h1_confirmacion": "284580e418e9fcc27b64efb1fb25b55c15e14b9cdb922a95a881501b57d6e9bb",
+    "puerta_a_h2a_suelo_quieto": "49a2161238318bacd6062464f5e4a7ff17c134af439c9a6a55726f151e76a9b3",
+    "puerta_a_h2b_reanimacion": "04e98dbc7215a1319dc65a22c37afb7c29ddb3e013d2ab9ff5b5723f55e7b0c4"
+  },
+  "parameters": {
+    "h1_size_lamports": 250000000,
+    "h2_size_lamports": 66000000,
+    "discovery_weeks": [
+      "2026-W22",
+      "2026-W23",
+      "2026-W24",
+      "2026-W25",
+      "2026-W26",
+      "2026-W27",
+      "2026-W28",
+      "2026-W29",
+      "2026-W30",
+      "2026-W31",
+      "2026-W32",
+      "2026-W33",
+      "2026-W34",
+      "2026-W35"
+    ],
+    "confirmation_weeks": [
+      "2026-W36",
+      "2026-W37",
+      "2026-W38",
+      "2026-W39",
+      "2026-W40",
+      "2026-W41",
+      "2026-W42",
+      "2026-W43",
+      "2026-W44"
+    ],
+    "ages_min": [
+      2,
+      5,
+      15,
+      60
+    ],
+    "horizons_min": [
+      5,
+      30,
+      60
+    ],
+    "rules": [
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5",
+      "R6"
+    ],
+    "bootstrap_resamples": 2000
+  },
+  "data_counts": {
+    "cohort": 2,
+    "swaps": 1152,
+    "candles": 4600
+  },
+  "note": "Subset of freeze.json without the list of frozen data files and the local data directory. git_commit refers to the private working repository; prereg_sha256 refers to the original Spanish pre-registration, translated in docs/preregistration.md."
+}

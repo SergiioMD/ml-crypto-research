@@ -1,0 +1,23 @@
+{
+  "model_sha256": "24710851c3ad6183178e61a0db95887512e35b1e1591e238ef6380e105aaf1d2",
+  "selected": "dip_288_value_context_15",
+  "evaluation": "2026 Jan-Sep already inspected in prior research; chronological diagnostic, NOT an independent test",
+  "refit": false,
+  "new_parameter_search": false,
+  "threshold": 15.0,
+  "costs": {
+    "fee": 0.001,
+    "slippage": 0.0001,
+    "half_spread": 5e-05
+  },
+  "wallet_capitals": [
+    100,
+    200
+  ],
+  "wallet_fractions": [
+    0.1,
+    0.5,
+    1.0
+  ],
+  "absolute_drawdown_request": 45
+}

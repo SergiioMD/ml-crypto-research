@@ -1,0 +1,29 @@
+{
+  "rows": 66,
+  "tokens": 22,
+  "horizon_minutes": 60,
+  "label_status": {
+    "pending_or_unobserved": 66
+  },
+  "ready_for_profitability_claim": false,
+  "note": "Forward price marks exclude fees, price impact, MEV and exitability. Missing quotes are censored, not dropped as losses or replaced by later surviving quotes.",
+  "source_contract": {
+    "discovery": "Latest public Solana profiles, biased sample; not all minted tokens or an exhaustive rug-pull dataset",
+    "membership": "Retain all admitted tokens and their first selected pool; missing is explicit, never a zero return",
+    "pool_choice": "Largest reported base-token liquidity at first successful observation; never switch retrospectively",
+    "publication": "Features available at local response reception; provider event freshness is unknown",
+    "max_tokens": 60,
+    "trading": false,
+    "credentials": false,
+    "profit_estimates": false,
+    "limitations": [
+      "No historical reconstruction from current popularity",
+      "No holder concentration or authority verification",
+      "Reported activity can include wash trading; tx count is not signed dollar flow",
+      "No executable swap quotes, network/priority fees, MEV, transfer taxes or exitability checks"
+    ]
+  },
+  "source_rows": 72,
+  "source_tokens": 24,
+  "excluded_entry_observations_without_valid_price": 6
+}

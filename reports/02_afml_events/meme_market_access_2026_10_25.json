@@ -1,0 +1,2264 @@
+{
+  "captured_at": "2026-10-25T17:17:33.444119+00:00",
+  "spot": {
+    "DOGEUSDT": {
+      "exchange_info": {
+        "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=DOGEUSDT",
+        "request_ms": 1792948653444,
+        "received_ms": 1792948654521,
+        "data": {
+          "timezone": "UTC",
+          "serverTime": 1792948651116,
+          "rateLimits": [
+            {
+              "rateLimitType": "REQUEST_WEIGHT",
+              "interval": "MINUTE",
+              "intervalNum": 1,
+              "limit": 6000
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "SECOND",
+              "intervalNum": 10,
+              "limit": 100
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "DAY",
+              "intervalNum": 1,
+              "limit": 200000
+            },
+            {
+              "rateLimitType": "RAW_REQUESTS",
+              "interval": "MINUTE",
+              "intervalNum": 5,
+              "limit": 300000
+            }
+          ],
+          "exchangeFilters": [],
+          "symbols": [
+            {
+              "symbol": "DOGEUSDT",
+              "status": "TRADING",
+              "baseAsset": "DOGE",
+              "baseAssetPrecision": 8,
+              "quoteAsset": "USDT",
+              "quotePrecision": 8,
+              "quoteAssetPrecision": 8,
+              "baseCommissionPrecision": 8,
+              "quoteCommissionPrecision": 8,
+              "orderTypes": [
+                "LIMIT",
+                "LIMIT_MAKER",
+                "MARKET",
+                "STOP_LOSS",
+                "STOP_LOSS_LIMIT",
+                "TAKE_PROFIT",
+                "TAKE_PROFIT_LIMIT"
+              ],
+              "icebergAllowed": true,
+              "ocoAllowed": true,
+              "otoAllowed": true,
+              "opoAllowed": true,
+              "quoteOrderQtyMarketAllowed": true,
+              "allowTrailingStop": true,
+              "cancelReplaceAllowed": true,
+              "amendAllowed": true,
+              "pegInstructionsAllowed": true,
+              "isSpotTradingAllowed": true,
+              "isMarginTradingAllowed": true,
+              "filters": [
+                {
+                  "filterType": "PRICE_FILTER",
+                  "minPrice": "0.00001000",
+                  "maxPrice": "1000.00000000",
+                  "tickSize": "0.00001000"
+                },
+                {
+                  "filterType": "LOT_SIZE",
+                  "minQty": "1.00000000",
+                  "maxQty": "9000000.00000000",
+                  "stepSize": "1.00000000"
+                },
+                {
+                  "filterType": "ICEBERG_PARTS",
+                  "limit": 100
+                },
+                {
+                  "filterType": "MARKET_LOT_SIZE",
+                  "minQty": "0.00000000",
+                  "maxQty": "24537770.15416666",
+                  "stepSize": "0.00000000"
+                },
+                {
+                  "filterType": "TRAILING_DELTA",
+                  "minTrailingAboveDelta": 10,
+                  "maxTrailingAboveDelta": 2000,
+                  "minTrailingBelowDelta": 10,
+                  "maxTrailingBelowDelta": 2000
+                },
+                {
+                  "filterType": "PERCENT_PRICE_BY_SIDE",
+                  "bidMultiplierUp": "1.2",
+                  "bidMultiplierDown": "0.5",
+                  "askMultiplierUp": "2",
+                  "askMultiplierDown": "0.8",
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "NOTIONAL",
+                  "minNotional": "1.00000000",
+                  "applyMinToMarket": true,
+                  "maxNotional": "9000000.00000000",
+                  "applyMaxToMarket": false,
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDERS",
+                  "maxNumOrders": 200
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_LISTS",
+                  "maxNumOrderLists": 20
+                },
+                {
+                  "filterType": "MAX_NUM_ALGO_ORDERS",
+                  "maxNumAlgoOrders": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_AMENDS",
+                  "maxNumOrderAmends": 10
+                }
+              ],
+              "permissions": [],
+              "permissionSets": [
+                [
+                  "SPOT",
+                  "MARGIN",
+                  "TRD_GRP_004",
+                  "TRD_GRP_005",
+                  "TRD_GRP_006",
+                  "TRD_GRP_015",
+                  "TRD_GRP_016",
+                  "TRD_GRP_017",
+                  "TRD_GRP_018",
+                  "TRD_GRP_019",
+                  "TRD_GRP_020",
+                  "TRD_GRP_021",
+                  "TRD_GRP_022",
+                  "TRD_GRP_023",
+                  "TRD_GRP_024",
+                  "TRD_GRP_025",
+                  "TRD_GRP_049",
+                  "TRD_GRP_050",
+                  "TRD_GRP_051",
+                  "TRD_GRP_052",
+                  "TRD_GRP_053",
+                  "TRD_GRP_054",
+                  "TRD_GRP_055",
+                  "TRD_GRP_056",
+                  "TRD_GRP_057",
+                  "TRD_GRP_058",
+                  "TRD_GRP_059",
+                  "TRD_GRP_060",
+                  "TRD_GRP_061",
+                  "TRD_GRP_062",
+                  "TRD_GRP_063",
+                  "TRD_GRP_064",
+                  "TRD_GRP_065",
+                  "TRD_GRP_066",
+                  "TRD_GRP_067",
+                  "TRD_GRP_068",
+                  "TRD_GRP_069",
+                  "TRD_GRP_070",
+                  "TRD_GRP_071",
+                  "TRD_GRP_072",
+                  "TRD_GRP_073",
+                  "TRD_GRP_074",
+                  "TRD_GRP_075",
+                  "TRD_GRP_076",
+                  "TRD_GRP_077",
+                  "TRD_GRP_078",
+                  "TRD_GRP_079",
+                  "TRD_GRP_080",
+                  "TRD_GRP_081",
+                  "TRD_GRP_082",
+                  "TRD_GRP_083",
+                  "TRD_GRP_084",
+                  "TRD_GRP_085",
+                  "TRD_GRP_086",
+                  "TRD_GRP_087",
+                  "TRD_GRP_088",
+                  "TRD_GRP_089",
+                  "TRD_GRP_090",
+                  "TRD_GRP_091",
+                  "TRD_GRP_092",
+                  "TRD_GRP_093",
+                  "TRD_GRP_094",
+                  "TRD_GRP_095",
+                  "TRD_GRP_096",
+                  "TRD_GRP_097",
+                  "TRD_GRP_098",
+                  "TRD_GRP_099",
+                  "TRD_GRP_100",
+                  "TRD_GRP_101",
+                  "TRD_GRP_102",
+                  "TRD_GRP_103",
+                  "TRD_GRP_104",
+                  "TRD_GRP_105",
+                  "TRD_GRP_106",
+                  "TRD_GRP_107",
+                  "TRD_GRP_108",
+                  "TRD_GRP_109",
+                  "TRD_GRP_110",
+                  "TRD_GRP_111",
+                  "TRD_GRP_112",
+                  "TRD_GRP_113",
+                  "TRD_GRP_114",
+                  "TRD_GRP_115",
+                  "TRD_GRP_116",
+                  "TRD_GRP_117",
+                  "TRD_GRP_118",
+                  "TRD_GRP_119",
+                  "TRD_GRP_120",
+                  "TRD_GRP_121",
+                  "TRD_GRP_122",
+                  "TRD_GRP_123",
+                  "TRD_GRP_124",
+                  "TRD_GRP_125",
+                  "TRD_GRP_126",
+                  "TRD_GRP_127",
+                  "TRD_GRP_128",
+                  "TRD_GRP_129",
+                  "TRD_GRP_130",
+                  "TRD_GRP_131",
+                  "TRD_GRP_132",
+                  "TRD_GRP_133",
+                  "TRD_GRP_134",
+                  "TRD_GRP_135",
+                  "TRD_GRP_136",
+                  "TRD_GRP_137",
+                  "TRD_GRP_138",
+                  "TRD_GRP_139",
+                  "TRD_GRP_140",
+                  "TRD_GRP_141",
+                  "TRD_GRP_142",
+                  "TRD_GRP_143",
+                  "TRD_GRP_144",
+                  "TRD_GRP_145",
+                  "TRD_GRP_146",
+                  "TRD_GRP_147",
+                  "TRD_GRP_148",
+                  "TRD_GRP_149",
+                  "TRD_GRP_150",
+                  "TRD_GRP_151",
+                  "TRD_GRP_152",
+                  "TRD_GRP_153",
+                  "TRD_GRP_154",
+                  "TRD_GRP_155",
+                  "TRD_GRP_156",
+                  "TRD_GRP_157",
+                  "TRD_GRP_158",
+                  "TRD_GRP_159",
+                  "TRD_GRP_160",
+                  "TRD_GRP_161",
+                  "TRD_GRP_162",
+                  "TRD_GRP_163",
+                  "TRD_GRP_164",
+                  "TRD_GRP_165",
+                  "TRD_GRP_166",
+                  "TRD_GRP_167",
+                  "TRD_GRP_168",
+                  "TRD_GRP_169",
+                  "TRD_GRP_170",
+                  "TRD_GRP_171",
+                  "TRD_GRP_172",
+                  "TRD_GRP_173",
+                  "TRD_GRP_174",
+                  "TRD_GRP_175",
+                  "TRD_GRP_176",
+                  "TRD_GRP_177",
+                  "TRD_GRP_178",
+                  "TRD_GRP_179",
+                  "TRD_GRP_180",
+                  "TRD_GRP_181",
+                  "TRD_GRP_182",
+                  "TRD_GRP_183",
+                  "TRD_GRP_184",
+                  "TRD_GRP_185",
+                  "TRD_GRP_186",
+                  "TRD_GRP_187",
+                  "TRD_GRP_188",
+                  "TRD_GRP_189",
+                  "TRD_GRP_190",
+                  "TRD_GRP_191",
+                  "TRD_GRP_192",
+                  "TRD_GRP_193",
+                  "TRD_GRP_194",
+                  "TRD_GRP_195",
+                  "TRD_GRP_196",
+                  "TRD_GRP_197",
+                  "TRD_GRP_198",
+                  "TRD_GRP_199",
+                  "TRD_GRP_200",
+                  "TRD_GRP_201",
+                  "TRD_GRP_202",
+                  "TRD_GRP_203",
+                  "TRD_GRP_204",
+                  "TRD_GRP_205",
+                  "TRD_GRP_206",
+                  "TRD_GRP_207",
+                  "TRD_GRP_208",
+                  "TRD_GRP_209",
+                  "TRD_GRP_210",
+                  "TRD_GRP_211",
+                  "TRD_GRP_212",
+                  "TRD_GRP_213",
+                  "TRD_GRP_214",
+                  "TRD_GRP_215",
+                  "TRD_GRP_216",
+                  "TRD_GRP_217",
+                  "TRD_GRP_218",
+                  "TRD_GRP_219",
+                  "TRD_GRP_220",
+                  "TRD_GRP_221",
+                  "TRD_GRP_222",
+                  "TRD_GRP_223",
+                  "TRD_GRP_224",
+                  "TRD_GRP_225",
+                  "TRD_GRP_226",
+                  "TRD_GRP_227",
+                  "TRD_GRP_228",
+                  "TRD_GRP_229",
+                  "TRD_GRP_230",
+                  "TRD_GRP_231",
+                  "TRD_GRP_232",
+                  "TRD_GRP_233",
+                  "TRD_GRP_234",
+                  "TRD_GRP_235",
+                  "TRD_GRP_236",
+                  "TRD_GRP_237",
+                  "TRD_GRP_238",
+                  "TRD_GRP_239",
+                  "TRD_GRP_240",
+                  "TRD_GRP_242",
+                  "TRD_GRP_243",
+                  "TRD_GRP_244",
+                  "TRD_GRP_245",
+                  "TRD_GRP_246",
+                  "TRD_GRP_247",
+                  "TRD_GRP_248",
+                  "TRD_GRP_249",
+                  "TRD_GRP_250",
+                  "TRD_GRP_251",
+                  "TRD_GRP_252",
+                  "TRD_GRP_253",
+                  "TRD_GRP_256",
+                  "TRD_GRP_258",
+                  "TRD_GRP_271"
+                ]
+              ],
+              "defaultSelfTradePreventionMode": "EXPIRE_MAKER",
+              "allowedSelfTradePreventionModes": [
+                "EXPIRE_TAKER",
+                "EXPIRE_MAKER",
+                "EXPIRE_BOTH",
+                "DECREMENT",
+                "TRANSFER"
+              ]
+            }
+          ]
+        }
+      },
+      "depth": {
+        "url": "https://data-api.binance.vision/api/v3/depth?symbol=DOGEUSDT&limit=20",
+        "request_ms": 1792948654521,
+        "received_ms": 1792948655550,
+        "data": {
+          "lastUpdateId": 25751512169,
+          "bids": [
+            [
+              "0.07740000",
+              "121160.00000000"
+            ],
+            [
+              "0.07739000",
+              "315822.00000000"
+            ],
+            [
+              "0.07738000",
+              "436660.00000000"
+            ],
+            [
+              "0.07737000",
+              "302161.00000000"
+            ],
+            [
+              "0.07736000",
+              "518613.00000000"
+            ],
+            [
+              "0.07735000",
+              "528201.00000000"
+            ],
+            [
+              "0.07734000",
+              "822568.00000000"
+            ],
+            [
+              "0.07733000",
+              "369067.00000000"
+            ],
+            [
+              "0.07732000",
+              "706724.00000000"
+            ],
+            [
+              "0.07731000",
+              "188038.00000000"
+            ],
+            [
+              "0.07730000",
+              "640603.00000000"
+            ],
+            [
+              "0.07729000",
+              "767306.00000000"
+            ],
+            [
+              "0.07728000",
+              "226119.00000000"
+            ],
+            [
+              "0.07727000",
+              "380040.00000000"
+            ],
+            [
+              "0.07726000",
+              "172015.00000000"
+            ],
+            [
+              "0.07725000",
+              "1060214.00000000"
+            ],
+            [
+              "0.07724000",
+              "332353.00000000"
+            ],
+            [
+              "0.07723000",
+              "189116.00000000"
+            ],
+            [
+              "0.07722000",
+              "81198.00000000"
+            ],
+            [
+              "0.07721000",
+              "434014.00000000"
+            ]
+          ],
+          "asks": [
+            [
+              "0.07741000",
+              "68368.00000000"
+            ],
+            [
+              "0.07742000",
+              "373896.00000000"
+            ],
+            [
+              "0.07743000",
+              "436146.00000000"
+            ],
+            [
+              "0.07744000",
+              "208745.00000000"
+            ],
+            [
+              "0.07745000",
+              "511994.00000000"
+            ],
+            [
+              "0.07746000",
+              "378461.00000000"
+            ],
+            [
+              "0.07747000",
+              "697739.00000000"
+            ],
+            [
+              "0.07748000",
+              "501579.00000000"
+            ],
+            [
+              "0.07749000",
+              "689344.00000000"
+            ],
+            [
+              "0.07750000",
+              "345202.00000000"
+            ],
+            [
+              "0.07751000",
+              "699228.00000000"
+            ],
+            [
+              "0.07752000",
+              "254304.00000000"
+            ],
+            [
+              "0.07753000",
+              "408479.00000000"
+            ],
+            [
+              "0.07754000",
+              "445946.00000000"
+            ],
+            [
+              "0.07755000",
+              "1533636.00000000"
+            ],
+            [
+              "0.07756000",
+              "1644001.00000000"
+            ],
+            [
+              "0.07757000",
+              "484171.00000000"
+            ],
+            [
+              "0.07758000",
+              "276267.00000000"
+            ],
+            [
+              "0.07759000",
+              "601073.00000000"
+            ],
+            [
+              "0.07760000",
+              "165025.00000000"
+            ]
+          ]
+        }
+      },
+      "execution_estimates": [
+        {
+          "notional": 10,
+          "covered": true,
+          "roundtrip_book_cost_bps": 1.2918227619196365
+        },
+        {
+          "notional": 20,
+          "covered": true,
+          "roundtrip_book_cost_bps": 1.2918227619196365
+        },
+        {
+          "notional": 100,
+          "covered": true,
+          "roundtrip_book_cost_bps": 1.2918227619196365
+        },
+        {
+          "notional": 200,
+          "covered": true,
+          "roundtrip_book_cost_bps": 1.2918227619196365
+        }
+      ]
+    },
+    "SHIBUSDT": {
+      "exchange_info": {
+        "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=SHIBUSDT",
+        "request_ms": 1792948655550,
+        "received_ms": 1792948656579,
+        "data": {
+          "timezone": "UTC",
+          "serverTime": 1792948653174,
+          "rateLimits": [
+            {
+              "rateLimitType": "REQUEST_WEIGHT",
+              "interval": "MINUTE",
+              "intervalNum": 1,
+              "limit": 6000
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "SECOND",
+              "intervalNum": 10,
+              "limit": 100
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "DAY",
+              "intervalNum": 1,
+              "limit": 200000
+            },
+            {
+              "rateLimitType": "RAW_REQUESTS",
+              "interval": "MINUTE",
+              "intervalNum": 5,
+              "limit": 300000
+            }
+          ],
+          "exchangeFilters": [],
+          "symbols": [
+            {
+              "symbol": "SHIBUSDT",
+              "status": "TRADING",
+              "baseAsset": "SHIB",
+              "baseAssetPrecision": 2,
+              "quoteAsset": "USDT",
+              "quotePrecision": 8,
+              "quoteAssetPrecision": 8,
+              "baseCommissionPrecision": 2,
+              "quoteCommissionPrecision": 8,
+              "orderTypes": [
+                "LIMIT",
+                "LIMIT_MAKER",
+                "MARKET",
+                "STOP_LOSS",
+                "STOP_LOSS_LIMIT",
+                "TAKE_PROFIT",
+                "TAKE_PROFIT_LIMIT"
+              ],
+              "icebergAllowed": true,
+              "ocoAllowed": true,
+              "otoAllowed": true,
+              "opoAllowed": true,
+              "quoteOrderQtyMarketAllowed": true,
+              "allowTrailingStop": true,
+              "cancelReplaceAllowed": true,
+              "amendAllowed": true,
+              "pegInstructionsAllowed": true,
+              "isSpotTradingAllowed": true,
+              "isMarginTradingAllowed": true,
+              "filters": [
+                {
+                  "filterType": "PRICE_FILTER",
+                  "minPrice": "0.00000001",
+                  "maxPrice": "1.00000000",
+                  "tickSize": "0.00000001"
+                },
+                {
+                  "filterType": "LOT_SIZE",
+                  "minQty": "1.00",
+                  "maxQty": "46116860414.00",
+                  "stepSize": "1.00"
+                },
+                {
+                  "filterType": "ICEBERG_PARTS",
+                  "limit": 100
+                },
+                {
+                  "filterType": "MARKET_LOT_SIZE",
+                  "minQty": "0.00",
+                  "maxQty": "44473367196.37",
+                  "stepSize": "0.00"
+                },
+                {
+                  "filterType": "TRAILING_DELTA",
+                  "minTrailingAboveDelta": 10,
+                  "maxTrailingAboveDelta": 2000,
+                  "minTrailingBelowDelta": 10,
+                  "maxTrailingBelowDelta": 2000
+                },
+                {
+                  "filterType": "PERCENT_PRICE_BY_SIDE",
+                  "bidMultiplierUp": "1.2",
+                  "bidMultiplierDown": "0.5",
+                  "askMultiplierUp": "2",
+                  "askMultiplierDown": "0.8",
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "NOTIONAL",
+                  "minNotional": "1.00000000",
+                  "applyMinToMarket": true,
+                  "maxNotional": "9000000.00000000",
+                  "applyMaxToMarket": false,
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDERS",
+                  "maxNumOrders": 200
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_LISTS",
+                  "maxNumOrderLists": 20
+                },
+                {
+                  "filterType": "MAX_NUM_ALGO_ORDERS",
+                  "maxNumAlgoOrders": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_AMENDS",
+                  "maxNumOrderAmends": 10
+                }
+              ],
+              "permissions": [],
+              "permissionSets": [
+                [
+                  "SPOT",
+                  "MARGIN",
+                  "TRD_GRP_004",
+                  "TRD_GRP_005",
+                  "TRD_GRP_006",
+                  "TRD_GRP_015",
+                  "TRD_GRP_016",
+                  "TRD_GRP_017",
+                  "TRD_GRP_018",
+                  "TRD_GRP_019",
+                  "TRD_GRP_020",
+                  "TRD_GRP_021",
+                  "TRD_GRP_022",
+                  "TRD_GRP_023",
+                  "TRD_GRP_024",
+                  "TRD_GRP_025",
+                  "TRD_GRP_049",
+                  "TRD_GRP_050",
+                  "TRD_GRP_051",
+                  "TRD_GRP_052",
+                  "TRD_GRP_053",
+                  "TRD_GRP_054",
+                  "TRD_GRP_055",
+                  "TRD_GRP_056",
+                  "TRD_GRP_057",
+                  "TRD_GRP_058",
+                  "TRD_GRP_059",
+                  "TRD_GRP_060",
+                  "TRD_GRP_061",
+                  "TRD_GRP_062",
+                  "TRD_GRP_063",
+                  "TRD_GRP_064",
+                  "TRD_GRP_065",
+                  "TRD_GRP_066",
+                  "TRD_GRP_067",
+                  "TRD_GRP_068",
+                  "TRD_GRP_069",
+                  "TRD_GRP_070",
+                  "TRD_GRP_071",
+                  "TRD_GRP_072",
+                  "TRD_GRP_073",
+                  "TRD_GRP_074",
+                  "TRD_GRP_075",
+                  "TRD_GRP_076",
+                  "TRD_GRP_077",
+                  "TRD_GRP_078",
+                  "TRD_GRP_079",
+                  "TRD_GRP_080",
+                  "TRD_GRP_081",
+                  "TRD_GRP_082",
+                  "TRD_GRP_083",
+                  "TRD_GRP_084",
+                  "TRD_GRP_085",
+                  "TRD_GRP_086",
+                  "TRD_GRP_087",
+                  "TRD_GRP_088",
+                  "TRD_GRP_089",
+                  "TRD_GRP_090",
+                  "TRD_GRP_091",
+                  "TRD_GRP_092",
+                  "TRD_GRP_093",
+                  "TRD_GRP_094",
+                  "TRD_GRP_095",
+                  "TRD_GRP_096",
+                  "TRD_GRP_097",
+                  "TRD_GRP_098",
+                  "TRD_GRP_099",
+                  "TRD_GRP_100",
+                  "TRD_GRP_101",
+                  "TRD_GRP_102",
+                  "TRD_GRP_103",
+                  "TRD_GRP_104",
+                  "TRD_GRP_105",
+                  "TRD_GRP_106",
+                  "TRD_GRP_107",
+                  "TRD_GRP_108",
+                  "TRD_GRP_109",
+                  "TRD_GRP_110",
+                  "TRD_GRP_111",
+                  "TRD_GRP_112",
+                  "TRD_GRP_113",
+                  "TRD_GRP_114",
+                  "TRD_GRP_115",
+                  "TRD_GRP_116",
+                  "TRD_GRP_117",
+                  "TRD_GRP_118",
+                  "TRD_GRP_119",
+                  "TRD_GRP_120",
+                  "TRD_GRP_121",
+                  "TRD_GRP_122",
+                  "TRD_GRP_123",
+                  "TRD_GRP_124",
+                  "TRD_GRP_125",
+                  "TRD_GRP_126",
+                  "TRD_GRP_127",
+                  "TRD_GRP_128",
+                  "TRD_GRP_129",
+                  "TRD_GRP_130",
+                  "TRD_GRP_131",
+                  "TRD_GRP_132",
+                  "TRD_GRP_133",
+                  "TRD_GRP_134",
+                  "TRD_GRP_135",
+                  "TRD_GRP_136",
+                  "TRD_GRP_137",
+                  "TRD_GRP_138",
+                  "TRD_GRP_139",
+                  "TRD_GRP_140",
+                  "TRD_GRP_141",
+                  "TRD_GRP_142",
+                  "TRD_GRP_143",
+                  "TRD_GRP_144",
+                  "TRD_GRP_145",
+                  "TRD_GRP_146",
+                  "TRD_GRP_147",
+                  "TRD_GRP_148",
+                  "TRD_GRP_149",
+                  "TRD_GRP_150",
+                  "TRD_GRP_151",
+                  "TRD_GRP_152",
+                  "TRD_GRP_153",
+                  "TRD_GRP_154",
+                  "TRD_GRP_155",
+                  "TRD_GRP_156",
+                  "TRD_GRP_157",
+                  "TRD_GRP_158",
+                  "TRD_GRP_159",
+                  "TRD_GRP_160",
+                  "TRD_GRP_161",
+                  "TRD_GRP_162",
+                  "TRD_GRP_163",
+                  "TRD_GRP_164",
+                  "TRD_GRP_165",
+                  "TRD_GRP_166",
+                  "TRD_GRP_167",
+                  "TRD_GRP_168",
+                  "TRD_GRP_169",
+                  "TRD_GRP_170",
+                  "TRD_GRP_171",
+                  "TRD_GRP_172",
+                  "TRD_GRP_173",
+                  "TRD_GRP_174",
+                  "TRD_GRP_175",
+                  "TRD_GRP_176",
+                  "TRD_GRP_177",
+                  "TRD_GRP_178",
+                  "TRD_GRP_179",
+                  "TRD_GRP_180",
+                  "TRD_GRP_181",
+                  "TRD_GRP_182",
+                  "TRD_GRP_183",
+                  "TRD_GRP_184",
+                  "TRD_GRP_185",
+                  "TRD_GRP_186",
+                  "TRD_GRP_187",
+                  "TRD_GRP_188",
+                  "TRD_GRP_189",
+                  "TRD_GRP_190",
+                  "TRD_GRP_191",
+                  "TRD_GRP_192",
+                  "TRD_GRP_193",
+                  "TRD_GRP_194",
+                  "TRD_GRP_195",
+                  "TRD_GRP_196",
+                  "TRD_GRP_197",
+                  "TRD_GRP_198",
+                  "TRD_GRP_199",
+                  "TRD_GRP_200",
+                  "TRD_GRP_201",
+                  "TRD_GRP_202",
+                  "TRD_GRP_203",
+                  "TRD_GRP_204",
+                  "TRD_GRP_205",
+                  "TRD_GRP_206",
+                  "TRD_GRP_207",
+                  "TRD_GRP_208",
+                  "TRD_GRP_209",
+                  "TRD_GRP_210",
+                  "TRD_GRP_211",
+                  "TRD_GRP_212",
+                  "TRD_GRP_213",
+                  "TRD_GRP_214",
+                  "TRD_GRP_215",
+                  "TRD_GRP_216",
+                  "TRD_GRP_217",
+                  "TRD_GRP_218",
+                  "TRD_GRP_219",
+                  "TRD_GRP_220",
+                  "TRD_GRP_221",
+                  "TRD_GRP_222",
+                  "TRD_GRP_223",
+                  "TRD_GRP_224",
+                  "TRD_GRP_225",
+                  "TRD_GRP_226",
+                  "TRD_GRP_227",
+                  "TRD_GRP_228",
+                  "TRD_GRP_229",
+                  "TRD_GRP_230",
+                  "TRD_GRP_231",
+                  "TRD_GRP_232",
+                  "TRD_GRP_233",
+                  "TRD_GRP_234",
+                  "TRD_GRP_235",
+                  "TRD_GRP_236",
+                  "TRD_GRP_237",
+                  "TRD_GRP_238",
+                  "TRD_GRP_239",
+                  "TRD_GRP_240",
+                  "TRD_GRP_242",
+                  "TRD_GRP_243",
+                  "TRD_GRP_244",
+                  "TRD_GRP_245",
+                  "TRD_GRP_246",
+                  "TRD_GRP_247",
+                  "TRD_GRP_248",
+                  "TRD_GRP_249",
+                  "TRD_GRP_250",
+                  "TRD_GRP_251",
+                  "TRD_GRP_252",
+                  "TRD_GRP_253",
+                  "TRD_GRP_256",
+                  "TRD_GRP_258",
+                  "TRD_GRP_271"
+                ]
+              ],
+              "defaultSelfTradePreventionMode": "EXPIRE_MAKER",
+              "allowedSelfTradePreventionModes": [
+                "EXPIRE_TAKER",
+                "EXPIRE_MAKER",
+                "EXPIRE_BOTH",
+                "DECREMENT",
+                "TRANSFER"
+              ]
+            }
+          ]
+        }
+      },
+      "depth": {
+        "url": "https://data-api.binance.vision/api/v3/depth?symbol=SHIBUSDT&limit=20",
+        "request_ms": 1792948656579,
+        "received_ms": 1792948657605,
+        "data": {
+          "lastUpdateId": 9404073932,
+          "bids": [
+            [
+              "0.00000489",
+              "799583479.00"
+            ],
+            [
+              "0.00000488",
+              "12387733859.00"
+            ],
+            [
+              "0.00000487",
+              "9892782794.00"
+            ],
+            [
+              "0.00000486",
+              "8036990908.00"
+            ],
+            [
+              "0.00000485",
+              "7649785695.00"
+            ],
+            [
+              "0.00000484",
+              "3742569993.00"
+            ],
+            [
+              "0.00000483",
+              "4371543708.00"
+            ],
+            [
+              "0.00000482",
+              "2996201086.00"
+            ],
+            [
+              "0.00000481",
+              "2436266770.00"
+            ],
+            [
+              "0.00000480",
+              "5658709761.00"
+            ],
+            [
+              "0.00000479",
+              "2778802220.00"
+            ],
+            [
+              "0.00000478",
+              "1833686891.00"
+            ],
+            [
+              "0.00000477",
+              "922794067.00"
+            ],
+            [
+              "0.00000476",
+              "5370658357.00"
+            ],
+            [
+              "0.00000475",
+              "1361912893.00"
+            ],
+            [
+              "0.00000474",
+              "999120090.00"
+            ],
+            [
+              "0.00000473",
+              "915749107.00"
+            ],
+            [
+              "0.00000472",
+              "940581093.00"
+            ],
+            [
+              "0.00000471",
+              "886590141.00"
+            ],
+            [
+              "0.00000470",
+              "5734178755.00"
+            ]
+          ],
+          "asks": [
+            [
+              "0.00000490",
+              "5369268453.00"
+            ],
+            [
+              "0.00000491",
+              "6868849769.00"
+            ],
+            [
+              "0.00000492",
+              "7816850606.00"
+            ],
+            [
+              "0.00000493",
+              "6892029460.00"
+            ],
+            [
+              "0.00000494",
+              "4806923004.00"
+            ],
+            [
+              "0.00000495",
+              "3135804540.00"
+            ],
+            [
+              "0.00000496",
+              "2389084433.00"
+            ],
+            [
+              "0.00000497",
+              "2490421549.00"
+            ],
+            [
+              "0.00000498",
+              "3273265541.00"
+            ],
+            [
+              "0.00000499",
+              "7150567414.00"
+            ],
+            [
+              "0.00000500",
+              "4919518511.00"
+            ],
+            [
+              "0.00000501",
+              "3908416031.00"
+            ],
+            [
+              "0.00000502",
+              "1199730273.00"
+            ],
+            [
+              "0.00000503",
+              "254710249.00"
+            ],
+            [
+              "0.00000504",
+              "221545294.00"
+            ],
+            [
+              "0.00000505",
+              "6351943682.00"
+            ],
+            [
+              "0.00000506",
+              "255732169.00"
+            ],
+            [
+              "0.00000507",
+              "1425099028.00"
+            ],
+            [
+              "0.00000508",
+              "1239420966.00"
+            ],
+            [
+              "0.00000509",
+              "237405514.00"
+            ]
+          ]
+        }
+      },
+      "execution_estimates": [
+        {
+          "notional": 10,
+          "covered": true,
+          "roundtrip_book_cost_bps": 20.408163265306367
+        },
+        {
+          "notional": 20,
+          "covered": true,
+          "roundtrip_book_cost_bps": 20.408163265306367
+        },
+        {
+          "notional": 100,
+          "covered": true,
+          "roundtrip_book_cost_bps": 20.40816326530748
+        },
+        {
+          "notional": 200,
+          "covered": true,
+          "roundtrip_book_cost_bps": 20.40816326530748
+        }
+      ]
+    },
+    "PEPEUSDT": {
+      "exchange_info": {
+        "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=PEPEUSDT",
+        "request_ms": 1792948657605,
+        "received_ms": 1792948658652,
+        "data": {
+          "timezone": "UTC",
+          "serverTime": 1792948655246,
+          "rateLimits": [
+            {
+              "rateLimitType": "REQUEST_WEIGHT",
+              "interval": "MINUTE",
+              "intervalNum": 1,
+              "limit": 6000
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "SECOND",
+              "intervalNum": 10,
+              "limit": 100
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "DAY",
+              "intervalNum": 1,
+              "limit": 200000
+            },
+            {
+              "rateLimitType": "RAW_REQUESTS",
+              "interval": "MINUTE",
+              "intervalNum": 5,
+              "limit": 300000
+            }
+          ],
+          "exchangeFilters": [],
+          "symbols": [
+            {
+              "symbol": "PEPEUSDT",
+              "status": "TRADING",
+              "baseAsset": "PEPE",
+              "baseAssetPrecision": 2,
+              "quoteAsset": "USDT",
+              "quotePrecision": 8,
+              "quoteAssetPrecision": 8,
+              "baseCommissionPrecision": 2,
+              "quoteCommissionPrecision": 8,
+              "orderTypes": [
+                "LIMIT",
+                "LIMIT_MAKER",
+                "MARKET",
+                "STOP_LOSS",
+                "STOP_LOSS_LIMIT",
+                "TAKE_PROFIT",
+                "TAKE_PROFIT_LIMIT"
+              ],
+              "icebergAllowed": true,
+              "ocoAllowed": true,
+              "otoAllowed": true,
+              "opoAllowed": true,
+              "quoteOrderQtyMarketAllowed": true,
+              "allowTrailingStop": true,
+              "cancelReplaceAllowed": true,
+              "amendAllowed": true,
+              "pegInstructionsAllowed": true,
+              "isSpotTradingAllowed": true,
+              "isMarginTradingAllowed": true,
+              "filters": [
+                {
+                  "filterType": "PRICE_FILTER",
+                  "minPrice": "0.00000001",
+                  "maxPrice": "0.10000000",
+                  "tickSize": "0.00000001"
+                },
+                {
+                  "filterType": "LOT_SIZE",
+                  "minQty": "1.00",
+                  "maxQty": "92233720368.00",
+                  "stepSize": "1.00"
+                },
+                {
+                  "filterType": "ICEBERG_PARTS",
+                  "limit": 100
+                },
+                {
+                  "filterType": "MARKET_LOT_SIZE",
+                  "minQty": "0.00",
+                  "maxQty": "92233720368.00",
+                  "stepSize": "0.00"
+                },
+                {
+                  "filterType": "TRAILING_DELTA",
+                  "minTrailingAboveDelta": 10,
+                  "maxTrailingAboveDelta": 2000,
+                  "minTrailingBelowDelta": 10,
+                  "maxTrailingBelowDelta": 2000
+                },
+                {
+                  "filterType": "PERCENT_PRICE_BY_SIDE",
+                  "bidMultiplierUp": "1.2",
+                  "bidMultiplierDown": "0.5",
+                  "askMultiplierUp": "2",
+                  "askMultiplierDown": "0.8",
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "NOTIONAL",
+                  "minNotional": "1.00000000",
+                  "applyMinToMarket": true,
+                  "maxNotional": "9000000.00000000",
+                  "applyMaxToMarket": false,
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDERS",
+                  "maxNumOrders": 200
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_LISTS",
+                  "maxNumOrderLists": 20
+                },
+                {
+                  "filterType": "MAX_NUM_ALGO_ORDERS",
+                  "maxNumAlgoOrders": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_AMENDS",
+                  "maxNumOrderAmends": 10
+                }
+              ],
+              "permissions": [],
+              "permissionSets": [
+                [
+                  "SPOT",
+                  "MARGIN",
+                  "TRD_GRP_004",
+                  "TRD_GRP_005",
+                  "TRD_GRP_006",
+                  "TRD_GRP_015",
+                  "TRD_GRP_016",
+                  "TRD_GRP_017",
+                  "TRD_GRP_018",
+                  "TRD_GRP_019",
+                  "TRD_GRP_020",
+                  "TRD_GRP_021",
+                  "TRD_GRP_022",
+                  "TRD_GRP_023",
+                  "TRD_GRP_024",
+                  "TRD_GRP_025",
+                  "TRD_GRP_049",
+                  "TRD_GRP_050",
+                  "TRD_GRP_051",
+                  "TRD_GRP_052",
+                  "TRD_GRP_053",
+                  "TRD_GRP_054",
+                  "TRD_GRP_055",
+                  "TRD_GRP_056",
+                  "TRD_GRP_057",
+                  "TRD_GRP_058",
+                  "TRD_GRP_059",
+                  "TRD_GRP_060",
+                  "TRD_GRP_061",
+                  "TRD_GRP_062",
+                  "TRD_GRP_063",
+                  "TRD_GRP_064",
+                  "TRD_GRP_065",
+                  "TRD_GRP_066",
+                  "TRD_GRP_067",
+                  "TRD_GRP_068",
+                  "TRD_GRP_069",
+                  "TRD_GRP_070",
+                  "TRD_GRP_071",
+                  "TRD_GRP_072",
+                  "TRD_GRP_073",
+                  "TRD_GRP_074",
+                  "TRD_GRP_075",
+                  "TRD_GRP_076",
+                  "TRD_GRP_077",
+                  "TRD_GRP_078",
+                  "TRD_GRP_079",
+                  "TRD_GRP_080",
+                  "TRD_GRP_081",
+                  "TRD_GRP_082",
+                  "TRD_GRP_083",
+                  "TRD_GRP_084",
+                  "TRD_GRP_085",
+                  "TRD_GRP_086",
+                  "TRD_GRP_087",
+                  "TRD_GRP_088",
+                  "TRD_GRP_089",
+                  "TRD_GRP_090",
+                  "TRD_GRP_091",
+                  "TRD_GRP_092",
+                  "TRD_GRP_093",
+                  "TRD_GRP_094",
+                  "TRD_GRP_095",
+                  "TRD_GRP_096",
+                  "TRD_GRP_097",
+                  "TRD_GRP_098",
+                  "TRD_GRP_099",
+                  "TRD_GRP_100",
+                  "TRD_GRP_101",
+                  "TRD_GRP_102",
+                  "TRD_GRP_103",
+                  "TRD_GRP_104",
+                  "TRD_GRP_105",
+                  "TRD_GRP_106",
+                  "TRD_GRP_107",
+                  "TRD_GRP_108",
+                  "TRD_GRP_109",
+                  "TRD_GRP_110",
+                  "TRD_GRP_111",
+                  "TRD_GRP_112",
+                  "TRD_GRP_113",
+                  "TRD_GRP_114",
+                  "TRD_GRP_115",
+                  "TRD_GRP_116",
+                  "TRD_GRP_117",
+                  "TRD_GRP_118",
+                  "TRD_GRP_119",
+                  "TRD_GRP_120",
+                  "TRD_GRP_121",
+                  "TRD_GRP_122",
+                  "TRD_GRP_123",
+                  "TRD_GRP_124",
+                  "TRD_GRP_125",
+                  "TRD_GRP_126",
+                  "TRD_GRP_127",
+                  "TRD_GRP_128",
+                  "TRD_GRP_129",
+                  "TRD_GRP_130",
+                  "TRD_GRP_131",
+                  "TRD_GRP_132",
+                  "TRD_GRP_133",
+                  "TRD_GRP_134",
+                  "TRD_GRP_135",
+                  "TRD_GRP_136",
+                  "TRD_GRP_137",
+                  "TRD_GRP_138",
+                  "TRD_GRP_139",
+                  "TRD_GRP_140",
+                  "TRD_GRP_141",
+                  "TRD_GRP_142",
+                  "TRD_GRP_143",
+                  "TRD_GRP_144",
+                  "TRD_GRP_145",
+                  "TRD_GRP_146",
+                  "TRD_GRP_147",
+                  "TRD_GRP_148",
+                  "TRD_GRP_149",
+                  "TRD_GRP_150",
+                  "TRD_GRP_151",
+                  "TRD_GRP_152",
+                  "TRD_GRP_153",
+                  "TRD_GRP_154",
+                  "TRD_GRP_155",
+                  "TRD_GRP_156",
+                  "TRD_GRP_157",
+                  "TRD_GRP_158",
+                  "TRD_GRP_159",
+                  "TRD_GRP_160",
+                  "TRD_GRP_161",
+                  "TRD_GRP_162",
+                  "TRD_GRP_163",
+                  "TRD_GRP_164",
+                  "TRD_GRP_165",
+                  "TRD_GRP_166",
+                  "TRD_GRP_167",
+                  "TRD_GRP_168",
+                  "TRD_GRP_169",
+                  "TRD_GRP_170",
+                  "TRD_GRP_171",
+                  "TRD_GRP_172",
+                  "TRD_GRP_173",
+                  "TRD_GRP_174",
+                  "TRD_GRP_175",
+                  "TRD_GRP_176",
+                  "TRD_GRP_177",
+                  "TRD_GRP_178",
+                  "TRD_GRP_179",
+                  "TRD_GRP_180",
+                  "TRD_GRP_181",
+                  "TRD_GRP_182",
+                  "TRD_GRP_183",
+                  "TRD_GRP_184",
+                  "TRD_GRP_185",
+                  "TRD_GRP_186",
+                  "TRD_GRP_187",
+                  "TRD_GRP_188",
+                  "TRD_GRP_189",
+                  "TRD_GRP_190",
+                  "TRD_GRP_191",
+                  "TRD_GRP_192",
+                  "TRD_GRP_193",
+                  "TRD_GRP_194",
+                  "TRD_GRP_195",
+                  "TRD_GRP_196",
+                  "TRD_GRP_197",
+                  "TRD_GRP_198",
+                  "TRD_GRP_199",
+                  "TRD_GRP_200",
+                  "TRD_GRP_201",
+                  "TRD_GRP_202",
+                  "TRD_GRP_203",
+                  "TRD_GRP_204",
+                  "TRD_GRP_205",
+                  "TRD_GRP_206",
+                  "TRD_GRP_207",
+                  "TRD_GRP_208",
+                  "TRD_GRP_209",
+                  "TRD_GRP_210",
+                  "TRD_GRP_211",
+                  "TRD_GRP_212",
+                  "TRD_GRP_213",
+                  "TRD_GRP_214",
+                  "TRD_GRP_215",
+                  "TRD_GRP_216",
+                  "TRD_GRP_217",
+                  "TRD_GRP_218",
+                  "TRD_GRP_219",
+                  "TRD_GRP_220",
+                  "TRD_GRP_221",
+                  "TRD_GRP_222",
+                  "TRD_GRP_223",
+                  "TRD_GRP_224",
+                  "TRD_GRP_225",
+                  "TRD_GRP_226",
+                  "TRD_GRP_227",
+                  "TRD_GRP_228",
+                  "TRD_GRP_229",
+                  "TRD_GRP_230",
+                  "TRD_GRP_231",
+                  "TRD_GRP_232",
+                  "TRD_GRP_233",
+                  "TRD_GRP_234",
+                  "TRD_GRP_235",
+                  "TRD_GRP_236",
+                  "TRD_GRP_237",
+                  "TRD_GRP_238",
+                  "TRD_GRP_239",
+                  "TRD_GRP_240",
+                  "TRD_GRP_242",
+                  "TRD_GRP_243",
+                  "TRD_GRP_244",
+                  "TRD_GRP_245",
+                  "TRD_GRP_246",
+                  "TRD_GRP_247",
+                  "TRD_GRP_248",
+                  "TRD_GRP_249",
+                  "TRD_GRP_250",
+                  "TRD_GRP_251",
+                  "TRD_GRP_252",
+                  "TRD_GRP_253",
+                  "TRD_GRP_256",
+                  "TRD_GRP_258",
+                  "TRD_GRP_271"
+                ]
+              ],
+              "defaultSelfTradePreventionMode": "EXPIRE_MAKER",
+              "allowedSelfTradePreventionModes": [
+                "EXPIRE_TAKER",
+                "EXPIRE_MAKER",
+                "EXPIRE_BOTH",
+                "DECREMENT",
+                "TRANSFER"
+              ]
+            }
+          ]
+        }
+      },
+      "depth": {
+        "url": "https://data-api.binance.vision/api/v3/depth?symbol=PEPEUSDT&limit=20",
+        "request_ms": 1792948658652,
+        "received_ms": 1792948659697,
+        "data": {
+          "lastUpdateId": 8856398104,
+          "bids": [
+            [
+              "0.00000439",
+              "28821838775.00"
+            ],
+            [
+              "0.00000438",
+              "31627105216.00"
+            ],
+            [
+              "0.00000437",
+              "25632190072.00"
+            ],
+            [
+              "0.00000436",
+              "21137904508.00"
+            ],
+            [
+              "0.00000435",
+              "36513686022.00"
+            ],
+            [
+              "0.00000434",
+              "15901068025.00"
+            ],
+            [
+              "0.00000433",
+              "21208917907.00"
+            ],
+            [
+              "0.00000432",
+              "96490631932.00"
+            ],
+            [
+              "0.00000431",
+              "4868424676.00"
+            ],
+            [
+              "0.00000430",
+              "20565245242.00"
+            ],
+            [
+              "0.00000429",
+              "2491996097.00"
+            ],
+            [
+              "0.00000428",
+              "4376717067.00"
+            ],
+            [
+              "0.00000427",
+              "3261873182.00"
+            ],
+            [
+              "0.00000426",
+              "2904593657.00"
+            ],
+            [
+              "0.00000425",
+              "16549035776.00"
+            ],
+            [
+              "0.00000424",
+              "4504001816.00"
+            ],
+            [
+              "0.00000423",
+              "6474659996.00"
+            ],
+            [
+              "0.00000422",
+              "7749375074.00"
+            ],
+            [
+              "0.00000421",
+              "8415001315.00"
+            ],
+            [
+              "0.00000420",
+              "114061691021.00"
+            ]
+          ],
+          "asks": [
+            [
+              "0.00000440",
+              "14875209071.00"
+            ],
+            [
+              "0.00000441",
+              "21278942176.00"
+            ],
+            [
+              "0.00000442",
+              "18400592812.00"
+            ],
+            [
+              "0.00000443",
+              "14091757141.00"
+            ],
+            [
+              "0.00000444",
+              "9340786592.00"
+            ],
+            [
+              "0.00000445",
+              "10235118944.00"
+            ],
+            [
+              "0.00000446",
+              "25183282427.00"
+            ],
+            [
+              "0.00000447",
+              "39107280162.00"
+            ],
+            [
+              "0.00000448",
+              "3071663935.00"
+            ],
+            [
+              "0.00000449",
+              "5121239859.00"
+            ],
+            [
+              "0.00000450",
+              "12551389120.00"
+            ],
+            [
+              "0.00000451",
+              "5413432767.00"
+            ],
+            [
+              "0.00000452",
+              "22356783733.00"
+            ],
+            [
+              "0.00000453",
+              "4733462251.00"
+            ],
+            [
+              "0.00000454",
+              "2817814786.00"
+            ],
+            [
+              "0.00000455",
+              "12338814699.00"
+            ],
+            [
+              "0.00000456",
+              "2519722269.00"
+            ],
+            [
+              "0.00000457",
+              "1782076683.00"
+            ],
+            [
+              "0.00000458",
+              "2177498360.00"
+            ],
+            [
+              "0.00000459",
+              "8578647629.00"
+            ]
+          ]
+        }
+      },
+      "execution_estimates": [
+        {
+          "notional": 10,
+          "covered": true,
+          "roundtrip_book_cost_bps": 22.727272727273153
+        },
+        {
+          "notional": 20,
+          "covered": true,
+          "roundtrip_book_cost_bps": 22.727272727273153
+        },
+        {
+          "notional": 100,
+          "covered": true,
+          "roundtrip_book_cost_bps": 22.72727272727204
+        },
+        {
+          "notional": 200,
+          "covered": true,
+          "roundtrip_book_cost_bps": 22.72727272727204
+        }
+      ]
+    },
+    "FLOKIUSDT": {
+      "exchange_info": {
+        "url": "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=FLOKIUSDT",
+        "request_ms": 1792948659697,
+        "received_ms": 1792948660706,
+        "data": {
+          "timezone": "UTC",
+          "serverTime": 1792948657301,
+          "rateLimits": [
+            {
+              "rateLimitType": "REQUEST_WEIGHT",
+              "interval": "MINUTE",
+              "intervalNum": 1,
+              "limit": 6000
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "SECOND",
+              "intervalNum": 10,
+              "limit": 100
+            },
+            {
+              "rateLimitType": "ORDERS",
+              "interval": "DAY",
+              "intervalNum": 1,
+              "limit": 200000
+            },
+            {
+              "rateLimitType": "RAW_REQUESTS",
+              "interval": "MINUTE",
+              "intervalNum": 5,
+              "limit": 300000
+            }
+          ],
+          "exchangeFilters": [],
+          "symbols": [
+            {
+              "symbol": "FLOKIUSDT",
+              "status": "TRADING",
+              "baseAsset": "FLOKI",
+              "baseAssetPrecision": 2,
+              "quoteAsset": "USDT",
+              "quotePrecision": 8,
+              "quoteAssetPrecision": 8,
+              "baseCommissionPrecision": 2,
+              "quoteCommissionPrecision": 8,
+              "orderTypes": [
+                "LIMIT",
+                "LIMIT_MAKER",
+                "MARKET",
+                "STOP_LOSS",
+                "STOP_LOSS_LIMIT",
+                "TAKE_PROFIT",
+                "TAKE_PROFIT_LIMIT"
+              ],
+              "icebergAllowed": true,
+              "ocoAllowed": true,
+              "otoAllowed": true,
+              "opoAllowed": true,
+              "quoteOrderQtyMarketAllowed": true,
+              "allowTrailingStop": true,
+              "cancelReplaceAllowed": true,
+              "amendAllowed": true,
+              "pegInstructionsAllowed": true,
+              "isSpotTradingAllowed": true,
+              "isMarginTradingAllowed": true,
+              "filters": [
+                {
+                  "filterType": "PRICE_FILTER",
+                  "minPrice": "0.00000001",
+                  "maxPrice": "0.10000000",
+                  "tickSize": "0.00000001"
+                },
+                {
+                  "filterType": "LOT_SIZE",
+                  "minQty": "1.00",
+                  "maxQty": "92233720368.00",
+                  "stepSize": "1.00"
+                },
+                {
+                  "filterType": "ICEBERG_PARTS",
+                  "limit": 100
+                },
+                {
+                  "filterType": "MARKET_LOT_SIZE",
+                  "minQty": "0.00",
+                  "maxQty": "1229702880.00",
+                  "stepSize": "0.00"
+                },
+                {
+                  "filterType": "TRAILING_DELTA",
+                  "minTrailingAboveDelta": 10,
+                  "maxTrailingAboveDelta": 2000,
+                  "minTrailingBelowDelta": 10,
+                  "maxTrailingBelowDelta": 2000
+                },
+                {
+                  "filterType": "PERCENT_PRICE_BY_SIDE",
+                  "bidMultiplierUp": "1.2",
+                  "bidMultiplierDown": "0.5",
+                  "askMultiplierUp": "2",
+                  "askMultiplierDown": "0.8",
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "NOTIONAL",
+                  "minNotional": "1.00000000",
+                  "applyMinToMarket": true,
+                  "maxNotional": "9000000.00000000",
+                  "applyMaxToMarket": false,
+                  "avgPriceMins": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDERS",
+                  "maxNumOrders": 200
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_LISTS",
+                  "maxNumOrderLists": 20
+                },
+                {
+                  "filterType": "MAX_NUM_ALGO_ORDERS",
+                  "maxNumAlgoOrders": 5
+                },
+                {
+                  "filterType": "MAX_NUM_ORDER_AMENDS",
+                  "maxNumOrderAmends": 10
+                }
+              ],
+              "permissions": [],
+              "permissionSets": [
+                [
+                  "SPOT",
+                  "MARGIN",
+                  "TRD_GRP_004",
+                  "TRD_GRP_005",
+                  "TRD_GRP_006",
+                  "TRD_GRP_015",
+                  "TRD_GRP_016",
+                  "TRD_GRP_017",
+                  "TRD_GRP_018",
+                  "TRD_GRP_019",
+                  "TRD_GRP_020",
+                  "TRD_GRP_021",
+                  "TRD_GRP_022",
+                  "TRD_GRP_023",
+                  "TRD_GRP_024",
+                  "TRD_GRP_025",
+                  "TRD_GRP_049",
+                  "TRD_GRP_050",
+                  "TRD_GRP_051",
+                  "TRD_GRP_052",
+                  "TRD_GRP_053",
+                  "TRD_GRP_054",
+                  "TRD_GRP_055",
+                  "TRD_GRP_056",
+                  "TRD_GRP_057",
+                  "TRD_GRP_058",
+                  "TRD_GRP_059",
+                  "TRD_GRP_060",
+                  "TRD_GRP_061",
+                  "TRD_GRP_062",
+                  "TRD_GRP_063",
+                  "TRD_GRP_064",
+                  "TRD_GRP_065",
+                  "TRD_GRP_066",
+                  "TRD_GRP_067",
+                  "TRD_GRP_068",
+                  "TRD_GRP_069",
+                  "TRD_GRP_070",
+                  "TRD_GRP_071",
+                  "TRD_GRP_072",
+                  "TRD_GRP_073",
+                  "TRD_GRP_074",
+                  "TRD_GRP_075",
+                  "TRD_GRP_076",
+                  "TRD_GRP_077",
+                  "TRD_GRP_078",
+                  "TRD_GRP_079",
+                  "TRD_GRP_080",
+                  "TRD_GRP_081",
+                  "TRD_GRP_082",
+                  "TRD_GRP_083",
+                  "TRD_GRP_084",
+                  "TRD_GRP_085",
+                  "TRD_GRP_086",
+                  "TRD_GRP_087",
+                  "TRD_GRP_088",
+                  "TRD_GRP_089",
+                  "TRD_GRP_090",
+                  "TRD_GRP_091",
+                  "TRD_GRP_092",
+                  "TRD_GRP_093",
+                  "TRD_GRP_094",
+                  "TRD_GRP_095",
+                  "TRD_GRP_096",
+                  "TRD_GRP_097",
+                  "TRD_GRP_098",
+                  "TRD_GRP_099",
+                  "TRD_GRP_100",
+                  "TRD_GRP_101",
+                  "TRD_GRP_102",
+                  "TRD_GRP_103",
+                  "TRD_GRP_104",
+                  "TRD_GRP_105",
+                  "TRD_GRP_106",
+                  "TRD_GRP_107",
+                  "TRD_GRP_108",
+                  "TRD_GRP_109",
+                  "TRD_GRP_110",
+                  "TRD_GRP_111",
+                  "TRD_GRP_112",
+                  "TRD_GRP_113",
+                  "TRD_GRP_114",
+                  "TRD_GRP_115",
+                  "TRD_GRP_116",
+                  "TRD_GRP_117",
+                  "TRD_GRP_118",
+                  "TRD_GRP_119",
+                  "TRD_GRP_120",
+                  "TRD_GRP_121",
+                  "TRD_GRP_122",
+                  "TRD_GRP_123",
+                  "TRD_GRP_124",
+                  "TRD_GRP_125",
+                  "TRD_GRP_126",
+                  "TRD_GRP_127",
+                  "TRD_GRP_128",
+                  "TRD_GRP_129",
+                  "TRD_GRP_130",
+                  "TRD_GRP_131",
+                  "TRD_GRP_132",
+                  "TRD_GRP_133",
+                  "TRD_GRP_134",
+                  "TRD_GRP_135",
+                  "TRD_GRP_136",
+                  "TRD_GRP_137",
+                  "TRD_GRP_138",
+                  "TRD_GRP_139",
+                  "TRD_GRP_140",
+                  "TRD_GRP_141",
+                  "TRD_GRP_142",
+                  "TRD_GRP_143",
+                  "TRD_GRP_144",
+                  "TRD_GRP_145",
+                  "TRD_GRP_146",
+                  "TRD_GRP_147",
+                  "TRD_GRP_148",
+                  "TRD_GRP_149",
+                  "TRD_GRP_150",
+                  "TRD_GRP_151",
+                  "TRD_GRP_152",
+                  "TRD_GRP_153",
+                  "TRD_GRP_154",
+                  "TRD_GRP_155",
+                  "TRD_GRP_156",
+                  "TRD_GRP_157",
+                  "TRD_GRP_158",
+                  "TRD_GRP_159",
+                  "TRD_GRP_160",
+                  "TRD_GRP_161",
+                  "TRD_GRP_162",
+                  "TRD_GRP_163",
+                  "TRD_GRP_164",
+                  "TRD_GRP_165",
+                  "TRD_GRP_166",
+                  "TRD_GRP_167",
+                  "TRD_GRP_168",
+                  "TRD_GRP_169",
+                  "TRD_GRP_170",
+                  "TRD_GRP_171",
+                  "TRD_GRP_172",
+                  "TRD_GRP_173",
+                  "TRD_GRP_174",
+                  "TRD_GRP_175",
+                  "TRD_GRP_176",
+                  "TRD_GRP_177",
+                  "TRD_GRP_178",
+                  "TRD_GRP_179",
+                  "TRD_GRP_180",
+                  "TRD_GRP_181",
+                  "TRD_GRP_182",
+                  "TRD_GRP_183",
+                  "TRD_GRP_184",
+                  "TRD_GRP_185",
+                  "TRD_GRP_186",
+                  "TRD_GRP_187",
+                  "TRD_GRP_188",
+                  "TRD_GRP_189",
+                  "TRD_GRP_190",
+                  "TRD_GRP_191",
+                  "TRD_GRP_192",
+                  "TRD_GRP_193",
+                  "TRD_GRP_194",
+                  "TRD_GRP_195",
+                  "TRD_GRP_196",
+                  "TRD_GRP_197",
+                  "TRD_GRP_198",
+                  "TRD_GRP_199",
+                  "TRD_GRP_200",
+                  "TRD_GRP_201",
+                  "TRD_GRP_202",
+                  "TRD_GRP_203",
+                  "TRD_GRP_204",
+                  "TRD_GRP_205",
+                  "TRD_GRP_206",
+                  "TRD_GRP_207",
+                  "TRD_GRP_208",
+                  "TRD_GRP_209",
+                  "TRD_GRP_210",
+                  "TRD_GRP_211",
+                  "TRD_GRP_212",
+                  "TRD_GRP_213",
+                  "TRD_GRP_214",
+                  "TRD_GRP_215",
+                  "TRD_GRP_216",
+                  "TRD_GRP_217",
+                  "TRD_GRP_218",
+                  "TRD_GRP_219",
+                  "TRD_GRP_220",
+                  "TRD_GRP_221",
+                  "TRD_GRP_222",
+                  "TRD_GRP_223",
+                  "TRD_GRP_224",
+                  "TRD_GRP_225",
+                  "TRD_GRP_226",
+                  "TRD_GRP_227",
+                  "TRD_GRP_228",
+                  "TRD_GRP_229",
+                  "TRD_GRP_230",
+                  "TRD_GRP_231",
+                  "TRD_GRP_232",
+                  "TRD_GRP_233",
+                  "TRD_GRP_234",
+                  "TRD_GRP_235",
+                  "TRD_GRP_236",
+                  "TRD_GRP_237",
+                  "TRD_GRP_238",
+                  "TRD_GRP_239",
+                  "TRD_GRP_240",
+                  "TRD_GRP_242",
+                  "TRD_GRP_243",
+                  "TRD_GRP_244",
+                  "TRD_GRP_245",
+                  "TRD_GRP_246",
+                  "TRD_GRP_247",
+                  "TRD_GRP_248",
+                  "TRD_GRP_249",
+                  "TRD_GRP_250",
+                  "TRD_GRP_251",
+                  "TRD_GRP_252",
+                  "TRD_GRP_253",
+                  "TRD_GRP_256",
+                  "TRD_GRP_258",
+                  "TRD_GRP_271"
+                ]
+              ],
+              "defaultSelfTradePreventionMode": "EXPIRE_MAKER",
+              "allowedSelfTradePreventionModes": [
+                "EXPIRE_TAKER",
+                "EXPIRE_MAKER",
+                "EXPIRE_BOTH",
+                "DECREMENT",
+                "TRANSFER"
+              ]
+            }
+          ]
+        }
+      },
+      "depth": {
+        "url": "https://data-api.binance.vision/api/v3/depth?symbol=FLOKIUSDT&limit=20",
+        "request_ms": 1792948660706,
+        "received_ms": 1792948661730,
+        "data": {
+          "lastUpdateId": 14050069322,
+          "bids": [
+            [
+              "0.00002303",
+              "59870192.00"
+            ],
+            [
+              "0.00002302",
+              "34964510.00"
+            ],
+            [
+              "0.00002301",
+              "67701902.00"
+            ],
+            [
+              "0.00002300",
+              "70839339.00"
+            ],
+            [
+              "0.00002299",
+              "40671160.00"
+            ],
+            [
+              "0.00002298",
+              "43623198.00"
+            ],
+            [
+              "0.00002297",
+              "63727675.00"
+            ],
+            [
+              "0.00002296",
+              "24950992.00"
+            ],
+            [
+              "0.00002295",
+              "73356563.00"
+            ],
+            [
+              "0.00002294",
+              "43466401.00"
+            ],
+            [
+              "0.00002293",
+              "107291400.00"
+            ],
+            [
+              "0.00002292",
+              "40508638.00"
+            ],
+            [
+              "0.00002291",
+              "69718515.00"
+            ],
+            [
+              "0.00002290",
+              "41176871.00"
+            ],
+            [
+              "0.00002288",
+              "23172330.00"
+            ],
+            [
+              "0.00002287",
+              "17531022.00"
+            ],
+            [
+              "0.00002286",
+              "200000.00"
+            ],
+            [
+              "0.00002285",
+              "45472764.00"
+            ],
+            [
+              "0.00002284",
+              "329154.00"
+            ],
+            [
+              "0.00002283",
+              "27208233.00"
+            ]
+          ],
+          "asks": [
+            [
+              "0.00002304",
+              "11587863.00"
+            ],
+            [
+              "0.00002305",
+              "48641413.00"
+            ],
+            [
+              "0.00002306",
+              "132821261.00"
+            ],
+            [
+              "0.00002307",
+              "56575537.00"
+            ],
+            [
+              "0.00002308",
+              "90773196.00"
+            ],
+            [
+              "0.00002309",
+              "22931080.00"
+            ],
+            [
+              "0.00002310",
+              "40252166.00"
+            ],
+            [
+              "0.00002311",
+              "100838987.00"
+            ],
+            [
+              "0.00002312",
+              "77578094.00"
+            ],
+            [
+              "0.00002313",
+              "102393077.00"
+            ],
+            [
+              "0.00002314",
+              "51760845.00"
+            ],
+            [
+              "0.00002315",
+              "96063239.00"
+            ],
+            [
+              "0.00002316",
+              "47530226.00"
+            ],
+            [
+              "0.00002317",
+              "100562378.00"
+            ],
+            [
+              "0.00002318",
+              "22076011.00"
+            ],
+            [
+              "0.00002319",
+              "73686994.00"
+            ],
+            [
+              "0.00002320",
+              "17554786.00"
+            ],
+            [
+              "0.00002321",
+              "88468345.00"
+            ],
+            [
+              "0.00002322",
+              "17296651.00"
+            ],
+            [
+              "0.00002323",
+              "73430788.00"
+            ]
+          ]
+        }
+      },
+      "execution_estimates": [
+        {
+          "notional": 10,
+          "covered": true,
+          "roundtrip_book_cost_bps": 4.340277777776791
+        },
+        {
+          "notional": 20,
+          "covered": true,
+          "roundtrip_book_cost_bps": 4.340277777776791
+        },
+        {
+          "notional": 100,
+          "covered": true,
+          "roundtrip_book_cost_bps": 4.340277777776791
+        },
+        {
+          "notional": 200,
+          "covered": true,
+          "roundtrip_book_cost_bps": 4.340277777776791
+        }
+      ]
+    }
+  },
+  "options": {},
+  "errors": {},
+  "note": "Public snapshot, not historical fills. No account fee/eligibility information. No orders sent."
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "symbol": "DOGEUSDT",
+    "spot_months": 40,
+    "funding_months": 40
+  },
+  {
+    "symbol": "SHIBUSDT",
+    "spot_months": 40,
+    "funding_months": 40
+  },
+  {
+    "symbol": "PEPEUSDT",
+    "spot_months": 40,
+    "funding_months": 40
+  },
+  {
+    "symbol": "FLOKIUSDT",
+    "spot_months": 40,
+    "funding_months": 40
+  }
+]

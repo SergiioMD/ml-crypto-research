@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptolab"
+version = "0.1.0"
+description = "Research code for testing whether crypto-market signals survive realistic costs."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Sergio Muñoz" }]
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.0,<3",
+    "pandas>=2.2,<3",
+    "scipy>=1.13,<2",
+    "scikit-learn>=1.5,<2",
+    "joblib>=1.4",
+    "torch>=2.5",
+    "pyarrow>=17",
+    "plotly>=5",
+    "matplotlib>=3.8",
+    "tqdm>=4.66",
+    "pydantic>=2.9,<3",
+    "PyYAML>=6,<7",
+    "websockets>=13",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501", "B905"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["cryptolab"]

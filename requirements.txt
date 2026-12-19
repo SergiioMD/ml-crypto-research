@@ -1,0 +1,17 @@
+# Versions used to produce the saved reports (Python 3.12.7).
+# PyTorch: on a CUDA machine, install the matching wheel from https://pytorch.org first.
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.8.0
+joblib==1.5.2
+threadpoolctl==3.6.0
+torch==2.5.1
+pyarrow==26.0.0
+plotly==7.1.0
+matplotlib==3.10.8
+tqdm==4.67.1
+pydantic==2.14.3
+PyYAML==6.0.3
+websockets==17.3
+requests>=2.31  # only the Binance collector needs it; it was not installed for the saved runs

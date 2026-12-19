@@ -1,0 +1,9 @@
+{
+  "source": "results_train_tcn_pro/best_by_corr.pt (checkpoint, not versioned)",
+  "checkpoint_sha256": "17cacd9bb78f51dfb9c9e2163baaabb79b39ea015d294505c65bfe6b8f920618",
+  "epoch": 6,
+  "corr_reg": 0.2512659171378919,
+  "metric": "Pearson correlation between the regression head and its target on the validation day (2025-12-10), which was also used to select this checkpoint",
+  "feat_dim": 44,
+  "seq_len": 160
+}

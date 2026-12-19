@@ -1,0 +1,29 @@
+# Versioned defaults. No secrets: API keys are read from environment variables
+# (see cryptolab.config.require_secret). Local overrides go in config/local.yaml,
+# which git ignores.
+
+paths:
+  # data_root is not set here. It comes from the CRYPTOLAB_DATA_ROOT environment
+  # variable, or defaults to ~/cryptolab-data. It must be absolute and outside
+  # synced folders such as OneDrive.
+  reports_root: "reports"
+  trials_registry: "reports/trials_registry.jsonl"
+
+logging:
+  level: "INFO"
+  # Subdirectory of data_root for JSON logs.
+  directory: "logs"
+
+# Limits for a small paper-trading account. They request exits; a price gap can
+# exceed them.
+risk:
+  position_eur: 20
+  max_positions: 3
+  max_exposure_eur: 60
+  daily_loss_eur: 10
+  weekly_loss_eur: 20
+  total_loss_eur: 40
+
+# Registered trials allowed per research line and validation period.
+trials:
+  max_per_period: 20

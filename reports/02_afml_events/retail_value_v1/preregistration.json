@@ -1,0 +1,713 @@
+{
+  "train": "2023-2024 then expanding monthly",
+  "selection": "2025, previously inspected development data",
+  "untouched_test": null,
+  "future_requirement": "Freeze before new chronological data or paper trading; 2026 Jan-Sep already inspected",
+  "symbol": "BTCUSDT spot long only",
+  "context": "ETHUSDT closed candles available at the same decision time",
+  "families": [
+    "trend",
+    "dip",
+    "breakout",
+    "absorption"
+  ],
+  "horizons": [
+    48,
+    288
+  ],
+  "models": [
+    "classifier_base",
+    "value_base",
+    "value_context"
+  ],
+  "thresholds": {
+    "classifier": [
+      0.5,
+      0.6
+    ],
+    "value_net_bps": [
+      5.0,
+      15.0
+    ]
+  },
+  "trials": 48,
+  "earlier_trials": "48 AFML variants plus unknown older model/parameter searches",
+  "parameters": {
+    "learning_rate": 0.05,
+    "max_iter": 100,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "l2_regularization": 10.0,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "costs": {
+    "fee": 0.001,
+    "slippage": 0.0001,
+    "half_spread": 5e-05
+  },
+  "capital": 10000.0,
+  "fraction": 0.1,
+  "selection_rule": ">=60 trades, >=6 positive months, both half-years positive, net positive at costs x1.5; maximize worst half-year PnL",
+  "failure_rule": "Best active by same ranking remains explicitly unqualified",
+  "target": "Net return divided by ex-ante risk, squared error; predict net basis points, not just win probability",
+  "code_hashes": {
+    "research/run_expected_value.py": "81d7e40daddcfdde0b20b172048ba6a6138fca61d947022cc4126453fbe6444f",
+    "research/candle_engine.py": "89ece72bbe179a2b5c2b58a3f8b5ad35bde4d730b2efe61f17ace1cc71a360de",
+    "research/market_context.py": "2f034a279b4a752ba952efd8c8ed26e75f79c249c3bfa77e2474605979a3d37b"
+  },
+  "source_manifests": {
+    "BTCUSDT": [
+      {
+        "month": "2023-01",
+        "rows": 8928,
+        "sha256": "0b77520b2fc89c896430fd885bda345a808d61a512ef34ce62cf6a150b81e9ff",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-02",
+        "rows": 8064,
+        "sha256": "337dd3741251bafe88c6e6faf39bcb89b75b6504f9d5ddc67221ee9371a7e7d4",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-03",
+        "rows": 8911,
+        "sha256": "840da3f1dba73d44c483b2c600528ee845366a8f2dec3db1d0be9e128741ec19",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-03.zip",
+        "incomplete_candles_dropped": 1,
+        "gaps": 1
+      },
+      {
+        "month": "2023-04",
+        "rows": 8640,
+        "sha256": "0ce744f9e9712a818b0090572d5541b83c2acec7d67de808ee5a66ff4299b008",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-05",
+        "rows": 8928,
+        "sha256": "d288014d0cde16c31d524dc63a9ed779de6c1a65e08df6b069ced8b688da21e4",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-06",
+        "rows": 8640,
+        "sha256": "781415877a1eaf4b376351bb3dc3cc31bc941b009a7b89a6a833cb6fb757279f",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-07",
+        "rows": 8928,
+        "sha256": "88859cd91277f3e0c9df85bb66f5c2d91273612a7ccd60e2a4be86ea3cc4b84c",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-08",
+        "rows": 8928,
+        "sha256": "a36e0b195d907bf100788f48ebae360ade5a31066bdee8469f610b802ff8e8f0",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-09",
+        "rows": 8640,
+        "sha256": "4058d18e256eb96841c67cb6e27375f0dcee6d2d425b4ad5907f055890ca5761",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-10",
+        "rows": 8928,
+        "sha256": "6a14d2b75ad5020d56c12cd17e90e6661023f34a12fa4173364fd26a9879ae56",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-11",
+        "rows": 8640,
+        "sha256": "dcf1c619885ca4fc351b4c990afe850141563f09e61b386a8d9151ea402575e2",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-12",
+        "rows": 8928,
+        "sha256": "8e3b780eddcff7f19f24f25d799b2affe03113b90457b8caa22a454f065fbf56",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-01",
+        "rows": 8928,
+        "sha256": "a375f811f672ad70de97af533f6e70181647a9e978838b451ac17d5c17313ad8",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-02",
+        "rows": 8352,
+        "sha256": "4bbed105653be96229f6678b3ce3df7366a6ced5aea32285da2bf62ac5f890ed",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-03",
+        "rows": 8928,
+        "sha256": "fd3670210b38640ee9562b7761879fae8cfed3beec7d7313b868cf618ca4c72a",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-03.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-04",
+        "rows": 8640,
+        "sha256": "b41c6d2703ee9e4c8167de082dcd363fac39ed176ebe9eacf7f0109e284a5948",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-05",
+        "rows": 8928,
+        "sha256": "3a9c810274f38b18abda912c3446df51cb160c4c0e376655fb7defb1cacf5de2",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-06",
+        "rows": 8640,
+        "sha256": "627dd48125d89759e498d2db2e523166787bda4dd9a64ca56abf9fba235ba71e",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-07",
+        "rows": 8928,
+        "sha256": "7fcfb7aa22c344f0c6bb0a7d2ae2dbfd1a1e597fc80806daa341068dfdab6586",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-08",
+        "rows": 8928,
+        "sha256": "4ead243e5f862df551e12815d8ddc4c67da711fda253325c36f83a1ff3ef36d7",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-09",
+        "rows": 8640,
+        "sha256": "a9989fa72ee8eba72cdd79b0e251652fcd456a31548a3014a8660b65405bc67a",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-10",
+        "rows": 8928,
+        "sha256": "5cd2d0dcc2dc193fc7b31be69166021fca41b9fce61ab6a0771ce00db864c327",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-11",
+        "rows": 8640,
+        "sha256": "72851d323b0d43f7c8cdf177ca85ded66ec511ed3b1a53e63cca0d2501c75bc0",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-12",
+        "rows": 8928,
+        "sha256": "0a2f70744f9244a066ab4ced934a725d85b247e917cfe22ada218435c1573301",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-01",
+        "rows": 8928,
+        "sha256": "4ed2edba26630a98b6ac6102b41dad00e1542640336f0d571c5a7394b39df983",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-02",
+        "rows": 8064,
+        "sha256": "a4859a5b4ad31f41f3ffad1d9a044154ff529c41983b76432ef3f10981b32415",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-03",
+        "rows": 8928,
+        "sha256": "1eb1fb0c76a0e8302abdec42d54b844bd3c3d6d7e6e69ae434aaa1dea445d54d",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-03.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-04",
+        "rows": 8640,
+        "sha256": "3ba9f1fd519bad5f190dfe0acda0dd57f904ad5eb848378be329b43cf69b5041",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-05",
+        "rows": 8928,
+        "sha256": "a1f4381240c422cda18464a054b34f75bb32bc5bb9137306e6c9d412e1b160aa",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-06",
+        "rows": 8640,
+        "sha256": "7c005bb32458cc9c797244c49d2be734f626561fb40031fba4b86831e95f06d9",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-07",
+        "rows": 8928,
+        "sha256": "8e4890be772dee102d3f5051fc9da5786f1f5203fd5bf251f47d5d8abcf79209",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-08",
+        "rows": 8928,
+        "sha256": "532cd96e6dad9950b359f43bd308dc7e72b36c236875002b594d1eb5dc4d7639",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-09",
+        "rows": 8640,
+        "sha256": "5ff19de79c102825f41d85810660c2ea339c6c6ef407bae5991870741b975fd8",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-10",
+        "rows": 8928,
+        "sha256": "079e33529c01dfd219ce79428d3c5ff5ef9814005be6ccd091ffe73580607fd2",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-11",
+        "rows": 8640,
+        "sha256": "470e5eecf5c2fb18390f5234897f71d9cec61e2bf31d0152948ce985e0ae583d",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-12",
+        "rows": 8928,
+        "sha256": "5f1f3ad19c8f79fe1f5f8e009bf55fcef306c60990a18d0a75d3b568628c2083",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-01",
+        "rows": 8928,
+        "sha256": "0b95c0dd7a22e374604527581a896930058e6d5426e55d34c9ec3e118a6b979e",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-02",
+        "rows": 8064,
+        "sha256": "329314be85423f40b4ddcc77bde1c78c71bd8a7ff5915f342bf972b949e71e34",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-03",
+        "rows": 8928,
+        "sha256": "e4a615e1558cd80acff53593a4659d3addc933bdbed1149ed252b8588aaccb3c",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-03.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-04",
+        "rows": 8640,
+        "sha256": "396a694802d5ce56b78e770d534182ba2b0931932fdd0ced5d5ebbf18fa6398a",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-05",
+        "rows": 8928,
+        "sha256": "06525e8a806eb976d9a9e1e71ccd324033e7cb95f69c8c9b8adf8265ac1e0194",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-06",
+        "rows": 8640,
+        "sha256": "963dd95de6dc9c49727d1c3fb8c4746a22709b2f2abc014f088cdf4571be3b3b",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-07",
+        "rows": 8928,
+        "sha256": "425f6e1a0de85dc99d8a7f17924bcb210c8f92100fb71e5993e1d197577b7053",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-08",
+        "rows": 8928,
+        "sha256": "85b174d0c091ab904341f1cce2f31fd88ebd0f10631678238756aa72d5d9897a",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2026-09",
+        "rows": 8640,
+        "sha256": "4106fc73698fd1851b1821cd0293adc6304f86f0c2e72244e15c41f63c2bde08",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      }
+    ],
+    "ETHUSDT": [
+      {
+        "month": "2023-01",
+        "rows": 8928,
+        "sha256": "128846e4dedbedf4692637e9460cd143afe0dc9184cabea74d193373243caa6f",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-02",
+        "rows": 8064,
+        "sha256": "17d0ce47f0bc993d8183547fec8e8a08408700da265296b86f44bfa8c574ce79",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-03",
+        "rows": 8911,
+        "sha256": "048244294ce3d656c9d29a376cfd244df6f6c604bfe0d070888fa87a528ff0d4",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-03.zip",
+        "incomplete_candles_dropped": 1,
+        "gaps": 1
+      },
+      {
+        "month": "2023-04",
+        "rows": 8640,
+        "sha256": "a7d6f75934374f8b2e60724a84c9818e0ce05cc21aef4369bf8b1e54539a42f1",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-05",
+        "rows": 8928,
+        "sha256": "63f53de454616bd678b7df3a7e66b5172bec0f197d039c3b782fa17df42cd56b",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-06",
+        "rows": 8640,
+        "sha256": "72ac52281cf604c6b0da9fe5dfe15e47ee2d6f6216c5e9bc9ba1ca6963d58607",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-07",
+        "rows": 8928,
+        "sha256": "d37fcd84ce94b5bcef25c467cc83caa17187a955333fdd8e2698c06553893cf4",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-08",
+        "rows": 8928,
+        "sha256": "6b57b67b546d7565361f613985f2006fb6bb2a20b9898932f1a7ed7bd7889da1",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-09",
+        "rows": 8640,
+        "sha256": "cfa30fa2cfb5b52414e92fd4ec43d15b45ccad829a72bd0ec59dc91b626f8a96",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-10",
+        "rows": 8928,
+        "sha256": "cb38c060ae4611abc6c0310a5b54ce43c04a1dee0f29cff796ca3d6f3c7a1ced",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-11",
+        "rows": 8640,
+        "sha256": "3e228a58bd4eae3e3f8dcca5c3abb05d96bf4b0353593748e5c28ba725f1ea50",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2023-12",
+        "rows": 8928,
+        "sha256": "79f3877894684fc7677abe104a75e1d9517b11a0d03a5fc6a6a7062d18a98dfb",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-01",
+        "rows": 8928,
+        "sha256": "4d7c7993753a610111eaf642595593bc494018c1a6d9c56fd2e4637947b0c706",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-02",
+        "rows": 8352,
+        "sha256": "1d8853dad965a879dfbe1337a34b8dd0f5720ea63d08c111baa6fd80b6d8e3e0",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-03",
+        "rows": 8928,
+        "sha256": "60effd672bfd20e90a660e669ab910a73e1efe15e8da3f03025f886c1311a397",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-03.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-04",
+        "rows": 8640,
+        "sha256": "3a1dbd4846d83c1d2c41ad79959aaba7f3ff2eb955d554ec0160b427ba7c29f0",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-05",
+        "rows": 8928,
+        "sha256": "96c249da6af9da772b8f46126ee15fa2335e7f8b384b6f0b92ee5e9eaa4fb187",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-06",
+        "rows": 8640,
+        "sha256": "15bfae49e9b625e93e3ca8279990b0328e813ddf2fe2d1bc0fb5b052a9c3e547",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-07",
+        "rows": 8928,
+        "sha256": "d53523ecc2c405137b0f4f5b1ee38d88b27f340d8a47ff3eb55e331aecefea96",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-08",
+        "rows": 8928,
+        "sha256": "8a95cb8a0ed49c9ad09c07d51512edd8449473ef04af6018cf389ee085679ba4",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-09",
+        "rows": 8640,
+        "sha256": "4a6895e3f5a34f41998487460a6d2aa7aace8985bff0e7acd1cc541d92da9a35",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-10",
+        "rows": 8928,
+        "sha256": "fdc52e4f80900ae74a000d36ea13cb4b43e30851d33a24de8a261c2ed7eae036",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-11",
+        "rows": 8640,
+        "sha256": "f8108737e97a93373c9bf0a4e159222ebf7ba6b6f2d6e04c562563d61a3dcb41",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2024-12",
+        "rows": 8928,
+        "sha256": "f02545d5f40476d577c86560ef93d69aa0ac75c03c92eacec3950abb3d4b5c0d",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-01",
+        "rows": 8928,
+        "sha256": "356e860d31d3bf5cc7e26c1601716052acaee1352bf7cf01492d4da7b2bdaeb6",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-01.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-02",
+        "rows": 8064,
+        "sha256": "c68b0d0e7c09715d072e4bb2fa0645db45fbe7fb864c4f5931856be1a9902e18",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-02.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-03",
+        "rows": 8928,
+        "sha256": "21d758ceba0dbb473adfa418dbd5e02b4b9a4acce9979e8b1d210a3d79866989",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-03.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-04",
+        "rows": 8640,
+        "sha256": "ed08375d54de44373626013aaaaab1de6bdb808591eef827ec82cd7b27dd6f73",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-04.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-05",
+        "rows": 8928,
+        "sha256": "dbc0115192fb99b2fe79c143e05caecbbb7cadaed071e582c7b80b32b7fdf234",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-05.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-06",
+        "rows": 8640,
+        "sha256": "596ef9b08a4f93bf0f4ac4a209227f3b4244d224003be0a78a75ce688d33360c",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-06.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-07",
+        "rows": 8928,
+        "sha256": "29fab801a925af6890bdc00d9d8d487c98b52b5efc37fab1d5b4edb8186e6fcc",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-07.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-08",
+        "rows": 8928,
+        "sha256": "24a7799001d2f962c45bdfbc20384253ab4ed638d1a603400f1705c97df004af",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-08.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-09",
+        "rows": 8640,
+        "sha256": "520cc380795d5488a3c4075e2eb5eda2150f36be1fba75ec849a81c41e3af706",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-09.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-10",
+        "rows": 8928,
+        "sha256": "0b2985915871b2917ba3049b336949dc64f585f0eb85cab388aba8125187f739",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-10.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-11",
+        "rows": 8640,
+        "sha256": "4cb8b830731e3baff6d671e328953af4143ae91ea0cc9a6e79592fe101d3c897",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-11.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      },
+      {
+        "month": "2025-12",
+        "rows": 8928,
+        "sha256": "fc28fa37b6e1be77e0a71e6a5759843a9023b9e4c54f0cce89c3bf491451db91",
+        "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-12.zip",
+        "incomplete_candles_dropped": 0,
+        "gaps": 0
+      }
+    ]
+  }
+}

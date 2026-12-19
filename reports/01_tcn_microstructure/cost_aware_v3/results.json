@@ -1,0 +1,129 @@
+{
+  "selected": "cash",
+  "validation": [
+    {
+      "horizon_seconds": 60,
+      "days": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false,
+          "forecast_diagnostics": {
+            "valid_forecasts": 86100,
+            "max_absolute_forecast_bps": 2.795132569949685,
+            "p99_absolute_forecast_bps": 1.1382309251137575,
+            "minimum_cost_hurdle_bps": 15.010839926267453,
+            "decisions_above_cost_hurdle": 0,
+            "forecast_target_correlation": 0.020576657823352697,
+            "mae_bps": 4.711090386500005
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false,
+          "forecast_diagnostics": {
+            "valid_forecasts": 86100,
+            "max_absolute_forecast_bps": 3.399595724499026,
+            "p99_absolute_forecast_bps": 1.2201997980511137,
+            "minimum_cost_hurdle_bps": 15.010576084617753,
+            "decisions_above_cost_hurdle": 0,
+            "forecast_target_correlation": 0.005257078866480503,
+            "mae_bps": 4.752553585936857
+          }
+        }
+      ]
+    },
+    {
+      "horizon_seconds": 300,
+      "days": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false,
+          "forecast_diagnostics": {
+            "valid_forecasts": 86100,
+            "max_absolute_forecast_bps": 8.005294589887994,
+            "p99_absolute_forecast_bps": 1.8653474898430964,
+            "minimum_cost_hurdle_bps": 15.010839926267453,
+            "decisions_above_cost_hurdle": 0,
+            "forecast_target_correlation": 0.016919207014971665,
+            "mae_bps": 10.225139134168506
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false,
+          "forecast_diagnostics": {
+            "valid_forecasts": 86100,
+            "max_absolute_forecast_bps": 8.031505879983046,
+            "p99_absolute_forecast_bps": 1.9387341876490178,
+            "minimum_cost_hurdle_bps": 15.010576084617753,
+            "decisions_above_cost_hurdle": 0,
+            "forecast_target_correlation": -0.10543872935638238,
+            "mae_bps": 10.437145463013927
+          }
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "day": "2025-12-10",
+      "metrics": {
+        "Net PnL": 0.0,
+        "ROI": 0.0,
+        "Win Rate": 0.0,
+        "Profit Factor": null,
+        "Max Drawdown": 0.0,
+        "Total Trades": 0,
+        "Avg Trade": 0.0,
+        "Costs": 0.0,
+        "Final Equity": 10000.0
+      },
+      "halted": false
+    }
+  ],
+  "conclusion": "No validated trading edge; cash retained."
+}

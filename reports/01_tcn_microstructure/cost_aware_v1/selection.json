@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "policy": {
+    "fee_pct": 0.0004,
+    "slippage_pct": 0.0001,
+    "buffer_bps": 5.0,
+    "position_fraction": 0.1,
+    "session_loss_limit": 0.02,
+    "max_trades": 10,
+    "cooldown_seconds": 30,
+    "max_quote_age_ms": 5000
+  },
+  "train_days": [
+    "2025-12-04",
+    "2025-12-05",
+    "2025-12-06",
+    "2025-12-07"
+  ],
+  "validation_days": [
+    "2025-12-08",
+    "2025-12-09"
+  ],
+  "test_days": [
+    "2025-12-10"
+  ],
+  "candidates": [
+    {
+      "horizon_seconds": 60,
+      "model": {
+        "feature_names": [
+          "imbalance",
+          "spread_bps",
+          "log_depth",
+          "microprice_bps",
+          "return_1",
+          "return_5",
+          "return_15",
+          "return_60",
+          "return_300",
+          "vol_60",
+          "vol_300",
+          "imbalance_15",
+          "imbalance_60"
+        ],
+        "mean": [
+          0.02192817179133114,
+          0.01231751239144895,
+          2.5314139728566687,
+          0.0001341528262460367,
+          0.000899524268999334,
+          -0.008627723984657698,
+          -0.018971042612070985,
+          -0.060633357896735296,
+          -0.30859884437268964,
+          0.522786809661445,
+          0.5541806828304922,
+          0.024688199646982153,
+          0.02446594065701876
+        ],
+        "scale": [
+          0.6216427055415877,
+          0.027716219988620446,
+          0.4032247400666792,
+          0.012714438601267962,
+          0.6849091841185644,
+          1.6961570863373572,
+          3.050959540878768,
+          6.174287333514961,
+          13.650833889122378,
+          0.4195910953817991,
+          0.3886575376395976,
+          0.3860888339018371,
+          0.23826921399757198
+        ],
+        "coef": [
+          0.26858502023129455,
+          -0.0735401696695821,
+          -0.02314351060755706,
+          -0.11826443257668795,
+          0.22595245976885753,
+          -0.13246768637721124,
+          0.04170131123713983,
+          -0.10234277786516106,
+          0.019043858486724487,
+          -0.19227126234781078,
+          0.12314309423543035,
+          0.015389185859024601,
+          -0.09697839482397665
+        ],
+        "intercept": -0.06553702674209255,
+        "horizon_seconds": 60,
+        "ridge_penalty": 100.0,
+        "training_samples": 27084,
+        "training_stride_seconds": 10
+      },
+      "validation": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        }
+      ]
+    },
+    {
+      "horizon_seconds": 300,
+      "model": {
+        "feature_names": [
+          "imbalance",
+          "spread_bps",
+          "log_depth",
+          "microprice_bps",
+          "return_1",
+          "return_5",
+          "return_15",
+          "return_60",
+          "return_300",
+          "vol_60",
+          "vol_300",
+          "imbalance_15",
+          "imbalance_60"
+        ],
+        "mean": [
+          0.02163312578972425,
+          0.012323258805523577,
+          2.5317402537951743,
+          0.00013258817094378292,
+          0.0006393348268413329,
+          -0.00974452733934872,
+          -0.021677149115066605,
+          -0.07066108913955961,
+          -0.34060462237033534,
+          0.5232600849459681,
+          0.5546954172389851,
+          0.024510064962783726,
+          0.024381815383778836
+        ],
+        "scale": [
+          0.6214998726530867,
+          0.02777768883040911,
+          0.4035359488560717,
+          0.012740431540843923,
+          0.6854296164609831,
+          1.6976051549964764,
+          3.05276710709046,
+          6.1750012637397385,
+          13.660016713320584,
+          0.4201089951003892,
+          0.3891994050153275,
+          0.38596414082387903,
+          0.238370200596841
+        ],
+        "coef": [
+          0.32699388966017434,
+          -0.2627176011019471,
+          -0.06444541823350701,
+          -0.4848840003434103,
+          0.24435234903649666,
+          -0.15365249246650503,
+          0.024949124880747266,
+          -0.10996437259926176,
+          0.20158080542388399,
+          0.27209683396447615,
+          -0.5669364619914312,
+          -0.014654228587094182,
+          -0.12330312769808664
+        ],
+        "intercept": -0.3234969366114103,
+        "horizon_seconds": 300,
+        "ridge_penalty": 100.0,
+        "training_samples": 26964,
+        "training_stride_seconds": 10
+      },
+      "validation": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        }
+      ]
+    }
+  ],
+  "selected": "cash",
+  "selection_rule": "Positive net PnL on each validation day, no risk halt, >=20 trades total; otherwise cash",
+  "feature_pipeline": "raw whole snapshots -> completed 1s boundaries -> trailing features; train-only scaling",
+  "historical_test_warning": "Day 10 was previously inspected with the legacy TCN; fresh future data is still needed.",
+  "execution": "1s latency, bid/ask plus slippage, fees on both fills, fixed units, session liquidation",
+  "sources": [
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-04\\BTCUSDT_2025-12-04_full.parquet",
+      "bytes": 50849293,
+      "mtime_ns": 1764921445103026300
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-05\\BTCUSDT_2025-12-05_full.parquet",
+      "bytes": 72473504,
+      "mtime_ns": 1765009260341340900
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-06\\BTCUSDT_2025-12-06_full.parquet",
+      "bytes": 48026581,
+      "mtime_ns": 1765184464071502400
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-07\\BTCUSDT_2025-12-07_full.parquet",
+      "bytes": 74909310,
+      "mtime_ns": 1765185134233447800
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-08\\BTCUSDT_2025-12-08_full.parquet",
+      "bytes": 94825389,
+      "mtime_ns": 1765447749636669500
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-09\\BTCUSDT_2025-12-09_full.parquet",
+      "bytes": 91412893,
+      "mtime_ns": 1765447788605232200
+    },
+    {
+      "path": "data\\raw_merged\\BTCUSDT\\2025-12-10\\BTCUSDT_2025-12-10_full.parquet",
+      "bytes": 92509985,
+      "mtime_ns": 1765448638268884400
+    }
+  ],
+  "implementation_sha256": "1a31b6d2faa122d346bba85c9ed01d8088c3f68290c561b3cad583b018adb0eb"
+}

@@ -1,0 +1,27 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Data and model weights live outside the repository
+data/
+datasets_tcn/
+research_cache/
+logs/
+*.pt
+*.pkl
+*.joblib
+*.ckpt
+*.parquet
+reports/**/*.html
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+config/local.yaml

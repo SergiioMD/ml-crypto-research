@@ -1,0 +1,20 @@
+{
+ "selected": {
+  "age_min": 60,
+  "horizon_min": 5,
+  "rule": "R1",
+  "executed": 79,
+  "bootstrap_p5": -0.050387112749094215
+ },
+ "reason": null,
+ "minimum_executed": 60,
+ "criterion": "highest 5th percentile of the week-block bootstrap (2,000 resamples)",
+ "r3_thresholds": {
+  "2": 150.5,
+  "5": 252.0,
+  "15": 403.5,
+  "60": 507.0
+ },
+ "freeze_git_commit": "7dc648e4bba0d79e6d08207585d6f609de92ffde",
+ "created_utc": "2026-11-12T15:49:33+00:00"
+}

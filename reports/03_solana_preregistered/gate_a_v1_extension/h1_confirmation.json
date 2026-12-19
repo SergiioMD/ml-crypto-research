@@ -1,0 +1,133 @@
+{
+ "selected": {
+  "age_min": 60,
+  "horizon_min": 5,
+  "rule": "R1",
+  "executed": 79,
+  "bootstrap_p5": -0.050387112749094215
+ },
+ "r3_thresholds": {
+  "2": 150.5,
+  "5": 252.0,
+  "15": 403.5,
+  "60": 507.0
+ },
+ "weeks": [
+  "2026-W36",
+  "2026-W37",
+  "2026-W38",
+  "2026-W39",
+  "2026-W40",
+  "2026-W41",
+  "2026-W42",
+  "2026-W43",
+  "2026-W44"
+ ],
+ "counts": {
+  "pools_in_cohort_part_a": 540,
+  "pools_with_files": 242,
+  "pools_failed": 0,
+  "failures": {}
+ },
+ "by_age": {
+  "2": {
+   "pools": 0,
+   "known_state": 0,
+   "operable": 0
+  },
+  "5": {
+   "pools": 0,
+   "known_state": 0,
+   "operable": 0
+  },
+  "15": {
+   "pools": 0,
+   "known_state": 0,
+   "operable": 0
+  },
+  "60": {
+   "pools": 242,
+   "known_state": 218,
+   "operable": 78
+  }
+ },
+ "metrics": {
+  "age_min": 60,
+  "horizon_min": 5,
+  "rule": "R1",
+  "candidates": 61,
+  "executed": 54,
+  "not_entered": 7,
+  "not_entered_by_status": {
+   "dropped": 7
+  },
+  "unknown": 0,
+  "unsold": 0,
+  "sale_capped": 0,
+  "execution_rate": 0.8852459016393442,
+  "mean": -0.009990024140903553,
+  "median": -0.0025694453825853324,
+  "p5": -0.19023505064768806,
+  "p25": -0.007479434185818647,
+  "p75": 0.01728414437710138,
+  "p95": 0.16629783419249375,
+  "prob_below_minus_half": 0.018518518518518517,
+  "bootstrap_p5": -0.051161862618408674,
+  "bootstrap_p95": 0.02526616563699476,
+  "mean_without_top3": -0.024368749420462656,
+  "mean_by_week": {
+   "2026-W36": {
+    "n": 19,
+    "mean": -0.0028693976276706816
+   },
+   "2026-W37": {
+    "n": 10,
+    "mean": -0.001016118496597661
+   },
+   "2026-W38": {
+    "n": 7,
+    "mean": -0.13560162953085628
+   },
+   "2026-W39": {
+    "n": 5,
+    "mean": 0.0881818548806857
+   },
+   "2026-W40": {
+    "n": 4,
+    "mean": 0.0773799724888529
+   },
+   "2026-W41": {
+    "n": 0,
+    "mean": null
+   },
+   "2026-W42": {
+    "n": 2,
+    "mean": -0.010431067570778427
+   },
+   "2026-W43": {
+    "n": 2,
+    "mean": -0.14043530311133431
+   },
+   "2026-W44": {
+    "n": 5,
+    "mean": 0.00514668400086141
+   }
+  },
+  "weighted_mean": -0.006332003133275315,
+  "n_stress": 50,
+  "mean_stress": 0.0012408059734609323,
+  "n_flow_preserving": 54,
+  "mean_flow_preserving": -0.009108360879357201,
+  "n_without_cashback": 53,
+  "mean_without_cashback": -0.009792027521882515,
+  "n_cashback_only": 1,
+  "mean_cashback_only": -0.020483844949018556
+ },
+ "decision": "reduced_scope",
+ "decision_rule": {
+  "continue": "> 0",
+  "reduced_scope": "[-0.025, 0]",
+  "abandon": "< -0.025",
+  "inconclusive": "< 40 ejecutadas"
+ }
+}

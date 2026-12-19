@@ -1,0 +1,16 @@
+{
+  "purged_fit_cutoffs_verified": 288,
+  "candidates": 48,
+  "independent_cash_audit": {
+    "development": {
+      "trades": 47,
+      "reconciled_equity": 10071.694354668049
+    },
+    "retrospective": {
+      "trades": 36,
+      "reconciled_equity": 10054.847991042654
+    }
+  },
+  "model_hash_unchanged": true,
+  "test_suite": "56 tests passed; no live orders; research remains unqualified"
+}

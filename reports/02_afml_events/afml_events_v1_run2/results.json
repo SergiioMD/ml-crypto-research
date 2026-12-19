@@ -1,0 +1,3402 @@
+{
+  "selected": "breakout_3600_meta_050",
+  "qualified_on_validation": false,
+  "candidates": [
+    {
+      "name": "momentum_900_primary",
+      "base": "momentum_900",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 367,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -90.03137984839304,
+            "roi_pct": -0.9003137984839316,
+            "trades": 84,
+            "win_rate": 0.11904761904761904,
+            "profit_factor": 0.09172085121601205,
+            "max_drawdown_pct": -0.9158114850371768,
+            "costs": 83.7919047726442,
+            "final_equity": 9909.968620151607
+          },
+          "stress": {
+            "net_pnl": -131.5298653811442,
+            "roi_pct": -1.3152986538114364,
+            "trades": 84,
+            "win_rate": 0.047619047619047616,
+            "profit_factor": 0.03955939624530784,
+            "max_drawdown_pct": -1.3257920225586806,
+            "costs": 125.32446011654736,
+            "final_equity": 9868.470134618856
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 653,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -76.60770287979904,
+            "roi_pct": -0.7660770287979957,
+            "trades": 99,
+            "win_rate": 0.21212121212121213,
+            "profit_factor": 0.38388074156355045,
+            "max_drawdown_pct": -0.892353871994056,
+            "costs": 98.71088687410881,
+            "final_equity": 9923.392297120201
+          },
+          "stress": {
+            "net_pnl": -125.57522458559652,
+            "roi_pct": -1.2557522458559678,
+            "trades": 99,
+            "win_rate": 0.1717171717171717,
+            "profit_factor": 0.23331032723651274,
+            "max_drawdown_pct": -1.3419635452619372,
+            "costs": 147.56153231277625,
+            "final_equity": 9874.424775414403
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1035,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -113.9506844820171,
+            "roi_pct": -1.1395068448201706,
+            "trades": 87,
+            "win_rate": 0.19540229885057472,
+            "profit_factor": 0.18613912473035196,
+            "max_drawdown_pct": -1.1961749956308387,
+            "costs": 86.59102020417856,
+            "final_equity": 9886.049315517983
+          },
+          "stress": {
+            "net_pnl": -156.81309832622537,
+            "roi_pct": -1.5681309832622503,
+            "trades": 87,
+            "win_rate": 0.16091954022988506,
+            "profit_factor": 0.10663163933020943,
+            "max_drawdown_pct": -1.5999279798587507,
+            "costs": 129.53279450592257,
+            "final_equity": 9843.186901673775
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1340,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -82.73613046266473,
+            "roi_pct": -0.8273613046266504,
+            "trades": 90,
+            "win_rate": 0.23333333333333334,
+            "profit_factor": 0.35510204249084126,
+            "max_drawdown_pct": -0.8286126992988807,
+            "costs": 89.66658411941903,
+            "final_equity": 9917.263869537335
+          },
+          "stress": {
+            "net_pnl": -127.226211429037,
+            "roi_pct": -1.2722621142903678,
+            "trades": 90,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.2244682374873721,
+            "max_drawdown_pct": -1.2722621142903678,
+            "costs": 134.1226572801608,
+            "final_equity": 9872.773788570963
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -363.3258976728739,
+        "cost_stress_pnl": -541.1443997220031,
+        "trades": 360,
+        "positive_days": 0,
+        "worst_day": -113.9506844820171,
+        "worst_drawdown_pct": -1.1961749956308387
+      }
+    },
+    {
+      "name": "momentum_900_meta_050",
+      "base": "momentum_900",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 367,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 653,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1035,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1340,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 0.0,
+        "cost_stress_pnl": 0.0,
+        "trades": 0,
+        "positive_days": 0,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": 0.0
+      }
+    },
+    {
+      "name": "momentum_900_meta_060",
+      "base": "momentum_900",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 367,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 653,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1035,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1340,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 0.0,
+        "cost_stress_pnl": 0.0,
+        "trades": 0,
+        "positive_days": 0,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": 0.0
+      }
+    },
+    {
+      "name": "momentum_3600_primary",
+      "base": "momentum_3600",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 335,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -45.65333465673393,
+            "roi_pct": -0.4565333465673338,
+            "trades": 35,
+            "win_rate": 0.14285714285714285,
+            "profit_factor": 0.2152360949737465,
+            "max_drawdown_pct": -0.5039463462074512,
+            "costs": 34.97753847449513,
+            "final_equity": 9954.346665343266
+          },
+          "stress": {
+            "net_pnl": -63.03977185695658,
+            "roi_pct": -0.6303977185695642,
+            "trades": 35,
+            "win_rate": 0.11428571428571428,
+            "profit_factor": 0.14213965413630297,
+            "max_drawdown_pct": -0.6559955104060045,
+            "costs": 52.38623090313873,
+            "final_equity": 9936.960228143043
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 616,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -39.341569831252855,
+            "roi_pct": -0.393415698312527,
+            "trades": 39,
+            "win_rate": 0.28205128205128205,
+            "profit_factor": 0.571415692324986,
+            "max_drawdown_pct": -0.39360497293732255,
+            "costs": 38.977640376286516,
+            "final_equity": 9960.658430168747
+          },
+          "stress": {
+            "net_pnl": -58.73459219107099,
+            "roi_pct": -0.5873459219107091,
+            "trades": 39,
+            "win_rate": 0.28205128205128205,
+            "profit_factor": 0.44396305502376193,
+            "max_drawdown_pct": -0.5875348563772476,
+            "costs": 58.37742967388329,
+            "final_equity": 9941.265407808929
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 994,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -45.035387375328355,
+            "roi_pct": -0.4503538737532842,
+            "trades": 27,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 0.3901301982716402,
+            "max_drawdown_pct": -0.649273378962778,
+            "costs": 26.98908899554573,
+            "final_equity": 9954.964612624672
+          },
+          "stress": {
+            "net_pnl": -58.448300013775224,
+            "roi_pct": -0.5844830001377477,
+            "trades": 27,
+            "win_rate": 0.2962962962962963,
+            "profit_factor": 0.2943844566309274,
+            "max_drawdown_pct": -0.7682141478117743,
+            "costs": 40.42966264320051,
+            "final_equity": 9941.551699986225
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1285,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 3.3691816672817367,
+            "roi_pct": 0.033691816672809516,
+            "trades": 30,
+            "win_rate": 0.36666666666666664,
+            "profit_factor": 1.061665961643448,
+            "max_drawdown_pct": -0.4228445449347418,
+            "costs": 30.006219015715153,
+            "final_equity": 10003.369181667282
+          },
+          "stress": {
+            "net_pnl": -11.624370193734649,
+            "roi_pct": -0.11624370193734634,
+            "trades": 30,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 0.8187000893379912,
+            "max_drawdown_pct": -0.512309041179515,
+            "costs": 44.94473864349035,
+            "final_equity": 9988.375629806265
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -126.6611101960334,
+        "cost_stress_pnl": -191.84703425553744,
+        "trades": 131,
+        "positive_days": 1,
+        "worst_day": -45.65333465673393,
+        "worst_drawdown_pct": -0.649273378962778
+      }
+    },
+    {
+      "name": "momentum_3600_meta_050",
+      "base": "momentum_3600",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 335,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -5.499424460311275,
+            "roi_pct": -0.05499424460311264,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.055888578402463196,
+            "costs": 1.0030656005368792,
+            "final_equity": 9994.500575539689
+          },
+          "stress": {
+            "net_pnl": -5.99949976379321,
+            "roi_pct": -0.05999499763793548,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.05999499763793548,
+            "costs": 1.5038148298245373,
+            "final_equity": 9994.000500236207
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 616,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 1.078375510425758,
+            "roi_pct": 0.010783755104259996,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.03328458592144479,
+            "costs": 0.9997552813966377,
+            "final_equity": 10001.078375510426
+          },
+          "stress": {
+            "net_pnl": 0.5789580198415933,
+            "roi_pct": 0.005789580198412025,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.033289576842499,
+            "costs": 1.4988612964053765,
+            "final_equity": 10000.578958019842
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 994,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -12.573731328518988,
+            "roi_pct": -0.12573731328519022,
+            "trades": 6,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.252348193427601,
+            "max_drawdown_pct": -0.15512355623862328,
+            "costs": 6.0027531675741095,
+            "final_equity": 9987.426268671481
+          },
+          "stress": {
+            "net_pnl": -15.566601817143237,
+            "roi_pct": -0.15566601817142978,
+            "trades": 6,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.19391491971112884,
+            "max_drawdown_pct": -0.18006160076794453,
+            "costs": 8.998044320242316,
+            "final_equity": 9984.433398182857
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1285,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -4.9405040313668,
+            "roi_pct": -0.04940504031366588,
+            "trades": 8,
+            "win_rate": 0.625,
+            "profit_factor": 0.6941500092562854,
+            "max_drawdown_pct": -0.2242341333239195,
+            "costs": 8.010635255631128,
+            "final_equity": 9995.059495968633
+          },
+          "stress": {
+            "net_pnl": -8.935224441089304,
+            "roi_pct": -0.08935224441088963,
+            "trades": 8,
+            "win_rate": 0.375,
+            "profit_factor": 0.5094368946049791,
+            "max_drawdown_pct": -0.2590660423415603,
+            "costs": 12.001512988000101,
+            "final_equity": 9991.06477555891
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -21.935284309771305,
+        "cost_stress_pnl": -29.922368002184157,
+        "trades": 16,
+        "positive_days": 1,
+        "worst_day": -12.573731328518988,
+        "worst_drawdown_pct": -0.2242341333239195
+      }
+    },
+    {
+      "name": "momentum_3600_meta_060",
+      "base": "momentum_3600",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 335,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 616,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 994,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 3.3535790890509816,
+            "roi_pct": 0.03353579089051539,
+            "trades": 2,
+            "win_rate": 0.5,
+            "profit_factor": 4.754581941388329,
+            "max_drawdown_pct": -0.08765055547683698,
+            "costs": 1.9993685762909836,
+            "final_equity": 10003.353579089051
+          },
+          "stress": {
+            "net_pnl": 2.3547211558434356,
+            "roi_pct": 0.023547211558438974,
+            "trades": 2,
+            "win_rate": 0.5,
+            "profit_factor": 2.690451844488793,
+            "max_drawdown_pct": -0.09265456687763685,
+            "costs": 2.997418809367569,
+            "final_equity": 10002.354721155843
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1285,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 11.65995793140064,
+            "roi_pct": 0.11659957931400289,
+            "trades": 3,
+            "win_rate": 0.6666666666666666,
+            "profit_factor": 10.255457828312467,
+            "max_drawdown_pct": -0.11231503623053696,
+            "costs": 3.007413028200474,
+            "final_equity": 10011.6599579314
+          },
+          "stress": {
+            "net_pnl": 10.154311361440705,
+            "roi_pct": 0.10154311361441071,
+            "trades": 3,
+            "win_rate": 0.6666666666666666,
+            "profit_factor": 6.771346237895687,
+            "max_drawdown_pct": -0.11729108890572437,
+            "costs": 4.508408318888892,
+            "final_equity": 10010.15431136144
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 15.013537020451622,
+        "cost_stress_pnl": 12.50903251728414,
+        "trades": 5,
+        "positive_days": 2,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": -0.11231503623053696
+      }
+    },
+    {
+      "name": "reversion_900_primary",
+      "base": "reversion_900",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 741,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -94.81348932692163,
+            "roi_pct": -0.9481348932692146,
+            "trades": 102,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.13497080259013222,
+            "max_drawdown_pct": -0.9857506170134922,
+            "costs": 101.58222419502212,
+            "final_equity": 9905.186510673078
+          },
+          "stress": {
+            "net_pnl": -145.16140619462567,
+            "roi_pct": -1.4516140619462603,
+            "trades": 102,
+            "win_rate": 0.10784313725490197,
+            "profit_factor": 0.04843664721575736,
+            "max_drawdown_pct": -1.4840971860860752,
+            "costs": 151.89896378886442,
+            "final_equity": 9854.838593805374
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1111,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -102.48287759902632,
+            "roi_pct": -1.0248287759902608,
+            "trades": 105,
+            "win_rate": 0.21904761904761905,
+            "profit_factor": 0.28061413407671054,
+            "max_drawdown_pct": -1.0820099739013544,
+            "costs": 104.64310638950184,
+            "final_equity": 9897.517122400974
+          },
+          "stress": {
+            "net_pnl": -154.2660025428322,
+            "roi_pct": -1.5426600254283218,
+            "trades": 105,
+            "win_rate": 0.1619047619047619,
+            "profit_factor": 0.15978254489751975,
+            "max_drawdown_pct": -1.5848030503096355,
+            "costs": 156.4141256628584,
+            "final_equity": 9845.733997457168
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1586,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -88.33473154135754,
+            "roi_pct": -0.883347315413574,
+            "trades": 107,
+            "win_rate": 0.3177570093457944,
+            "profit_factor": 0.3825106072114979,
+            "max_drawdown_pct": -0.9084937019323336,
+            "costs": 106.58886077076093,
+            "final_equity": 9911.665268458642
+          },
+          "stress": {
+            "net_pnl": -141.17901762658948,
+            "roi_pct": -1.4117901762658924,
+            "trades": 107,
+            "win_rate": 0.2336448598130841,
+            "profit_factor": 0.2192500147463885,
+            "max_drawdown_pct": -1.4261442337692998,
+            "costs": 159.35965864208896,
+            "final_equity": 9858.82098237341
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2180,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -94.76865995507251,
+            "roi_pct": -0.9476865995507233,
+            "trades": 110,
+            "win_rate": 0.2545454545454545,
+            "profit_factor": 0.36825251161262734,
+            "max_drawdown_pct": -1.0385245827989609,
+            "costs": 109.49376926002984,
+            "final_equity": 9905.231340044927
+          },
+          "stress": {
+            "net_pnl": -149.05967767242328,
+            "roi_pct": -1.490596776724229,
+            "trades": 110,
+            "win_rate": 0.2,
+            "profit_factor": 0.22103498483183007,
+            "max_drawdown_pct": -1.4973106820311166,
+            "costs": 163.68783627219184,
+            "final_equity": 9850.940322327577
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -380.399758422378,
+        "cost_stress_pnl": -589.6661040364706,
+        "trades": 424,
+        "positive_days": 0,
+        "worst_day": -102.48287759902632,
+        "worst_drawdown_pct": -1.0820099739013544
+      }
+    },
+    {
+      "name": "reversion_900_meta_050",
+      "base": "reversion_900",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 741,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1111,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1586,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2180,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -0.8564506044876907,
+            "roi_pct": -0.008564506044872466,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.028343551634557596,
+            "costs": 1.0006891125215174,
+            "final_equity": 9999.143549395512
+          },
+          "stress": {
+            "net_pnl": -1.3560615873611823,
+            "roi_pct": -0.013560615873609017,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.03334163946677737,
+            "costs": 1.5002784765577342,
+            "final_equity": 9998.643938412639
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -0.8564506044876907,
+        "cost_stress_pnl": -1.3560615873611823,
+        "trades": 1,
+        "positive_days": 0,
+        "worst_day": -0.8564506044876907,
+        "worst_drawdown_pct": -0.028343551634557596
+      }
+    },
+    {
+      "name": "reversion_900_meta_060",
+      "base": "reversion_900",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 741,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1111,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1586,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2180,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 0.0,
+        "cost_stress_pnl": 0.0,
+        "trades": 0,
+        "positive_days": 0,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": 0.0
+      }
+    },
+    {
+      "name": "reversion_3600_primary",
+      "base": "reversion_3600",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 701,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -21.367510774509356,
+            "roi_pct": -0.21367510774509269,
+            "trades": 32,
+            "win_rate": 0.34375,
+            "profit_factor": 0.44858372328271906,
+            "max_drawdown_pct": -0.2518464124309894,
+            "costs": 31.985517379266362,
+            "final_equity": 9978.63248922549
+          },
+          "stress": {
+            "net_pnl": -37.310749737911465,
+            "roi_pct": -0.3731074973791104,
+            "trades": 32,
+            "win_rate": 0.21875,
+            "profit_factor": 0.2596727715482921,
+            "max_drawdown_pct": -0.41122352845178733,
+            "costs": 47.91373682913459,
+            "final_equity": 9962.689250262089
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1054,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -66.07019637619123,
+            "roi_pct": -0.6607019637619116,
+            "trades": 35,
+            "win_rate": 0.2857142857142857,
+            "profit_factor": 0.27555989966081773,
+            "max_drawdown_pct": -0.7267795993764592,
+            "costs": 35.0212184140912,
+            "final_equity": 9933.929803623809
+          },
+          "stress": {
+            "net_pnl": -83.42246873422482,
+            "roi_pct": -0.8342246873422443,
+            "trades": 35,
+            "win_rate": 0.2571428571428571,
+            "profit_factor": 0.1973272041733729,
+            "max_drawdown_pct": -0.9001967947731115,
+            "costs": 52.41603034092071,
+            "final_equity": 9916.577531265775
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1508,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -60.16252683809216,
+            "roi_pct": -0.6016252683809231,
+            "trades": 34,
+            "win_rate": 0.29411764705882354,
+            "profit_factor": 0.3375750104057966,
+            "max_drawdown_pct": -0.6711891122789027,
+            "costs": 33.98194036555756,
+            "final_equity": 9939.837473161908
+          },
+          "stress": {
+            "net_pnl": -77.02875758052869,
+            "roi_pct": -0.7702875758052841,
+            "trades": 34,
+            "win_rate": 0.29411764705882354,
+            "profit_factor": 0.24980091613461144,
+            "max_drawdown_pct": -0.8347451346545798,
+            "costs": 50.87427781881589,
+            "final_equity": 9922.971242419471
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2081,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 28.038413690794187,
+            "roi_pct": 0.28038413690794073,
+            "trades": 29,
+            "win_rate": 0.41379310344827586,
+            "profit_factor": 1.5786205477623239,
+            "max_drawdown_pct": -0.30658037360614676,
+            "costs": 29.1057294224202,
+            "final_equity": 10028.038413690794
+          },
+          "stress": {
+            "net_pnl": 13.503570311257135,
+            "roi_pct": 0.13503570311257374,
+            "trades": 29,
+            "win_rate": 0.3793103448275862,
+            "profit_factor": 1.236349784805019,
+            "max_drawdown_pct": -0.37129954550758626,
+            "costs": 43.58213589379843,
+            "final_equity": 10013.503570311257
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -119.56182029799857,
+        "cost_stress_pnl": -184.25840574140784,
+        "trades": 130,
+        "positive_days": 1,
+        "worst_day": -66.07019637619123,
+        "worst_drawdown_pct": -0.7267795993764592
+      }
+    },
+    {
+      "name": "reversion_3600_meta_050",
+      "base": "reversion_3600",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 701,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -9.809946212848445,
+            "roi_pct": -0.09809946212848697,
+            "trades": 22,
+            "win_rate": 0.5,
+            "profit_factor": 0.5430998201890805,
+            "max_drawdown_pct": -0.18818146816219627,
+            "costs": 21.99308034280474,
+            "final_equity": 9990.190053787152
+          },
+          "stress": {
+            "net_pnl": -20.78443583146509,
+            "roi_pct": -0.2078443583146461,
+            "trades": 22,
+            "win_rate": 0.18181818181818182,
+            "profit_factor": 0.2731283374872679,
+            "max_drawdown_pct": -0.24802345215696464,
+            "costs": 32.955124613439125,
+            "final_equity": 9979.215564168535
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1054,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -35.59603594347027,
+            "roi_pct": -0.35596035943470383,
+            "trades": 11,
+            "win_rate": 0.18181818181818182,
+            "profit_factor": 0.09392265939037146,
+            "max_drawdown_pct": -0.40469167949446216,
+            "costs": 11.031573924519494,
+            "final_equity": 9964.40396405653
+          },
+          "stress": {
+            "net_pnl": -41.069756625967784,
+            "roi_pct": -0.4106975662596768,
+            "trades": 11,
+            "win_rate": 0.18181818181818182,
+            "profit_factor": 0.06145438979453041,
+            "max_drawdown_pct": -0.44451626567224567,
+            "costs": 16.518337514229913,
+            "final_equity": 9958.930243374032
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1508,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -61.52022752099947,
+            "roi_pct": -0.6152022752099917,
+            "trades": 25,
+            "win_rate": 0.28,
+            "profit_factor": 0.25328851957560766,
+            "max_drawdown_pct": -0.6791882299411411,
+            "costs": 24.957418071958376,
+            "final_equity": 9938.479772479
+          },
+          "stress": {
+            "net_pnl": -73.92596758096079,
+            "roi_pct": -0.7392596758096115,
+            "trades": 25,
+            "win_rate": 0.28,
+            "profit_factor": 0.19029474206298982,
+            "max_drawdown_pct": -0.8031753386613438,
+            "costs": 37.38697297146331,
+            "final_equity": 9926.07403241904
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2081,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 21.879317552291468,
+            "roi_pct": 0.21879317552291333,
+            "trades": 10,
+            "win_rate": 0.6,
+            "profit_factor": 4.726852624602252,
+            "max_drawdown_pct": -0.10429758412010548,
+            "costs": 10.01122030140494,
+            "final_equity": 10021.879317552291
+          },
+          "stress": {
+            "net_pnl": 16.869464626637637,
+            "roi_pct": 0.16869464626638742,
+            "trades": 10,
+            "win_rate": 0.6,
+            "profit_factor": 3.143721991778061,
+            "max_drawdown_pct": -0.10929843689484464,
+            "costs": 15.005589740273297,
+            "final_equity": 10016.869464626638
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -85.04689212502672,
+        "cost_stress_pnl": -118.91069541175602,
+        "trades": 68,
+        "positive_days": 1,
+        "worst_day": -61.52022752099947,
+        "worst_drawdown_pct": -0.6791882299411411
+      }
+    },
+    {
+      "name": "reversion_3600_meta_060",
+      "base": "reversion_3600",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 701,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -10.923044764380393,
+            "roi_pct": -0.10923044764380441,
+            "trades": 18,
+            "win_rate": 0.4444444444444444,
+            "profit_factor": 0.41294511116403354,
+            "max_drawdown_pct": -0.17975995447283566,
+            "costs": 17.997532241473795,
+            "final_equity": 9989.07695523562
+          },
+          "stress": {
+            "net_pnl": -19.902502969145644,
+            "roi_pct": -0.19902502969145752,
+            "trades": 18,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.1935759814278511,
+            "max_drawdown_pct": -0.23462219194430034,
+            "costs": 26.970762213236384,
+            "final_equity": 9980.097497030854
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 1054,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -27.000589979323195,
+            "roi_pct": -0.2700058997932353,
+            "trades": 6,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.006970628202630125,
+            "max_drawdown_pct": -0.30460299856457373,
+            "costs": 6.007534276638399,
+            "final_equity": 9972.999410020677
+          },
+          "stress": {
+            "net_pnl": -29.99332021882401,
+            "roi_pct": -0.2999332021882406,
+            "trades": 6,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.3295463145173483,
+            "costs": 9.004960756306884,
+            "final_equity": 9970.006679781176
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1508,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -20.704466478571703,
+            "roi_pct": -0.20704466478571604,
+            "trades": 16,
+            "win_rate": 0.375,
+            "profit_factor": 0.46873124973501507,
+            "max_drawdown_pct": -0.27129339969029775,
+            "costs": 16.001616361687432,
+            "final_equity": 9979.295533521428
+          },
+          "stress": {
+            "net_pnl": -28.680437772807636,
+            "roi_pct": -0.2868043777280782,
+            "trades": 16,
+            "win_rate": 0.375,
+            "profit_factor": 0.3474318565388751,
+            "max_drawdown_pct": -0.35101138416836486,
+            "costs": 23.974299704226752,
+            "final_equity": 9971.319562227192
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 2081,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -58.62810122227529,
+        "cost_stress_pnl": -78.57626096077729,
+        "trades": 40,
+        "positive_days": 0,
+        "worst_day": -27.000589979323195,
+        "worst_drawdown_pct": -0.30460299856457373
+      }
+    },
+    {
+      "name": "breakout_900_primary",
+      "base": "breakout_900",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 343,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -105.81700529971022,
+            "roi_pct": -1.0581700529970983,
+            "trades": 96,
+            "win_rate": 0.09375,
+            "profit_factor": 0.09803194256957337,
+            "max_drawdown_pct": -1.082546209877111,
+            "costs": 95.59234151879846,
+            "final_equity": 9894.18299470029
+          },
+          "stress": {
+            "net_pnl": -153.151098471335,
+            "roi_pct": -1.5315109847133468,
+            "trades": 96,
+            "win_rate": 0.052083333333333336,
+            "profit_factor": 0.04969635456115273,
+            "max_drawdown_pct": -1.550838384657638,
+            "costs": 142.95742896054037,
+            "final_equity": 9846.848901528665
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 593,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -59.62204944049881,
+            "roi_pct": -0.5962204944049865,
+            "trades": 95,
+            "win_rate": 0.2,
+            "profit_factor": 0.5191904271325364,
+            "max_drawdown_pct": -0.7876933706253642,
+            "costs": 94.8511153276251,
+            "final_equity": 9940.377950559501
+          },
+          "stress": {
+            "net_pnl": -106.69020677842127,
+            "roi_pct": -1.0669020677842145,
+            "trades": 95,
+            "win_rate": 0.17894736842105263,
+            "profit_factor": 0.34134096195443075,
+            "max_drawdown_pct": -1.2229204321800302,
+            "costs": 141.7703016429285,
+            "final_equity": 9893.309793221579
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 868,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -138.18194425753973,
+            "roi_pct": -1.3818194425753938,
+            "trades": 98,
+            "win_rate": 0.17346938775510204,
+            "profit_factor": 0.15393421044482972,
+            "max_drawdown_pct": -1.3924228733513844,
+            "costs": 97.46754048905079,
+            "final_equity": 9861.81805574246
+          },
+          "stress": {
+            "net_pnl": -186.32957681017433,
+            "roi_pct": -1.863295768101747,
+            "trades": 98,
+            "win_rate": 0.1326530612244898,
+            "profit_factor": 0.08766661429034048,
+            "max_drawdown_pct": -1.8689471180417971,
+            "costs": 145.75324668315082,
+            "final_equity": 9813.670423189826
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1160,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -74.22748624449014,
+            "roi_pct": -0.7422748624449027,
+            "trades": 95,
+            "win_rate": 0.25263157894736843,
+            "profit_factor": 0.42642286466980095,
+            "max_drawdown_pct": -0.7550505701226617,
+            "costs": 94.70599910573598,
+            "final_equity": 9925.77251375551
+          },
+          "stress": {
+            "net_pnl": -121.2299450277078,
+            "roi_pct": -1.2122994502770768,
+            "trades": 95,
+            "win_rate": 0.17894736842105263,
+            "profit_factor": 0.2698891544898366,
+            "max_drawdown_pct": -1.2122994502770768,
+            "costs": 141.63968815224956,
+            "final_equity": 9878.770054972292
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -377.8484852422389,
+        "cost_stress_pnl": -567.4008270876384,
+        "trades": 384,
+        "positive_days": 0,
+        "worst_day": -138.18194425753973,
+        "worst_drawdown_pct": -1.3924228733513844
+      }
+    },
+    {
+      "name": "breakout_900_meta_050",
+      "base": "breakout_900",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 343,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 593,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 868,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -3.9293448354474094,
+            "roi_pct": -0.03929344835447157,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.03929344835447157,
+            "costs": 0.9991441763109083,
+            "final_equity": 9996.070655164553
+          },
+          "stress": {
+            "net_pnl": -4.4272557774093,
+            "roi_pct": -0.044272557774094334,
+            "trades": 1,
+            "win_rate": 0.0,
+            "profit_factor": 0.0,
+            "max_drawdown_pct": -0.044272557774094334,
+            "costs": 1.4977872657697042,
+            "final_equity": 9995.57274422259
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1160,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -3.9293448354474094,
+        "cost_stress_pnl": -4.4272557774093,
+        "trades": 1,
+        "positive_days": 0,
+        "worst_day": -3.9293448354474094,
+        "worst_drawdown_pct": -0.03929344835447157
+      }
+    },
+    {
+      "name": "breakout_900_meta_060",
+      "base": "breakout_900",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 343,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 593,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 868,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1160,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 0.0,
+        "cost_stress_pnl": 0.0,
+        "trades": 0,
+        "positive_days": 0,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": 0.0
+      }
+    },
+    {
+      "name": "breakout_3600_primary",
+      "base": "breakout_3600",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 322,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -46.335549111307046,
+            "roi_pct": -0.46335549111307106,
+            "trades": 37,
+            "win_rate": 0.13513513513513514,
+            "profit_factor": 0.20931267683785756,
+            "max_drawdown_pct": -0.5045816890885457,
+            "costs": 36.9637080254519,
+            "final_equity": 9953.664450888693
+          },
+          "stress": {
+            "net_pnl": -64.718202685086,
+            "roi_pct": -0.6471820268508566,
+            "trades": 37,
+            "win_rate": 0.10810810810810811,
+            "profit_factor": 0.13161922870582599,
+            "max_drawdown_pct": -0.6817142860963243,
+            "costs": 55.364325487021034,
+            "final_equity": 9935.281797314914
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 566,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -24.071075710195146,
+            "roi_pct": -0.24071075710194734,
+            "trades": 34,
+            "win_rate": 0.35294117647058826,
+            "profit_factor": 0.6606712009117506,
+            "max_drawdown_pct": -0.2826169415169999,
+            "costs": 34.10563987932877,
+            "final_equity": 9975.928924289805
+          },
+          "stress": {
+            "net_pnl": -41.008121908436806,
+            "roi_pct": -0.41008121908436834,
+            "trades": 34,
+            "win_rate": 0.3235294117647059,
+            "profit_factor": 0.5004836621901614,
+            "max_drawdown_pct": -0.42250187804171446,
+            "costs": 51.034325578043685,
+            "final_equity": 9958.991878091563
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 835,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -54.02860191316722,
+            "roi_pct": -0.540286019131675,
+            "trades": 32,
+            "win_rate": 0.25,
+            "profit_factor": 0.35135235289475986,
+            "max_drawdown_pct": -0.6018265658086497,
+            "costs": 31.977382833657305,
+            "final_equity": 9945.971398086833
+          },
+          "stress": {
+            "net_pnl": -69.91370905478652,
+            "roi_pct": -0.6991370905478633,
+            "trades": 32,
+            "win_rate": 0.1875,
+            "profit_factor": 0.26702859912895344,
+            "max_drawdown_pct": -0.7456445582803117,
+            "costs": 47.89121150787753,
+            "final_equity": 9930.086290945213
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1120,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -15.395974040004148,
+            "roi_pct": -0.1539597404000448,
+            "trades": 32,
+            "win_rate": 0.25,
+            "profit_factor": 0.7703081910440465,
+            "max_drawdown_pct": -0.512364203643978,
+            "costs": 31.97743087303758,
+            "final_equity": 9984.604025959996
+          },
+          "stress": {
+            "net_pnl": -31.352485818972127,
+            "roi_pct": -0.31352485818971765,
+            "trades": 32,
+            "win_rate": 0.25,
+            "profit_factor": 0.602776577053834,
+            "max_drawdown_pct": -0.6264136698623579,
+            "costs": 47.897528592904514,
+            "final_equity": 9968.647514181028
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -139.83120077467356,
+        "cost_stress_pnl": -206.99251946728145,
+        "trades": 135,
+        "positive_days": 0,
+        "worst_day": -54.02860191316722,
+        "worst_drawdown_pct": -0.6018265658086497
+      }
+    },
+    {
+      "name": "breakout_3600_meta_050",
+      "base": "breakout_3600",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 322,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 1.7097920461310423,
+            "roi_pct": 0.01709792046131753,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.017640393930318243,
+            "costs": 0.9994585812183439,
+            "final_equity": 10001.709792046131
+          },
+          "stress": {
+            "net_pnl": 1.210437700357943,
+            "roi_pct": 0.012104377003585576,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.0179323565568823,
+            "costs": 1.4984068575548681,
+            "final_equity": 10001.210437700358
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 566,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 13.292697397819211,
+            "roi_pct": 0.13292697397819797,
+            "trades": 5,
+            "win_rate": 0.6,
+            "profit_factor": 2.4594097085793,
+            "max_drawdown_pct": -0.12514153642271264,
+            "costs": 5.001359995413585,
+            "final_equity": 10013.29269739782
+          },
+          "stress": {
+            "net_pnl": 10.790472187924024,
+            "roi_pct": 0.10790472187924838,
+            "trades": 5,
+            "win_rate": 0.6,
+            "profit_factor": 2.0675421937758456,
+            "max_drawdown_pct": -0.1401165896084522,
+            "costs": 7.497241159764988,
+            "final_equity": 10010.790472187924
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 835,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -24.88224886694843,
+            "roi_pct": -0.24882248866948675,
+            "trades": 11,
+            "win_rate": 0.2727272727272727,
+            "profit_factor": 0.24243507056812588,
+            "max_drawdown_pct": -0.30046669423996475,
+            "costs": 10.993129522474856,
+            "final_equity": 9975.117751133052
+          },
+          "stress": {
+            "net_pnl": -30.36021100587641,
+            "roi_pct": -0.3036021100587649,
+            "trades": 11,
+            "win_rate": 0.2727272727272727,
+            "profit_factor": 0.17553636467340733,
+            "max_drawdown_pct": -0.35376146364158867,
+            "costs": 16.476452444252836,
+            "final_equity": 9969.639788994124
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1120,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 13.220221878505981,
+            "roi_pct": 0.13220221878504912,
+            "trades": 7,
+            "win_rate": 0.42857142857142855,
+            "profit_factor": 1.6810644739468887,
+            "max_drawdown_pct": -0.17065359224285315,
+            "costs": 7.014794614053191,
+            "final_equity": 10013.220221878506
+          },
+          "stress": {
+            "net_pnl": 9.710182235772663,
+            "roi_pct": 0.0971018223577369,
+            "trades": 7,
+            "win_rate": 0.42857142857142855,
+            "profit_factor": 1.4536219394198249,
+            "max_drawdown_pct": -0.19539573332018056,
+            "costs": 10.514361890255788,
+            "final_equity": 10009.710182235773
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 3.3404624555078044,
+        "cost_stress_pnl": -8.649118881821778,
+        "trades": 24,
+        "positive_days": 3,
+        "worst_day": -24.88224886694843,
+        "worst_drawdown_pct": -0.30046669423996475
+      }
+    },
+    {
+      "name": "breakout_3600_meta_060",
+      "base": "breakout_3600",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 322,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 566,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 1.1710504515940556,
+            "roi_pct": 0.011710504515938247,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.1443488854601438,
+            "costs": 0.9997267193796882,
+            "final_equity": 10001.171050451594
+          },
+          "stress": {
+            "net_pnl": 0.6716422289664479,
+            "roi_pct": 0.0067164222896654024,
+            "trades": 1,
+            "win_rate": 1.0,
+            "profit_factor": null,
+            "max_drawdown_pct": -0.14437050984758004,
+            "costs": 1.4988095803535122,
+            "final_equity": 10000.671642228966
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 835,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -5.695777265000288,
+            "roi_pct": -0.05695777265000146,
+            "trades": 4,
+            "win_rate": 0.25,
+            "profit_factor": 0.42708160117455773,
+            "max_drawdown_pct": -0.11714100270832084,
+            "costs": 3.9976738892033317,
+            "final_equity": 9994.304222735
+          },
+          "stress": {
+            "net_pnl": -7.689400531246065,
+            "roi_pct": -0.0768940053124556,
+            "trades": 4,
+            "win_rate": 0.25,
+            "profit_factor": 0.32762196949033245,
+            "max_drawdown_pct": -0.12709668609989233,
+            "costs": 5.992658988613895,
+            "final_equity": 9992.310599468754
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1120,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 19.764944205002394,
+            "roi_pct": 0.19764944205002966,
+            "trades": 3,
+            "win_rate": 0.6666666666666666,
+            "profit_factor": 982.352496017999,
+            "max_drawdown_pct": -0.08239653657304835,
+            "costs": 3.00688404598079,
+            "final_equity": 10019.764944205002
+          },
+          "stress": {
+            "net_pnl": 18.25786533214159,
+            "roi_pct": 0.182578653321408,
+            "trades": 3,
+            "win_rate": 0.6666666666666666,
+            "profit_factor": 36.1337203236592,
+            "max_drawdown_pct": -0.08235949959464195,
+            "costs": 4.507631925475173,
+            "final_equity": 10018.257865332142
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 15.240217391596161,
+        "cost_stress_pnl": 11.240107029861974,
+        "trades": 8,
+        "positive_days": 2,
+        "worst_day": -5.695777265000288,
+        "worst_drawdown_pct": -0.1443488854601438
+      }
+    },
+    {
+      "name": "absorption_900_primary",
+      "base": "absorption_900",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 595,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -92.60223551628587,
+            "roi_pct": -0.9260223551628588,
+            "trades": 85,
+            "win_rate": 0.12941176470588237,
+            "profit_factor": 0.10802439851463108,
+            "max_drawdown_pct": -0.9260223551628588,
+            "costs": 84.6958116903979,
+            "final_equity": 9907.397764483714
+          },
+          "stress": {
+            "net_pnl": -134.58367640875986,
+            "roi_pct": -1.3458367640875935,
+            "trades": 85,
+            "win_rate": 0.08235294117647059,
+            "profit_factor": 0.05193685539888242,
+            "max_drawdown_pct": -1.3458367640875935,
+            "costs": 126.70200670573303,
+            "final_equity": 9865.41632359124
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 796,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -62.43208464140298,
+            "roi_pct": -0.6243208464140282,
+            "trades": 86,
+            "win_rate": 0.2558139534883721,
+            "profit_factor": 0.4116637656988631,
+            "max_drawdown_pct": -0.6316954250567886,
+            "costs": 85.86258829674708,
+            "final_equity": 9937.567915358597
+          },
+          "stress": {
+            "net_pnl": -105.03752587955569,
+            "roi_pct": -1.050375258795555,
+            "trades": 86,
+            "win_rate": 0.19767441860465115,
+            "profit_factor": 0.24800612899502608,
+            "max_drawdown_pct": -1.0522234313629975,
+            "costs": 128.3950000308993,
+            "final_equity": 9894.962474120444
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1096,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -89.24176433345565,
+            "roi_pct": -0.8924176433345532,
+            "trades": 108,
+            "win_rate": 0.26851851851851855,
+            "profit_factor": 0.38094619901549126,
+            "max_drawdown_pct": -0.9194817195576688,
+            "costs": 107.57854165990848,
+            "final_equity": 9910.758235666544
+          },
+          "stress": {
+            "net_pnl": -142.57709175952004,
+            "roi_pct": -1.4257709175952038,
+            "trades": 108,
+            "win_rate": 0.2037037037037037,
+            "profit_factor": 0.22908142936537854,
+            "max_drawdown_pct": -1.447770449525032,
+            "costs": 160.84616842805448,
+            "final_equity": 9857.42290824048
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1607,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -92.39067549236279,
+            "roi_pct": -0.9239067549236313,
+            "trades": 107,
+            "win_rate": 0.24299065420560748,
+            "profit_factor": 0.3668232333987687,
+            "max_drawdown_pct": -0.9336538660789651,
+            "costs": 106.53707099727555,
+            "final_equity": 9907.609324507637
+          },
+          "stress": {
+            "net_pnl": -145.216192881011,
+            "roi_pct": -1.452161928810114,
+            "trades": 107,
+            "win_rate": 0.19626168224299065,
+            "profit_factor": 0.22229461868033548,
+            "max_drawdown_pct": -1.452161928810114,
+            "costs": 159.28437346793928,
+            "final_equity": 9854.783807118989
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -336.6667599835073,
+        "cost_stress_pnl": -527.4144869288466,
+        "trades": 386,
+        "positive_days": 0,
+        "worst_day": -92.60223551628587,
+        "worst_drawdown_pct": -0.9336538660789651
+      }
+    },
+    {
+      "name": "absorption_900_meta_050",
+      "base": "absorption_900",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 595,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 796,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -10.853826902197397,
+            "roi_pct": -0.10853826902197383,
+            "trades": 5,
+            "win_rate": 0.2,
+            "profit_factor": 0.04576955211968032,
+            "max_drawdown_pct": -0.12559247745587143,
+            "costs": 5.0090565534476585,
+            "final_equity": 9989.146173097803
+          },
+          "stress": {
+            "net_pnl": -13.349624808071894,
+            "roi_pct": -0.13349624808072225,
+            "trades": 5,
+            "win_rate": 0.2,
+            "profit_factor": 0.001562254197684669,
+            "max_drawdown_pct": -0.15054875250217759,
+            "costs": 7.505845728043667,
+            "final_equity": 9986.650375191928
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1096,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1607,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -12.570742952009823,
+            "roi_pct": -0.1257074295200944,
+            "trades": 9,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 0.1647520701300968,
+            "max_drawdown_pct": -0.17290893054503487,
+            "costs": 8.998195133776878,
+            "final_equity": 9987.42925704799
+          },
+          "stress": {
+            "net_pnl": -17.05775572796847,
+            "roi_pct": -0.17057755727968305,
+            "trades": 9,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 0.05444514833597941,
+            "max_drawdown_pct": -0.20279034741202961,
+            "costs": 13.485008309394154,
+            "final_equity": 9982.942244272032
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -23.42456985420722,
+        "cost_stress_pnl": -30.407380536040364,
+        "trades": 14,
+        "positive_days": 0,
+        "worst_day": -12.570742952009823,
+        "worst_drawdown_pct": -0.17290893054503487
+      }
+    },
+    {
+      "name": "absorption_900_meta_060",
+      "base": "absorption_900",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 595,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 796,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1096,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1607,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          },
+          "stress": {
+            "net_pnl": 0.0,
+            "roi_pct": 0.0,
+            "trades": 0,
+            "win_rate": null,
+            "profit_factor": null,
+            "max_drawdown_pct": 0.0,
+            "costs": 0.0,
+            "final_equity": 10000.0
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": 0.0,
+        "cost_stress_pnl": 0.0,
+        "trades": 0,
+        "positive_days": 0,
+        "worst_day": 0.0,
+        "worst_drawdown_pct": 0.0
+      }
+    },
+    {
+      "name": "absorption_3600_primary",
+      "base": "absorption_3600",
+      "variant": "primary",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 570,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -29.251014541059703,
+            "roi_pct": -0.29251014541059606,
+            "trades": 29,
+            "win_rate": 0.2413793103448276,
+            "profit_factor": 0.27739478479587243,
+            "max_drawdown_pct": -0.3033034232209131,
+            "costs": 28.995491789107156,
+            "final_equity": 9970.74898545894
+          },
+          "stress": {
+            "net_pnl": -43.6853134215653,
+            "roi_pct": -0.4368531342156534,
+            "trades": 29,
+            "win_rate": 0.1724137931034483,
+            "profit_factor": 0.15991934462728608,
+            "max_drawdown_pct": -0.4476259354475265,
+            "costs": 43.43388344810792,
+            "final_equity": 9956.314686578435
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 753,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 1.6417141157016886,
+            "roi_pct": 0.016417141157010207,
+            "trades": 30,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 1.0343859712380037,
+            "max_drawdown_pct": -0.2530418422541536,
+            "costs": 30.03473305865043,
+            "final_equity": 10001.641714115702
+          },
+          "stress": {
+            "net_pnl": -13.343307842631475,
+            "roi_pct": -0.1334330784263149,
+            "trades": 30,
+            "win_rate": 0.3,
+            "profit_factor": 0.7698728915433714,
+            "max_drawdown_pct": -0.34267392116688056,
+            "costs": 44.97373111702477,
+            "final_equity": 9986.656692157369
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1029,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -67.71824379250211,
+            "roi_pct": -0.6771824379250169,
+            "trades": 30,
+            "win_rate": 0.2,
+            "profit_factor": 0.27820442452508415,
+            "max_drawdown_pct": -0.7320054666000719,
+            "costs": 29.915725458195734,
+            "final_equity": 9932.281756207498
+          },
+          "stress": {
+            "net_pnl": -82.58759666411424,
+            "roi_pct": -0.825875966641143,
+            "trades": 30,
+            "win_rate": 0.2,
+            "profit_factor": 0.21853605630242,
+            "max_drawdown_pct": -0.8756736174598156,
+            "costs": 44.816536961811906,
+            "final_equity": 9917.412403335886
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1527,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -57.27788158077965,
+            "roi_pct": -0.5727788158077951,
+            "trades": 30,
+            "win_rate": 0.3333333333333333,
+            "profit_factor": 0.3740441744212447,
+            "max_drawdown_pct": -0.6843804586961544,
+            "costs": 29.941176976334766,
+            "final_equity": 9942.72211841922
+          },
+          "stress": {
+            "net_pnl": -72.16943162687858,
+            "roi_pct": -0.7216943162687839,
+            "trades": 30,
+            "win_rate": 0.26666666666666666,
+            "profit_factor": 0.2942548078048078,
+            "max_drawdown_pct": -0.7894060506982492,
+            "costs": 44.852424063050755,
+            "final_equity": 9927.830568373121
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -152.60542579863977,
+        "cost_stress_pnl": -211.7856495551896,
+        "trades": 119,
+        "positive_days": 1,
+        "worst_day": -67.71824379250211,
+        "worst_drawdown_pct": -0.7320054666000719
+      }
+    },
+    {
+      "name": "absorption_3600_meta_050",
+      "base": "absorption_3600",
+      "variant": "meta_050",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 570,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -14.830205635962557,
+            "roi_pct": -0.14830205635962823,
+            "trades": 20,
+            "win_rate": 0.35,
+            "profit_factor": 0.4068794970649655,
+            "max_drawdown_pct": -0.20004969716215237,
+            "costs": 19.998182802816512,
+            "final_equity": 9985.169794364037
+          },
+          "stress": {
+            "net_pnl": -24.803384467128126,
+            "roi_pct": -0.24803384467128042,
+            "trades": 20,
+            "win_rate": 0.2,
+            "profit_factor": 0.23541749037638668,
+            "max_drawdown_pct": -0.2919295322017068,
+            "costs": 29.967402696542027,
+            "final_equity": 9975.196615532872
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 753,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": 1.8438196775823599,
+            "roi_pct": 0.018438196775827365,
+            "trades": 9,
+            "win_rate": 0.4444444444444444,
+            "profit_factor": 1.0747651509350618,
+            "max_drawdown_pct": -0.18271093536410543,
+            "costs": 9.09070056642709,
+            "final_equity": 10001.843819677582
+          },
+          "stress": {
+            "net_pnl": -2.659433189590345,
+            "roi_pct": -0.026594331895901657,
+            "trades": 9,
+            "win_rate": 0.4444444444444444,
+            "profit_factor": 0.9020566384396248,
+            "max_drawdown_pct": -0.1976751396260079,
+            "costs": 13.586727199177846,
+            "final_equity": 9997.34056681041
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1029,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -40.36595722797574,
+            "roi_pct": -0.4036595722797576,
+            "trades": 23,
+            "win_rate": 0.21739130434782608,
+            "profit_factor": 0.40942776938884,
+            "max_drawdown_pct": -0.4807245411906025,
+            "costs": 22.969916117810804,
+            "final_equity": 9959.634042772024
+          },
+          "stress": {
+            "net_pnl": -51.804243751215836,
+            "roi_pct": -0.5180424375121562,
+            "trades": 23,
+            "win_rate": 0.21739130434782608,
+            "profit_factor": 0.3296549354107869,
+            "max_drawdown_pct": -0.5863109117004051,
+            "costs": 34.4177544079633,
+            "final_equity": 9948.195756248784
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1527,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -44.36332797579962,
+            "roi_pct": -0.4436332797579934,
+            "trades": 16,
+            "win_rate": 0.3125,
+            "profit_factor": 0.31256112015782167,
+            "max_drawdown_pct": -0.5195955509980643,
+            "costs": 16.001766840889875,
+            "final_equity": 9955.6366720242
+          },
+          "stress": {
+            "net_pnl": -52.32500009157047,
+            "roi_pct": -0.5232500009157093,
+            "trades": 16,
+            "win_rate": 0.25,
+            "profit_factor": 0.2572732426499829,
+            "max_drawdown_pct": -0.5668618520572544,
+            "costs": 23.980900413459317,
+            "final_equity": 9947.67499990843
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -97.71567116215556,
+        "cost_stress_pnl": -131.59206149950478,
+        "trades": 68,
+        "positive_days": 1,
+        "worst_day": -44.36332797579962,
+        "worst_drawdown_pct": -0.5195955509980643
+      }
+    },
+    {
+      "name": "absorption_3600_meta_060",
+      "base": "absorption_3600",
+      "variant": "meta_060",
+      "folds": [
+        {
+          "day": "2025-12-06",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05"
+          ],
+          "training_events": 570,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -14.942683125358599,
+            "roi_pct": -0.14942683125358514,
+            "trades": 14,
+            "win_rate": 0.21428571428571427,
+            "profit_factor": 0.16346729551831313,
+            "max_drawdown_pct": -0.17028908354786987,
+            "costs": 14.002991102608057,
+            "final_equity": 9985.057316874641
+          },
+          "stress": {
+            "net_pnl": -21.925559004806928,
+            "roi_pct": -0.21925559004807305,
+            "trades": 14,
+            "win_rate": 0.07142857142857142,
+            "profit_factor": 0.08383900666979703,
+            "max_drawdown_pct": -0.24010637913904898,
+            "costs": 20.98671677240693,
+            "final_equity": 9978.074440995193
+          }
+        },
+        {
+          "day": "2025-12-07",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06"
+          ],
+          "training_events": 753,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -20.045692640173,
+            "roi_pct": -0.2004569264017264,
+            "trades": 5,
+            "win_rate": 0.2,
+            "profit_factor": 0.18868226986152592,
+            "max_drawdown_pct": -0.2007360403167846,
+            "costs": 5.013496465223872,
+            "final_equity": 9979.954307359827
+          },
+          "stress": {
+            "net_pnl": -22.544209283300006,
+            "roi_pct": -0.22544209283299477,
+            "trades": 5,
+            "win_rate": 0.2,
+            "profit_factor": 0.155777751591607,
+            "max_drawdown_pct": -0.22572117876099584,
+            "costs": 7.5154508577783385,
+            "final_equity": 9977.4557907167
+          }
+        },
+        {
+          "day": "2025-12-08",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07"
+          ],
+          "training_events": 1029,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -0.9467440949047159,
+            "roi_pct": -0.009467440949051387,
+            "trades": 11,
+            "win_rate": 0.5454545454545454,
+            "profit_factor": 0.95588112008242,
+            "max_drawdown_pct": -0.12497257194897804,
+            "costs": 10.998317105666843,
+            "final_equity": 9999.053255905095
+          },
+          "stress": {
+            "net_pnl": -6.43899321040044,
+            "roi_pct": -0.06438993210400312,
+            "trades": 11,
+            "win_rate": 0.5454545454545454,
+            "profit_factor": 0.7311488024199096,
+            "max_drawdown_pct": -0.14494584843980363,
+            "costs": 16.48454420205562,
+            "final_equity": 9993.5610067896
+          }
+        },
+        {
+          "day": "2025-12-09",
+          "train_days": [
+            "2025-12-04",
+            "2025-12-05",
+            "2025-12-06",
+            "2025-12-07",
+            "2025-12-08"
+          ],
+          "training_events": 1527,
+          "model_fitted": true,
+          "metrics": {
+            "net_pnl": -34.48049079472548,
+            "roi_pct": -0.3448049079472604,
+            "trades": 6,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.1424321999384612,
+            "max_drawdown_pct": -0.3835080614200792,
+            "costs": 6.056827300791456,
+            "final_equity": 9965.519509205275
+          },
+          "stress": {
+            "net_pnl": -37.47209926210962,
+            "roi_pct": -0.3747209926210915,
+            "trades": 6,
+            "win_rate": 0.16666666666666666,
+            "profit_factor": 0.12242922193478249,
+            "max_drawdown_pct": -0.4034683765911762,
+            "costs": 9.05892986830489,
+            "final_equity": 9962.52790073789
+          }
+        }
+      ],
+      "aggregate": {
+        "net_pnl": -70.4156106551618,
+        "cost_stress_pnl": -88.380860760617,
+        "trades": 36,
+        "positive_days": 0,
+        "worst_day": -34.48049079472548,
+        "worst_drawdown_pct": -0.3835080614200792
+      }
+    }
+  ],
+  "test_day": "2025-12-10",
+  "test": {
+    "net_pnl": -0.21146386209511547,
+    "roi_pct": -0.002114638620953624,
+    "trades": 5,
+    "win_rate": 0.4,
+    "profit_factor": 0.9881313412964358,
+    "max_drawdown_pct": -0.2573127791560714,
+    "costs": 5.016075876290091,
+    "final_equity": 9999.788536137905
+  },
+  "test_cost_stress": {
+    "net_pnl": -2.7046772602061537,
+    "roi_pct": -0.027046772602057345,
+    "trades": 5,
+    "win_rate": 0.4,
+    "profit_factor": 0.859903861951766,
+    "max_drawdown_pct": -0.2771392046203247,
+    "costs": 7.506358461556288,
+    "final_equity": 9997.295322739794
+  },
+  "test_unfiltered_primary": {
+    "net_pnl": -69.13735401320082,
+    "roi_pct": -0.691373540132012,
+    "trades": 33,
+    "win_rate": 0.18181818181818182,
+    "profit_factor": 0.24730721379572143,
+    "max_drawdown_pct": -0.738694125501016,
+    "costs": 32.983219479904186,
+    "final_equity": 9930.8626459868
+  },
+  "bootstrap": {
+    "mean_daily_pnl": 0.8351156138769511,
+    "conditional_95pct_interval": [
+      -15.356631180584827,
+      13.256459638162596
+    ],
+    "independent_blocks": 4,
+    "selection_adjusted": false,
+    "interpretation": "Descriptive day-block bootstrap; too few days and selection bias remain."
+  },
+  "active_and_positive_in_test": false,
+  "data_quality": {
+    "2025-12-04": {
+      "rows": 1647646,
+      "duplicate_timestamps": 745091,
+      "seconds": 42729,
+      "stale_observations": 212,
+      "first_timestamp": 1764850053763.0,
+      "last_timestamp": 1764892782272.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-05": {
+      "rows": 2299412,
+      "duplicate_timestamps": 1058563,
+      "seconds": 57323,
+      "stale_observations": 0,
+      "first_timestamp": 1764921876699.0,
+      "last_timestamp": 1764979199993.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-06": {
+      "rows": 1483508,
+      "duplicate_timestamps": 351923,
+      "seconds": 86399,
+      "stale_observations": 0,
+      "first_timestamp": 1764979200095.0,
+      "last_timestamp": 1765065599977.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-07": {
+      "rows": 2326582,
+      "duplicate_timestamps": 907501,
+      "seconds": 86399,
+      "stale_observations": 0,
+      "first_timestamp": 1765065600085.0,
+      "last_timestamp": 1765151999962.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-08": {
+      "rows": 2670757,
+      "duplicate_timestamps": 1084886,
+      "seconds": 86399,
+      "stale_observations": 0,
+      "first_timestamp": 1765152000025.0,
+      "last_timestamp": 1765238399975.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-09": {
+      "rows": 2792352,
+      "duplicate_timestamps": 1170961,
+      "seconds": 86399,
+      "stale_observations": 0,
+      "first_timestamp": 1765238400083.0,
+      "last_timestamp": 1765324799987.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    },
+    "2025-12-10": {
+      "rows": 2745514,
+      "duplicate_timestamps": 1165666,
+      "seconds": 86399,
+      "stale_observations": 0,
+      "first_timestamp": 1765324800068.0,
+      "last_timestamp": 1765411199924.0,
+      "note": "Trade identifiers and reception timestamps absent; trade-volume bars and latency certification deferred."
+    }
+  },
+  "status": "Exploratory chronological audit; no claim of a proven live edge"
+}

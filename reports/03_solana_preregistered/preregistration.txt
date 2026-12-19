@@ -1,0 +1,260 @@
+# Pre-registration — ceiling study (Gate A)
+
+> English translation of the original Spanish document. The SHA256 recorded in the
+> trial registry (`reports/trials_registry.jsonl`, `prereg_sha256 = aa3737ce…`) and in
+> `reports/03_solana_preregistered/*/freeze_summary.json` refers to that original text,
+> not to this file. Commit hashes refer to the private working repository. The
+> section structure (`## Deviations`, `(None.)`) is the one the analysis code expects.
+
+Date: 2026-11-11. Status: **approved on 2026-11-11**, unchanged from the draft
+(commit `443549f`). Simulator frozen at commit `9a84729`. This document is no longer
+edited: every deviation is appended at the end with its date and reason. No result had
+been computed when it was approved.
+
+## Purpose
+
+Decide, with free historical data and before building the collector and the models,
+whether it is worth continuing. It answers three questions:
+
+1. How long does a graduated pool live and how often does it rise? (descriptive)
+2. **H1, survivors:** is there a simple entry rule, between 2 and 60 minutes after
+   migration, with a positive net return?
+3. **H2, floor:** does it pay to buy small tickets in pools that have fallen to the
+   mechanical floor of −95.7%, where the loss is bounded?
+
+## What I have already seen (and therefore does not count as evidence)
+
+- 4 pools migrated on 10 and 11 November 2026: three at the floor, one with 5,877 SOL.
+- 4 pools migrated on 29 July 2026: current real balances of 0.18, 0.19, 0.65 and
+  3.33 SOL (the last one above the floor).
+- Transactions per minute of 6 pools from 10 and 11 November 2026.
+- The AI coding agents used to validate the simulator saw 962 trades from 7 pools.
+
+All those pools are **excluded** from the sample. The study window ends on
+2026-11-01, before the dates of almost all of them.
+
+## Data
+
+**Population.** Successful signatures of the pump.fun migration account between
+Monday 2026-05-25 and Sunday 2026-11-01: 23 complete weeks. The list is already
+downloaded (4.59 M signatures).
+
+**Sample.** Fixed seed `20261111`. Within each week its successful signatures are
+shuffled and classified one by one until **100 standard pools** are collected (real
+migration, quoted in SOL, no *mayhem mode*), with at most 1,000 signatures per week.
+The same number per week makes regimes comparable; aggregate results are also given
+weighted by each week's population.
+
+| Part | Pools | Data | Used for |
+| --- | ---: | --- | --- |
+| A, exact | The first 60 of each week (1,380) | Every trade in the first 130 minutes, with the pool state after each one | H1 |
+| B, candles | All 100 of each week (2,300) | 15 s candles (0–4 h) and 1 min candles (up to 14 days) | Descriptive and H2 |
+
+**Budget, all free.** Helius: up to 25,000 credits for classification and up to
+600,000 for part A (26,000 per week; if a week runs out, it keeps the pools it has
+completed, in their random order). CoinGecko: about 5,000 calls. The oldest weeks are
+downloaded first, because candles older than 180 days stop being available.
+
+If the free CoinGecko quota runs out before the end, the study waits. Nothing is paid
+for.
+
+## Simulated execution (the same for everything)
+
+The phase 2a simulator, frozen at the commit recorded on approval. Default parameters:
+1.6 s latency, 2% slippage tolerance, 10% of transactions not landing, up to 3 sale
+retries, priority fee 0.0001 SOL per transaction, account rent recovered.
+**Pessimistic** sale assumption (against the observed price). Deterministic draws
+derived from the seed, the pool and the rule.
+
+Also reported, without deciding anything: the stress scenario and the optimistic sale
+assumption.
+
+Sizes fixed in SOL so as not to depend on the exchange rate: **0.25 SOL** in H1 (about
+19 EUR) and **0.066 SOL** in H2 (about 5 EUR).
+
+A trade that is "not entered" (rejected, not landed or reverted) does not count in the
+mean but is counted and reported. An unknown state is censored. An impossible sale is
+worth −100%.
+
+## Descriptive (no hypotheses, no thresholds)
+
+With part B: fraction of pools at the floor after 1, 5, 15 and 60 minutes, 6, 24 and
+72 hours and 14 days; distribution of the time to the floor; fraction that ever exceeds
+2×, 5× and 10× the graduation price; all by week.
+
+With part A: transactions per minute, share of failed transactions and the error of
+15 s candles against the exact state.
+
+## H1 — Survivors
+
+**Grid.** Decision age after migration: 2, 5, 15 and 60 minutes. Time exit 5, 30 and
+60 minutes after entry. 12 cells.
+
+**Common condition.** Entry only if the size is safe against a sandwich (effective
+reserve ≥ 40 SOL for 0.25 SOL).
+
+**Rules** (all use only trades before the decision):
+
+| Rule | Condition |
+| --- | --- |
+| R0 | Nothing else |
+| R1, above water | Effective reserve ≥ the pool's initial reserve (price ≥ graduation) |
+| R2, recent flow | Effective reserve higher than 60 s earlier (30 s at age 2 min) |
+| R3, breadth | Distinct buying wallets since migration ≥ the median of the discovery pools at that age |
+| R4, low concentration | The 3 wallets that bought the most SOL account for ≤ 50% of the SOL bought |
+| R5, creator | The creator wallet has not sold in the pool |
+| R6 | R1 to R5 together |
+
+84 combinations.
+
+**Discovery and confirmation.** The first 14 weeks (05-25 to 08-30) are for discovery;
+the last 9 (08-31 to 11-01) for confirmation.
+
+- In discovery the 84 combinations are computed and **one** is selected: the one with
+  the highest 5th percentile of the week-block bootstrap (2,000 resamples) of the mean
+  net return, among those with at least 60 executed trades.
+- The selection is saved. Only then is that combination computed on the confirmation
+  weeks. The other 83 are not computed in confirmation.
+
+**Decision**, from the mean net return in confirmation:
+
+| Result | Decision |
+| --- | --- |
+| Mean > 0 | Continue: collector and models |
+| Mean between −2.5% and 0 | Continue with reduced scope: a model might close the gap; strict trial budget |
+| Mean < −2.5% | Abandon H1 |
+| Fewer than 40 trades in confirmation | Inconclusive: one single extension with new pools from the same weeks is allowed |
+| No combination reaches 60 trades | H1 cannot be evaluated with simple rules; reported and abandoned |
+
+Always reported: number of trades, execution rate, mean, median, 5th, 25th, 75th and
+95th percentiles, probability of losing more than 50%, impossible sales, 90% interval,
+result without the 3 best trades and result by week. And the full table of the 84
+combinations in discovery, losers included.
+
+## H2 — Tickets at the floor
+
+Floor price of each pool: `p_floor = initial price × 0.0428` (the whole supply inside
+the pool). With part B one-minute candles.
+
+| Variant | Entry | Exit |
+| --- | --- | --- |
+| **H2a, quiet floor** | The first time that, at least 60 min after migration, the pool has gone ≥ 30 min without trades with last price ≤ 1.15 × `p_floor`. Buy at the state of that price | When a candle closes ≥ 2× the entry price, sell at the low of the next candle. If that does not happen within 3 days, sell at the last price |
+| **H2b, early revival** | After ≥ 30 min quiet at the floor, a candle closes between 1.3× and 2× `p_floor`. Buy at the high of the next candle, if that high ≤ 2.5 × `p_floor` | As H2a |
+
+One entry per pool and variant. All 23 weeks are used, without selection.
+
+**Decision**, for each variant separately: it passes if the mean net return per ticket
+is > 0, the 2.5th percentile of the week-block bootstrap is > −1%, and the mean is still
+> 0 after removing the 1% of tickets with the largest gain. Otherwise the variant is
+abandoned.
+
+Also reported: fraction of tickets that reach the target, days of capital tied up per
+ticket, and how many tickets per day would fit with 200 EUR.
+
+## Trial accounting
+
+Three trials are registered in the project's registry before anything is computed: the
+selected H1 combination in confirmation, H2a and H2b. The 84 discovery combinations are
+published in full but are not validation trials.
+
+## Order of work
+
+1. Approval of this document and registration of the three trials.
+2. Implementation, by AI coding agents under my specification: sampling and
+   classification; download; analysis code, tested only on synthetic data and on the
+   7 excluded pools.
+3. The hashes of the code and of the downloaded data are saved.
+4. Descriptive and H1 discovery. The selected combination is saved.
+5. H1 confirmation, and H2.
+6. Report with every number, favourable and unfavourable.
+
+## Limitations known in advance
+
+- The H1 rules are deliberately simple. A negative result does not prove that a model
+  cannot find an edge; it proves that no edge is obvious.
+- With 60 pools per week, confirmation may have few trades in the late cells, because
+  many pools will already be dead. It may come out "inconclusive".
+- H2 uses one-minute candles: the exact time of a rise is unknown, so the sale is taken
+  at the low of the next candle.
+- Returns are in SOL; they exclude the SOL/EUR rate and taxes.
+- The period contains a regime change (activity grew fourfold between June and
+  October). Confirmation only measures the recent regime.
+- Past behaviour does not guarantee the future: passing this gate only allows further
+  research, not trading.
+
+## Deviations
+
+All deviations in this list were recorded on 2026-11-11, **before any analysis stage
+was run on real data**: no result existed.
+
+1. **Share of failed transactions (descriptive).** It cannot be computed: the download
+   requests only successful transactions to spend fewer credits. The report states it
+   as "not measurable". It affects no hypothesis.
+2. **Size of part A.** Each pool costs on average about 600–1,200 credits, not the
+   ≈430 assumed. The written budgets are kept (26,000 per week, 600,000 in total), so
+   there will be about 20–45 pools per week instead of 60. This is the case foreseen
+   under "Budget".
+3. ***Cashback* coins.** Some older pools use pump.fun's *cashback* mode: the creator
+   fee was returned to the trader, with the same total per side. They stay in the
+   universe (quoted in SOL and not *mayhem*) and are simulated without that refund,
+   which is pessimistic for them. The report also gives the result with and without
+   them; it decides nothing.
+4. **Clarification of H2b.** The text "after ≥ 30 min quiet at the floor, a candle
+   closes between 1.3× and 2×" is made precise as follows: from a quiet instant at the
+   floor the following candles are scanned; those closing ≤ 1.3× the floor are ignored;
+   the first one closing above 1.3× decides: if it closes ≤ 2× it is the trigger, and if
+   it closes above 2× the episode is void until the next quiet instant at the floor. The
+   first trigger decides the pool: if the next candle has a high above 2.5×, that pool
+   has no entry. H2b does not require the 60 minutes of age of H2a.
+5. **Clock.** Ages, horizons and latencies are measured in real time, using each pool's
+   mean slot duration. This is not a rule change: the first code used a fixed 400 ms per
+   slot and was corrected before use.
+6. **Candle pagination.** A page with fewer than 1,000 candles is not the end of the
+   series; pages are requested until the migration is reached. About 3 calls per pool.
+7. **H2 sensitivities.** Stress in H2 means network costs × 1.5 and a 50% surcharge on
+   pool fees; there is no latency because the state is static.
+8. **Credit cap per pool and budget allocation** (2026-11-11, 18:55, with 35 pools of
+   week W22 downloaded and no result computed). A single pool had 413,900 transactions
+   in its first 98 minutes and used 41,390 credits; the rest ranged from 30 to 3,200
+   (median 340). The original rule finished any pool already started, so I stopped the
+   download. Changes:
+   - **Cap of 6,000 credits per pool** (60,000 transactions). A pool that reaches it
+     keeps what was downloaded and its path ends there: later cells are censored as
+     "unknown". ~~The exceptional pool keeps its 98 minutes.~~ Corrected on 2026-11-11
+     at 23:25, before any result: the exceptional pool is treated like the others and
+     only its first 6,000 credits of data (600 pages) are used. Reason: a uniform rule,
+     and processing its 4,139 pages exhausted the machine's memory.
+   - Week W22 is closed with what it has (62,760 credits, 35 pools).
+   - The remaining 22 weeks go from 26,000 to **24,000 credits** each, so that the
+     600,000 total cap does not leave the last weeks, which are the confirmation weeks,
+     without data.
+   - Bias introduced: pools with extreme activity are censored at late ages. How many
+     and in which weeks will be reported.
+9. **The pessimistic sale is limited to what is physically possible** (2026-11-11,
+   23:30, while reviewing the analysis code; no stage had been run on real data). The
+   pessimistic assumption sells against the observed state, which is a world in which
+   our tokens are not outside the pool. If the observed pool is at or very near the
+   floor, that state is impossible once we hold tokens: the pool cannot contain more
+   than the total supply minus ours. As written, those sales counted as "impossible
+   sale" (−100%), although the money from our own purchase would still be in the pool.
+   Correction, in H1 and H2: if the observed state plus our tokens exceeds the supply,
+   the sale is made against the state in which all other tokens are inside the pool.
+   It is still the worst possible case, but a possible one. The number of sales affected
+   is reported. A sale is still impossible if the real balance is not enough even when
+   others keep their tokens.
+10. **Candle prices in H2** (same date). A candle price includes the fee of the trade
+    that produced it (up to 1.25%), in an unknown direction, and can fall below the
+    physical floor. Conservative correction: to buy, the state is rebuilt from the price
+    × 1.0125, and to sell from the price × 0.9875, never below the floor. The rule
+    thresholds (1.15×, 1.3×–2×, 2.5×, 2× target) still use the candle price as is.
+11. **Single H1 extension** (2026-11-12, approved). Confirmation ended with 36 trades
+    (fewer than 40: inconclusive; mean −1.89%), and the rule allows one single extension
+    with new pools from the same weeks. Size fixed before launching it: 100,000 more
+    credits (total cap 700,000), weeks W36 to W44 only, cap of 35,000 credits per week
+    and the unchanged cap of 6,000 per pool, following the random order already drawn for
+    each week (the W44 pool that was cut off is finished first). The combination does not
+    change (60 min, 5 min, R1). The H1 decision is taken once over all confirmation
+    trades, the 36 already seen plus the new ones, with the same bands; if they still do
+    not reach 40, H1 is closed as inconclusive. H2 and the descriptive statistics are not
+    recomputed to decide. Outputs in `reports/03_solana_preregistered/gate_a_v1_extension`;
+    those in `reports/03_solana_preregistered/gate_a_v1` are not touched.

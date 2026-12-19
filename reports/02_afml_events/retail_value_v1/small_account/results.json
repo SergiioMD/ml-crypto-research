@@ -1,0 +1,1765 @@
+{
+  "selected": "dip_288_value_context_15",
+  "period": "2025; inspected development data, no independent evaluation",
+  "quote_currency": "USDT, not EUR; no EUR conversion, deposit/withdrawal or tax costs",
+  "snapshot": "reports/market_access_2026_10_25.json",
+  "snapshot_captured_at": "2026-10-25T16:52:48.840387+00:00",
+  "assumptions": [
+    "Current exchange filters applied hypothetically to historical prices",
+    "Closed-bar VWAP proxies market-order reference prices; actual exchange checks may differ",
+    "Buy fee deducted in BTC; sell fee in USDT; residual BTC marked separately, not assumed liquidated",
+    "One delayed market position; no leverage, borrowing, or partial fills",
+    "45 USDT absolute peak drawdown requests a delayed exit and blocks entries; overshoot/rejection is possible",
+    "Exposure scenarios are sensitivity analyses; they do not select a strategy or recommend an allocation"
+  ],
+  "scenarios": [
+    {
+      "initial": 100.0,
+      "fraction": 0.1,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 100.13571819324338,
+      "residual_base": 5.73e-06,
+      "residual_mark_value": 0.5022243006,
+      "indicative_equity": 100.63794249384338,
+      "net_marked_pnl": 0.6379424938433829,
+      "cash_change": 0.13571819324337753,
+      "roi_pct": 0.6379424938433909,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 1.2979919942859652,
+      "max_drawdown_pct": -1.2839932772150675
+    },
+    {
+      "initial": 100.0,
+      "fraction": 0.5,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 102.58903245554363,
+      "residual_base": 7.29e-06,
+      "residual_mark_value": 0.6389555238,
+      "indicative_equity": 103.22798797934362,
+      "net_marked_pnl": 3.2279879793436237,
+      "cash_change": 2.589032455543631,
+      "roi_pct": 3.2279879793436272,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 5.802277620926674,
+      "max_drawdown_pct": -5.514203355324931
+    },
+    {
+      "initial": 100.0,
+      "fraction": 1.0,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 106.18541431148513,
+      "residual_base": 3.55e-06,
+      "residual_mark_value": 0.311151181,
+      "indicative_equity": 106.49656549248513,
+      "net_marked_pnl": 6.496565492485132,
+      "cash_change": 6.1854143114851325,
+      "roi_pct": 6.49656549248514,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 11.85698812216799,
+      "max_drawdown_pct": -10.725760112028437
+    },
+    {
+      "initial": 200.0,
+      "fraction": 0.1,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 201.29782510514565,
+      "residual_base": 1.16e-06,
+      "residual_mark_value": 0.1016719352,
+      "indicative_equity": 201.39949704034564,
+      "net_marked_pnl": 1.3994970403456364,
+      "cash_change": 1.2978251051456482,
+      "roi_pct": 0.6997485201728271,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 2.409980661281679,
+      "max_drawdown_pct": -1.1923526209801305
+    },
+    {
+      "initial": 200.0,
+      "fraction": 0.5,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 206.24935449576728,
+      "residual_base": 4.25e-06,
+      "residual_mark_value": 0.372504935,
+      "indicative_equity": 206.62185943076727,
+      "net_marked_pnl": 6.621859430767273,
+      "cash_change": 6.249354495767278,
+      "roi_pct": 3.310929715383626,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 11.716781125542354,
+      "max_drawdown_pct": -5.565674256186837
+    },
+    {
+      "initial": 200.0,
+      "fraction": 1.0,
+      "fee": 0.001,
+      "loss_limit_quote": 45.0,
+      "final_cash": 212.7345035384622,
+      "residual_base": 6.53e-06,
+      "residual_mark_value": 0.5723428766,
+      "indicative_equity": 213.3068464150622,
+      "net_marked_pnl": 13.30684641506221,
+      "cash_change": 12.734503538462207,
+      "roi_pct": 6.653423207531106,
+      "trades": 47,
+      "completed_exits": 47,
+      "rejected": 0,
+      "entry_lock": false,
+      "max_drawdown_quote": 23.69360375421786,
+      "max_drawdown_pct": -10.712062474452965
+    }
+  ],
+  "options_snapshot": {
+    "BTC": {
+      "two_sided_near_atm_2_to_30_days": 182,
+      "within_budget": 101,
+      "median_roundtrip_pct": 20.0,
+      "minimum_contract_sizes": [
+        0.1
+      ],
+      "affordable_contracts": [
+        {
+          "instrument": "BTC-13NOV26-84000-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 137.348389,
+          "spread_pct": 5.8823529411764754,
+          "spread_plus_fee_pct": 9.411764705882357
+        },
+        {
+          "instrument": "BTC-30OCT26-76000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 18.548161399999998,
+          "spread_pct": 8.695652173913047,
+          "spread_plus_fee_pct": 32.608695652173914
+        },
+        {
+          "instrument": "BTC-28OCT26-75000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 5.642907900000001,
+          "spread_pct": 28.57142857142857,
+          "spread_plus_fee_pct": 50.0
+        },
+        {
+          "instrument": "BTC-29OCT26-83000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 32.246592,
+          "spread_pct": 12.5,
+          "spread_plus_fee_pct": 27.500000000000004
+        },
+        {
+          "instrument": "BTC-28OCT26-81000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 112.858158,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 11.428571428571436
+        },
+        {
+          "instrument": "BTC-13NOV26-85000-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 109.07077950000001,
+          "spread_pct": 7.407407407407401,
+          "spread_plus_fee_pct": 11.851851851851846
+        },
+        {
+          "instrument": "BTC-28OCT26-82500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 27.4084098,
+          "spread_pct": 11.764705882352935,
+          "spread_plus_fee_pct": 29.411764705882344
+        },
+        {
+          "instrument": "BTC-28OCT26-77500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 16.122594000000003,
+          "spread_pct": 20.0,
+          "spread_plus_fee_pct": 42.49999999999999
+        },
+        {
+          "instrument": "BTC-28OCT26-79000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 37.081966200000004,
+          "spread_pct": 8.695652173913047,
+          "spread_plus_fee_pct": 21.73913043478261
+        },
+        {
+          "instrument": "BTC-29OCT26-81000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 92.70774449999999,
+          "spread_pct": 4.347826086956526,
+          "spread_plus_fee_pct": 9.565217391304351
+        },
+        {
+          "instrument": "BTC-28OCT26-82000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 181.3791825,
+          "spread_pct": 6.666666666666657,
+          "spread_plus_fee_pct": 9.333333333333323
+        },
+        {
+          "instrument": "BTC-28OCT26-84000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 9.6735564,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-28OCT26-80500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 100.76621250000001,
+          "spread_pct": 8.000000000000007,
+          "spread_plus_fee_pct": 12.800000000000006
+        },
+        {
+          "instrument": "BTC-29OCT26-80000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 84.6462015,
+          "spread_pct": 9.52380952380953,
+          "spread_plus_fee_pct": 15.238095238095244
+        },
+        {
+          "instrument": "BTC-29OCT26-79000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 52.400029499999995,
+          "spread_pct": 7.692307692307685,
+          "spread_plus_fee_pct": 16.923076923076916
+        },
+        {
+          "instrument": "BTC-6NOV26-74000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 48.427896000000004,
+          "spread_pct": 16.666666666666664,
+          "spread_plus_fee_pct": 26.666666666666668
+        },
+        {
+          "instrument": "BTC-29OCT26-87000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 4.8369257999999995,
+          "spread_pct": 33.33333333333333,
+          "spread_plus_fee_pct": 54.166666666666664
+        },
+        {
+          "instrument": "BTC-30OCT26-85000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 15.3222973,
+          "spread_pct": 10.526315789473689,
+          "spread_plus_fee_pct": 34.21052631578948
+        },
+        {
+          "instrument": "BTC-6NOV26-87000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 37.1280536,
+          "spread_pct": 6.521739130434781,
+          "spread_plus_fee_pct": 19.565217391304344
+        },
+        {
+          "instrument": "BTC-6NOV26-84000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 88.784476,
+          "spread_pct": 4.545454545454533,
+          "spread_plus_fee_pct": 9.999999999999988
+        },
+        {
+          "instrument": "BTC-30OCT26-86000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 10.483677100000001,
+          "spread_pct": 15.384615384615374,
+          "spread_plus_fee_pct": 38.46153846153846
+        },
+        {
+          "instrument": "BTC-6NOV26-77000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 92.82013400000001,
+          "spread_pct": 8.695652173913036,
+          "spread_plus_fee_pct": 13.913043478260862
+        },
+        {
+          "instrument": "BTC-29OCT26-79500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 68.5231155,
+          "spread_pct": 11.764705882352951,
+          "spread_plus_fee_pct": 18.823529411764714
+        },
+        {
+          "instrument": "BTC-29OCT26-88000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 4.030824,
+          "spread_pct": 40.00000000000001,
+          "spread_plus_fee_pct": 60.00000000000001
+        },
+        {
+          "instrument": "BTC-29OCT26-85000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 10.4800059,
+          "spread_pct": 7.692307692307695,
+          "spread_plus_fee_pct": 31.73076923076923
+        },
+        {
+          "instrument": "BTC-29OCT26-82500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 44.338486499999995,
+          "spread_pct": 14.545454545454536,
+          "spread_plus_fee_pct": 25.454545454545446
+        },
+        {
+          "instrument": "BTC-28OCT26-76000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 7.2551673,
+          "spread_pct": 22.22222222222222,
+          "spread_plus_fee_pct": 44.44444444444444
+        },
+        {
+          "instrument": "BTC-6NOV26-73000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 36.320922,
+          "spread_pct": 6.666666666666665,
+          "spread_plus_fee_pct": 20.0
+        },
+        {
+          "instrument": "BTC-13NOV26-88000-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 52.51556049999999,
+          "spread_pct": 7.692307692307685,
+          "spread_plus_fee_pct": 16.923076923076916
+        },
+        {
+          "instrument": "BTC-30OCT26-87000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 7.2579303,
+          "spread_pct": 11.111111111111105,
+          "spread_plus_fee_pct": 34.72222222222222
+        },
+        {
+          "instrument": "BTC-30OCT26-88000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 4.8386202,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-29OCT26-79500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 185.41790400000002,
+          "spread_pct": 8.695652173913036,
+          "spread_plus_fee_pct": 11.30434782608695
+        },
+        {
+          "instrument": "BTC-29OCT26-84000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 19.3479552,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-29OCT26-83500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 24.184944,
+          "spread_pct": 13.33333333333334,
+          "spread_plus_fee_pct": 33.333333333333336
+        },
+        {
+          "instrument": "BTC-29OCT26-77500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 25.796937600000003,
+          "spread_pct": 12.500000000000005,
+          "spread_plus_fee_pct": 31.25
+        },
+        {
+          "instrument": "BTC-6NOV26-79000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 149.319346,
+          "spread_pct": 5.405405405405392,
+          "spread_plus_fee_pct": 8.648648648648635
+        },
+        {
+          "instrument": "BTC-28OCT26-81500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 145.103346,
+          "spread_pct": 8.333333333333321,
+          "spread_plus_fee_pct": 11.666666666666655
+        },
+        {
+          "instrument": "BTC-29OCT26-82000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 197.510376,
+          "spread_pct": 8.163265306122454,
+          "spread_plus_fee_pct": 10.612244897959188
+        },
+        {
+          "instrument": "BTC-6NOV26-85000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 68.6068745,
+          "spread_pct": 5.8823529411764754,
+          "spread_plus_fee_pct": 12.941176470588239
+        },
+        {
+          "instrument": "BTC-29OCT26-75000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 9.673851599999999,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-30OCT26-80000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 96.772404,
+          "spread_pct": 8.333333333333341,
+          "spread_plus_fee_pct": 13.333333333333341
+        },
+        {
+          "instrument": "BTC-28OCT26-74000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 4.8367782,
+          "spread_pct": 50.0,
+          "spread_plus_fee_pct": 68.75
+        },
+        {
+          "instrument": "BTC-28OCT26-80000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 133.0114005,
+          "spread_pct": 9.090909090909099,
+          "spread_plus_fee_pct": 12.727272727272734
+        },
+        {
+          "instrument": "BTC-28OCT26-81000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 76.5823215,
+          "spread_pct": 10.526315789473676,
+          "spread_plus_fee_pct": 16.842105263157887
+        },
+        {
+          "instrument": "BTC-30OCT26-80000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 165.31952350000003,
+          "spread_pct": 7.317073170731714,
+          "spread_plus_fee_pct": 10.243902439024396
+        },
+        {
+          "instrument": "BTC-29OCT26-80000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 149.1385455,
+          "spread_pct": 5.405405405405392,
+          "spread_plus_fee_pct": 8.648648648648635
+        },
+        {
+          "instrument": "BTC-6NOV26-83000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 125.1066535,
+          "spread_pct": 6.451612903225801,
+          "spread_plus_fee_pct": 10.322580645161283
+        },
+        {
+          "instrument": "BTC-28OCT26-83500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 13.704046799999999,
+          "spread_pct": 17.647058823529406,
+          "spread_plus_fee_pct": 40.44117647058823
+        },
+        {
+          "instrument": "BTC-6NOV26-88000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 27.4424744,
+          "spread_pct": 8.823529411764703,
+          "spread_plus_fee_pct": 26.470588235294112
+        },
+        {
+          "instrument": "BTC-28OCT26-79500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 52.398430499999996,
+          "spread_pct": 15.384615384615385,
+          "spread_plus_fee_pct": 24.615384615384617
+        },
+        {
+          "instrument": "BTC-30OCT26-79000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 64.514936,
+          "spread_pct": 6.250000000000005,
+          "spread_plus_fee_pct": 13.750000000000007
+        },
+        {
+          "instrument": "BTC-29OCT26-73000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 5.6430801,
+          "spread_pct": 28.57142857142857,
+          "spread_plus_fee_pct": 50.0
+        },
+        {
+          "instrument": "BTC-29OCT26-78500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 40.307715,
+          "spread_pct": 5.999999999999998,
+          "spread_plus_fee_pct": 17.999999999999996
+        },
+        {
+          "instrument": "BTC-28OCT26-80500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 88.673244,
+          "spread_pct": 9.090909090909085,
+          "spread_plus_fee_pct": 14.54545454545454
+        },
+        {
+          "instrument": "BTC-30OCT26-74000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 9.6772404,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-6NOV26-80000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 189.675926,
+          "spread_pct": 4.255319148936175,
+          "spread_plus_fee_pct": 6.808510638297877
+        },
+        {
+          "instrument": "BTC-29OCT26-78000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 32.246592,
+          "spread_pct": 10.000000000000005,
+          "spread_plus_fee_pct": 25.000000000000007
+        },
+        {
+          "instrument": "BTC-28OCT26-88000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 2.4183611999999997,
+          "spread_pct": 66.66666666666666,
+          "spread_plus_fee_pct": 83.33333333333333
+        },
+        {
+          "instrument": "BTC-29OCT26-74000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 7.2554832,
+          "spread_pct": 22.22222222222222,
+          "spread_plus_fee_pct": 44.44444444444444
+        },
+        {
+          "instrument": "BTC-28OCT26-82000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 38.693779199999994,
+          "spread_pct": 8.33333333333332,
+          "spread_plus_fee_pct": 20.83333333333332
+        },
+        {
+          "instrument": "BTC-28OCT26-87000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 3.2244816000000003,
+          "spread_pct": 50.0,
+          "spread_plus_fee_pct": 68.75
+        },
+        {
+          "instrument": "BTC-30OCT26-81000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 108.8689545,
+          "spread_pct": 7.407407407407401,
+          "spread_plus_fee_pct": 11.851851851851846
+        },
+        {
+          "instrument": "BTC-13NOV26-74000-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 76.7535115,
+          "spread_pct": 10.526315789473676,
+          "spread_plus_fee_pct": 16.842105263157887
+        },
+        {
+          "instrument": "BTC-29OCT26-86000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 8.061648,
+          "spread_pct": 20.0,
+          "spread_plus_fee_pct": 42.49999999999999
+        },
+        {
+          "instrument": "BTC-13NOV26-79000-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 193.90360800000002,
+          "spread_pct": 2.0833333333333353,
+          "spread_plus_fee_pct": 4.583333333333335
+        },
+        {
+          "instrument": "BTC-28OCT26-80000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 68.520234,
+          "spread_pct": 11.764705882352951,
+          "spread_plus_fee_pct": 18.823529411764714
+        },
+        {
+          "instrument": "BTC-29OCT26-80500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 116.89237349999999,
+          "spread_pct": 3.4482758620689684,
+          "spread_plus_fee_pct": 7.586206896551725
+        },
+        {
+          "instrument": "BTC-28OCT26-81500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 56.428428,
+          "spread_pct": 14.285714285714285,
+          "spread_plus_fee_pct": 22.857142857142854
+        },
+        {
+          "instrument": "BTC-28OCT26-79500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 169.28528400000002,
+          "spread_pct": 9.52380952380953,
+          "spread_plus_fee_pct": 12.380952380952388
+        },
+        {
+          "instrument": "BTC-28OCT26-83000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 19.346889599999997,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-29OCT26-81000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 128.98468799999998,
+          "spread_pct": 6.250000000000005,
+          "spread_plus_fee_pct": 10.000000000000005
+        },
+        {
+          "instrument": "BTC-29OCT26-81500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 165.26163150000002,
+          "spread_pct": 9.756097560975618,
+          "spread_plus_fee_pct": 12.6829268292683
+        },
+        {
+          "instrument": "BTC-6NOV26-76000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 72.641844,
+          "spread_pct": 11.111111111111102,
+          "spread_plus_fee_pct": 17.77777777777777
+        },
+        {
+          "instrument": "BTC-29OCT26-76000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 14.5109664,
+          "spread_pct": 22.22222222222222,
+          "spread_plus_fee_pct": 44.44444444444444
+        },
+        {
+          "instrument": "BTC-30OCT26-81000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 145.158606,
+          "spread_pct": 5.555555555555541,
+          "spread_plus_fee_pct": 8.888888888888873
+        },
+        {
+          "instrument": "BTC-28OCT26-85000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 4.836722399999999,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "BTC-30OCT26-83000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 40.321835,
+          "spread_pct": 5.999999999999998,
+          "spread_plus_fee_pct": 17.999999999999996
+        },
+        {
+          "instrument": "BTC-28OCT26-77000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 12.091806,
+          "spread_pct": 20.00000000000001,
+          "spread_plus_fee_pct": 42.50000000000001
+        },
+        {
+          "instrument": "BTC-30OCT26-78000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 44.354018499999995,
+          "spread_pct": 10.909090909090907,
+          "spread_plus_fee_pct": 21.818181818181813
+        },
+        {
+          "instrument": "BTC-13NOV26-83000-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 169.665657,
+          "spread_pct": 2.3809523809523827,
+          "spread_plus_fee_pct": 5.23809523809524
+        },
+        {
+          "instrument": "BTC-30OCT26-82000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 68.54711950000001,
+          "spread_pct": 11.764705882352951,
+          "spread_plus_fee_pct": 18.823529411764714
+        },
+        {
+          "instrument": "BTC-30OCT26-77000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 28.2252845,
+          "spread_pct": 5.714285714285717,
+          "spread_plus_fee_pct": 22.857142857142858
+        },
+        {
+          "instrument": "BTC-28OCT26-86000-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 4.030602,
+          "spread_pct": 40.00000000000001,
+          "spread_plus_fee_pct": 60.00000000000001
+        },
+        {
+          "instrument": "BTC-6NOV26-75000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 56.499779000000004,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 15.714285714285719
+        },
+        {
+          "instrument": "BTC-29OCT26-77000-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 20.960284799999997,
+          "spread_pct": 15.384615384615374,
+          "spread_plus_fee_pct": 37.499999999999986
+        },
+        {
+          "instrument": "BTC-13NOV26-86000-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 84.8328285,
+          "spread_pct": 4.761904761904765,
+          "spread_plus_fee_pct": 10.47619047619048
+        },
+        {
+          "instrument": "BTC-13NOV26-78000-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 161.58634,
+          "spread_pct": 5.000000000000004,
+          "spread_plus_fee_pct": 8.000000000000004
+        },
+        {
+          "instrument": "BTC-28OCT26-73000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 3.2244816000000003,
+          "spread_pct": 25.00000000000001,
+          "spread_plus_fee_pct": 46.875000000000014
+        },
+        {
+          "instrument": "BTC-6NOV26-78000-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 117.03408200000001,
+          "spread_pct": 6.896551724137937,
+          "spread_plus_fee_pct": 11.034482758620696
+        },
+        {
+          "instrument": "BTC-29OCT26-80500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 104.80005899999999,
+          "spread_pct": 7.692307692307685,
+          "spread_plus_fee_pct": 12.3076923076923
+        },
+        {
+          "instrument": "BTC-30OCT26-84000-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 24.193101,
+          "spread_pct": 9.999999999999998,
+          "spread_plus_fee_pct": 29.999999999999993
+        },
+        {
+          "instrument": "BTC-30OCT26-75000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 12.902987200000002,
+          "spread_pct": 12.500000000000005,
+          "spread_plus_fee_pct": 35.93750000000001
+        },
+        {
+          "instrument": "BTC-13NOV26-77000-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 133.31026500000004,
+          "spread_pct": 3.030303030303033,
+          "spread_plus_fee_pct": 6.66666666666667
+        },
+        {
+          "instrument": "BTC-6NOV26-86000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 52.463554,
+          "spread_pct": 15.384615384615385,
+          "spread_plus_fee_pct": 24.615384615384617
+        },
+        {
+          "instrument": "BTC-13NOV26-76000-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 113.11174000000001,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 11.428571428571436
+        },
+        {
+          "instrument": "BTC-6NOV26-82000-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 161.42632000000003,
+          "spread_pct": 5.000000000000004,
+          "spread_plus_fee_pct": 8.000000000000004
+        },
+        {
+          "instrument": "BTC-29OCT26-81500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 72.55388699999999,
+          "spread_pct": 11.111111111111102,
+          "spread_plus_fee_pct": 17.77777777777777
+        },
+        {
+          "instrument": "BTC-28OCT26-78500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 27.408093599999997,
+          "spread_pct": 8.823529411764703,
+          "spread_plus_fee_pct": 26.470588235294112
+        },
+        {
+          "instrument": "BTC-30OCT26-73000-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 7.2579303,
+          "spread_pct": 11.111111111111105,
+          "spread_plus_fee_pct": 34.72222222222222
+        },
+        {
+          "instrument": "BTC-29OCT26-82000-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 56.431535999999994,
+          "spread_pct": 14.285714285714285,
+          "spread_plus_fee_pct": 22.857142857142854
+        },
+        {
+          "instrument": "BTC-28OCT26-78000-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 20.9591304,
+          "spread_pct": 15.384615384615374,
+          "spread_plus_fee_pct": 37.499999999999986
+        }
+      ]
+    },
+    "ETH": {
+      "two_sided_near_atm_2_to_30_days": 144,
+      "within_budget": 129,
+      "median_roundtrip_pct": 9.142857142857148,
+      "minimum_contract_sizes": [
+        1
+      ],
+      "affordable_contracts": [
+        {
+          "instrument": "ETH-13NOV26-2200-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 52.82955,
+          "spread_pct": 4.444444444444449,
+          "spread_plus_fee_pct": 7.111111111111115
+        },
+        {
+          "instrument": "ETH-28OCT26-2320-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 30.481619999999996,
+          "spread_pct": 7.692307692307685,
+          "spread_plus_fee_pct": 12.3076923076923
+        },
+        {
+          "instrument": "ETH-29OCT26-2500-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 8.2075,
+          "spread_pct": 11.428571428571434,
+          "spread_plus_fee_pct": 28.571428571428577
+        },
+        {
+          "instrument": "ETH-29OCT26-2500-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 168.83999999999997,
+          "spread_pct": 7.638888888888877,
+          "spread_plus_fee_pct": 8.47222222222221
+        },
+        {
+          "instrument": "ETH-6NOV26-2350-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 87.99787500000001,
+          "spread_pct": 4.0000000000000036,
+          "spread_plus_fee_pct": 5.600000000000003
+        },
+        {
+          "instrument": "ETH-30OCT26-2500-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 11.022205000000001,
+          "spread_pct": 8.510638297872344,
+          "spread_plus_fee_pct": 21.276595744680854
+        },
+        {
+          "instrument": "ETH-28OCT26-2260-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 15.240874999999999,
+          "spread_pct": 15.384615384615385,
+          "spread_plus_fee_pct": 24.615384615384617
+        },
+        {
+          "instrument": "ETH-28OCT26-2540-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 3.28265,
+          "spread_pct": 14.285714285714294,
+          "spread_plus_fee_pct": 37.50000000000001
+        },
+        {
+          "instrument": "ETH-6NOV26-2350-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 90.344485,
+          "spread_pct": 2.5974025974025996,
+          "spread_plus_fee_pct": 4.155844155844158
+        },
+        {
+          "instrument": "ETH-30OCT26-2250-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 23.451500000000003,
+          "spread_pct": 10.000000000000009,
+          "spread_plus_fee_pct": 16.000000000000007
+        },
+        {
+          "instrument": "ETH-29OCT26-2280-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 25.794999999999998,
+          "spread_pct": 9.090909090909085,
+          "spread_plus_fee_pct": 14.54545454545454
+        },
+        {
+          "instrument": "ETH-28OCT26-2500-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 4.6895,
+          "spread_pct": 10.000000000000005,
+          "spread_plus_fee_pct": 33.75
+        },
+        {
+          "instrument": "ETH-29OCT26-2400-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 25.794999999999998,
+          "spread_pct": 9.090909090909085,
+          "spread_plus_fee_pct": 14.54545454545454
+        },
+        {
+          "instrument": "ETH-29OCT26-2460-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 130.1475,
+          "spread_pct": 4.504504504504508,
+          "spread_plus_fee_pct": 5.58558558558559
+        },
+        {
+          "instrument": "ETH-13NOV26-2350-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 110.35506,
+          "spread_pct": 2.1276595744680873,
+          "spread_plus_fee_pct": 3.4042553191489384
+        },
+        {
+          "instrument": "ETH-29OCT26-2360-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 57.4525,
+          "spread_pct": 6.122448979591842,
+          "spread_plus_fee_pct": 8.571428571428577
+        },
+        {
+          "instrument": "ETH-29OCT26-2550-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 5.159000000000001,
+          "spread_pct": 13.63636363636364,
+          "spread_plus_fee_pct": 36.93181818181819
+        },
+        {
+          "instrument": "ETH-6NOV26-2450-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 46.9322,
+          "spread_pct": 5.000000000000004,
+          "spread_plus_fee_pct": 8.000000000000004
+        },
+        {
+          "instrument": "ETH-29OCT26-2140-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 7.7385,
+          "spread_pct": 9.090909090909088,
+          "spread_plus_fee_pct": 27.27272727272727
+        },
+        {
+          "instrument": "ETH-13NOV26-2350-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 109.18107,
+          "spread_pct": 3.2258064516129057,
+          "spread_plus_fee_pct": 4.516129032258067
+        },
+        {
+          "instrument": "ETH-29OCT26-2480-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 10.0835,
+          "spread_pct": 9.302325581395353,
+          "spread_plus_fee_pct": 23.255813953488374
+        },
+        {
+          "instrument": "ETH-29OCT26-2380-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 32.83,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 11.428571428571436
+        },
+        {
+          "instrument": "ETH-28OCT26-2480-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 6.09635,
+          "spread_pct": 11.538461538461537,
+          "spread_plus_fee_pct": 34.13461538461538
+        },
+        {
+          "instrument": "ETH-28OCT26-2460-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 7.737675,
+          "spread_pct": 12.121212121212126,
+          "spread_plus_fee_pct": 30.303030303030308
+        },
+        {
+          "instrument": "ETH-6NOV26-2250-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 50.452115,
+          "spread_pct": 4.651162790697662,
+          "spread_plus_fee_pct": 7.441860465116267
+        },
+        {
+          "instrument": "ETH-28OCT26-2520-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 187.58,
+          "spread_pct": 8.750000000000007,
+          "spread_plus_fee_pct": 9.500000000000007
+        },
+        {
+          "instrument": "ETH-29OCT26-2440-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 114.905,
+          "spread_pct": 6.122448979591842,
+          "spread_plus_fee_pct": 7.346938775510209
+        },
+        {
+          "instrument": "ETH-28OCT26-2440-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 10.3169,
+          "spread_pct": 11.363636363636372,
+          "spread_plus_fee_pct": 25.00000000000001
+        },
+        {
+          "instrument": "ETH-13NOV26-2250-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 166.70657999999997,
+          "spread_pct": 2.816901408450687,
+          "spread_plus_fee_pct": 3.661971830985898
+        },
+        {
+          "instrument": "ETH-29OCT26-2160-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 195.8075,
+          "spread_pct": 3.5928143712574876,
+          "spread_plus_fee_pct": 4.311377245508985
+        },
+        {
+          "instrument": "ETH-29OCT26-2320-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 63.315,
+          "spread_pct": 3.703703703703707,
+          "spread_plus_fee_pct": 5.925925925925929
+        },
+        {
+          "instrument": "ETH-29OCT26-2460-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 12.897499999999999,
+          "spread_pct": 9.090909090909085,
+          "spread_plus_fee_pct": 19.999999999999993
+        },
+        {
+          "instrument": "ETH-6NOV26-2500-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 32.852540000000005,
+          "spread_pct": 3.5714285714285747,
+          "spread_plus_fee_pct": 7.857142857142859
+        },
+        {
+          "instrument": "ETH-28OCT26-2420-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 14.068439999999999,
+          "spread_pct": 16.666666666666664,
+          "spread_plus_fee_pct": 26.666666666666668
+        },
+        {
+          "instrument": "ETH-29OCT26-2150-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 8.442036,
+          "spread_pct": 11.111111111111105,
+          "spread_plus_fee_pct": 27.777777777777768
+        },
+        {
+          "instrument": "ETH-30OCT26-2550-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 7.03545,
+          "spread_pct": 9.999999999999998,
+          "spread_plus_fee_pct": 29.999999999999993
+        },
+        {
+          "instrument": "ETH-28OCT26-2200-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 8.4411,
+          "spread_pct": 11.111111111111105,
+          "spread_plus_fee_pct": 27.777777777777768
+        },
+        {
+          "instrument": "ETH-30OCT26-2250-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 119.60213999999999,
+          "spread_pct": 3.9215686274509705,
+          "spread_plus_fee_pct": 5.098039215686264
+        },
+        {
+          "instrument": "ETH-28OCT26-2440-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 110.20277999999999,
+          "spread_pct": 7.446808510638305,
+          "spread_plus_fee_pct": 8.723404255319156
+        },
+        {
+          "instrument": "ETH-6NOV26-2550-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 24.639405000000004,
+          "spread_pct": 9.52380952380953,
+          "spread_plus_fee_pct": 15.238095238095244
+        },
+        {
+          "instrument": "ETH-28OCT26-2420-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 91.44525,
+          "spread_pct": 6.410256410256417,
+          "spread_plus_fee_pct": 7.948717948717955
+        },
+        {
+          "instrument": "ETH-30OCT26-2300-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 36.349669999999996,
+          "spread_pct": 6.451612903225801,
+          "spread_plus_fee_pct": 10.322580645161283
+        },
+        {
+          "instrument": "ETH-29OCT26-2420-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 21.10509,
+          "spread_pct": 11.111111111111102,
+          "spread_plus_fee_pct": 17.77777777777777
+        },
+        {
+          "instrument": "ETH-30OCT26-2200-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 15.243409999999999,
+          "spread_pct": 15.384615384615385,
+          "spread_plus_fee_pct": 24.615384615384617
+        },
+        {
+          "instrument": "ETH-28OCT26-2220-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 137.167875,
+          "spread_pct": 4.273504273504277,
+          "spread_plus_fee_pct": 5.2991452991453025
+        },
+        {
+          "instrument": "ETH-29OCT26-2420-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 97.31750000000001,
+          "spread_pct": 4.819277108433739,
+          "spread_plus_fee_pct": 6.265060240963859
+        },
+        {
+          "instrument": "ETH-29OCT26-2220-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 15.2425,
+          "spread_pct": 15.384615384615385,
+          "spread_plus_fee_pct": 24.615384615384617
+        },
+        {
+          "instrument": "ETH-30OCT26-2500-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 172.368525,
+          "spread_pct": 7.4829931972788994,
+          "spread_plus_fee_pct": 8.299319727891143
+        },
+        {
+          "instrument": "ETH-13NOV26-2500-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 50.48157,
+          "spread_pct": 2.325581395348823,
+          "spread_plus_fee_pct": 5.116279069767428
+        },
+        {
+          "instrument": "ETH-30OCT26-2150-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 10.084145000000001,
+          "spread_pct": 9.302325581395353,
+          "spread_plus_fee_pct": 23.255813953488374
+        },
+        {
+          "instrument": "ETH-30OCT26-2400-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 31.659525000000002,
+          "spread_pct": 7.407407407407401,
+          "spread_plus_fee_pct": 11.851851851851846
+        },
+        {
+          "instrument": "ETH-28OCT26-2160-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 6.09635,
+          "spread_pct": 11.538461538461537,
+          "spread_plus_fee_pct": 34.13461538461538
+        },
+        {
+          "instrument": "ETH-28OCT26-2120-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 4.6895,
+          "spread_pct": 15.000000000000007,
+          "spread_plus_fee_pct": 38.12500000000001
+        },
+        {
+          "instrument": "ETH-29OCT26-2180-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 10.318000000000001,
+          "spread_pct": 6.818181818181817,
+          "spread_plus_fee_pct": 20.454545454545453
+        },
+        {
+          "instrument": "ETH-13NOV26-2300-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 135.00885,
+          "spread_pct": 1.7391304347826102,
+          "spread_plus_fee_pct": 2.782608695652175
+        },
+        {
+          "instrument": "ETH-6NOV26-2300-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 114.98389000000002,
+          "spread_pct": 2.0408163265306136,
+          "spread_plus_fee_pct": 3.2653061224489814
+        },
+        {
+          "instrument": "ETH-28OCT26-2300-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 23.4475,
+          "spread_pct": 5.000000000000004,
+          "spread_plus_fee_pct": 11.000000000000004
+        },
+        {
+          "instrument": "ETH-29OCT26-2380-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 69.1775,
+          "spread_pct": 5.084745762711857,
+          "spread_plus_fee_pct": 7.118644067796604
+        },
+        {
+          "instrument": "ETH-13NOV26-2400-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 85.70127,
+          "spread_pct": 2.739726027397263,
+          "spread_plus_fee_pct": 4.383561643835619
+        },
+        {
+          "instrument": "ETH-29OCT26-2400-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 83.24749999999999,
+          "spread_pct": 7.0422535211267485,
+          "spread_plus_fee_pct": 8.732394366197171
+        },
+        {
+          "instrument": "ETH-28OCT26-2400-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 76.204375,
+          "spread_pct": 7.692307692307699,
+          "spread_plus_fee_pct": 9.538461538461544
+        },
+        {
+          "instrument": "ETH-29OCT26-2340-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 51.59022,
+          "spread_pct": 4.545454545454533,
+          "spread_plus_fee_pct": 7.272727272727261
+        },
+        {
+          "instrument": "ETH-30OCT26-2200-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 161.81535000000002,
+          "spread_pct": 2.898550724637684,
+          "spread_plus_fee_pct": 3.768115942028988
+        },
+        {
+          "instrument": "ETH-28OCT26-2160-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 193.441875,
+          "spread_pct": 3.030303030303033,
+          "spread_plus_fee_pct": 3.7575757575757605
+        },
+        {
+          "instrument": "ETH-29OCT26-2200-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 12.897499999999999,
+          "spread_pct": 12.727272727272728,
+          "spread_plus_fee_pct": 23.63636363636364
+        },
+        {
+          "instrument": "ETH-28OCT26-2480-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 148.891625,
+          "spread_pct": 9.448818897637793,
+          "spread_plus_fee_pct": 10.393700787401572
+        },
+        {
+          "instrument": "ETH-13NOV26-2550-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 39.91566,
+          "spread_pct": 5.8823529411764754,
+          "spread_plus_fee_pct": 9.411764705882357
+        },
+        {
+          "instrument": "ETH-28OCT26-2360-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 49.23975,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 10.000000000000005
+        },
+        {
+          "instrument": "ETH-13NOV26-2450-C",
+          "dte": 18.629990273296215,
+          "premium_usd": 66.91743,
+          "spread_pct": 3.5087719298245648,
+          "spread_plus_fee_pct": 5.6140350877193015
+        },
+        {
+          "instrument": "ETH-28OCT26-2300-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 70.3425,
+          "spread_pct": 6.666666666666661,
+          "spread_plus_fee_pct": 8.66666666666666
+        },
+        {
+          "instrument": "ETH-29OCT26-2520-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 191.1175,
+          "spread_pct": 8.588957055214731,
+          "spread_plus_fee_pct": 9.325153374233135
+        },
+        {
+          "instrument": "ETH-29OCT26-2260-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 21.104999999999997,
+          "spread_pct": 11.111111111111102,
+          "spread_plus_fee_pct": 17.77777777777777
+        },
+        {
+          "instrument": "ETH-28OCT26-2340-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 43.377874999999996,
+          "spread_pct": 5.405405405405392,
+          "spread_plus_fee_pct": 8.648648648648635
+        },
+        {
+          "instrument": "ETH-6NOV26-2200-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 185.38219,
+          "spread_pct": 3.1645569620253196,
+          "spread_plus_fee_pct": 3.924050632911395
+        },
+        {
+          "instrument": "ETH-29OCT26-2240-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 124.285,
+          "spread_pct": 4.716981132075463,
+          "spread_plus_fee_pct": 5.849056603773576
+        },
+        {
+          "instrument": "ETH-28OCT26-2260-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 101.996625,
+          "spread_pct": 5.747126436781599,
+          "spread_plus_fee_pct": 7.126436781609185
+        },
+        {
+          "instrument": "ETH-28OCT26-2240-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 118.40987500000001,
+          "spread_pct": 3.960396039603964,
+          "spread_plus_fee_pct": 5.148514851485151
+        },
+        {
+          "instrument": "ETH-29OCT26-2300-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 31.6575,
+          "spread_pct": 7.407407407407401,
+          "spread_plus_fee_pct": 11.851851851851846
+        },
+        {
+          "instrument": "ETH-29OCT26-2520-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 6.8004999999999995,
+          "spread_pct": 13.793103448275854,
+          "spread_plus_fee_pct": 34.482758620689644
+        },
+        {
+          "instrument": "ETH-30OCT26-2300-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 82.08025,
+          "spread_pct": 4.285714285714289,
+          "spread_plus_fee_pct": 6.0000000000000036
+        },
+        {
+          "instrument": "ETH-28OCT26-2220-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 10.082381999999999,
+          "spread_pct": 11.627906976744185,
+          "spread_plus_fee_pct": 25.581395348837212
+        },
+        {
+          "instrument": "ETH-13NOV26-2300-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 86.87526,
+          "spread_pct": 2.7027027027027053,
+          "spread_plus_fee_pct": 4.324324324324327
+        },
+        {
+          "instrument": "ETH-29OCT26-2280-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 91.455,
+          "spread_pct": 5.128205128205133,
+          "spread_plus_fee_pct": 6.6666666666666705
+        },
+        {
+          "instrument": "ETH-6NOV26-2200-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 36.372455,
+          "spread_pct": 3.2258064516129057,
+          "spread_plus_fee_pct": 7.096774193548389
+        },
+        {
+          "instrument": "ETH-29OCT26-2320-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 38.6925,
+          "spread_pct": 6.060606060606066,
+          "spread_plus_fee_pct": 9.6969696969697
+        },
+        {
+          "instrument": "ETH-6NOV26-2250-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 147.83643,
+          "spread_pct": 3.174603174603177,
+          "spread_plus_fee_pct": 4.12698412698413
+        },
+        {
+          "instrument": "ETH-28OCT26-2400-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 18.758,
+          "spread_pct": 12.5,
+          "spread_plus_fee_pct": 20.0
+        },
+        {
+          "instrument": "ETH-28OCT26-2150-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 5.6274,
+          "spread_pct": 12.499999999999996,
+          "spread_plus_fee_pct": 35.9375
+        },
+        {
+          "instrument": "ETH-28OCT26-2380-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 60.963499999999996,
+          "spread_pct": 5.769230769230761,
+          "spread_plus_fee_pct": 8.07692307692307
+        },
+        {
+          "instrument": "ETH-30OCT26-2450-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 125.465525,
+          "spread_pct": 4.672897196261686,
+          "spread_plus_fee_pct": 5.794392523364491
+        },
+        {
+          "instrument": "ETH-29OCT26-2360-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 41.0375,
+          "spread_pct": 5.714285714285719,
+          "spread_plus_fee_pct": 9.142857142857148
+        },
+        {
+          "instrument": "ETH-28OCT26-2140-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 5.392925,
+          "spread_pct": 17.391304347826086,
+          "spread_plus_fee_pct": 40.21739130434783
+        },
+        {
+          "instrument": "ETH-13NOV26-2250-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 68.09142,
+          "spread_pct": 3.4482758620689684,
+          "spread_plus_fee_pct": 5.517241379310348
+        },
+        {
+          "instrument": "ETH-6NOV26-2300-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 68.05169000000001,
+          "spread_pct": 3.4482758620689684,
+          "spread_plus_fee_pct": 5.517241379310348
+        },
+        {
+          "instrument": "ETH-29OCT26-2240-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 17.587575,
+          "spread_pct": 13.333333333333334,
+          "spread_plus_fee_pct": 21.333333333333332
+        },
+        {
+          "instrument": "ETH-29OCT26-2300-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 77.385,
+          "spread_pct": 6.060606060606066,
+          "spread_plus_fee_pct": 7.878787878787883
+        },
+        {
+          "instrument": "ETH-6NOV26-2450-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 152.52965,
+          "spread_pct": 3.8461538461538494,
+          "spread_plus_fee_pct": 4.769230769230772
+        },
+        {
+          "instrument": "ETH-30OCT26-2350-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 51.5933,
+          "spread_pct": 4.545454545454533,
+          "spread_plus_fee_pct": 7.272727272727261
+        },
+        {
+          "instrument": "ETH-28OCT26-2520-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 3.9860579999999994,
+          "spread_pct": 17.647058823529406,
+          "spread_plus_fee_pct": 40.44117647058823
+        },
+        {
+          "instrument": "ETH-28OCT26-2460-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 130.133625,
+          "spread_pct": 11.71171171171171,
+          "spread_plus_fee_pct": 12.79279279279279
+        },
+        {
+          "instrument": "ETH-28OCT26-2200-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 154.7535,
+          "spread_pct": 3.030303030303033,
+          "spread_plus_fee_pct": 3.9393939393939417
+        },
+        {
+          "instrument": "ETH-6NOV26-2400-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 118.50380500000001,
+          "spread_pct": 2.9702970297029725,
+          "spread_plus_fee_pct": 4.15841584158416
+        },
+        {
+          "instrument": "ETH-30OCT26-2400-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 87.94274999999999,
+          "spread_pct": 5.333333333333338,
+          "spread_plus_fee_pct": 6.933333333333339
+        },
+        {
+          "instrument": "ETH-28OCT26-2320-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 56.274,
+          "spread_pct": 8.333333333333341,
+          "spread_plus_fee_pct": 10.833333333333341
+        },
+        {
+          "instrument": "ETH-29OCT26-2160-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 9.1455,
+          "spread_pct": 10.25641025641025,
+          "spread_plus_fee_pct": 25.64102564102563
+        },
+        {
+          "instrument": "ETH-28OCT26-2500-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 168.82199999999997,
+          "spread_pct": 9.027777777777766,
+          "spread_plus_fee_pct": 9.8611111111111
+        },
+        {
+          "instrument": "ETH-13NOV26-2400-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 138.53082,
+          "spread_pct": 2.542372881355923,
+          "spread_plus_fee_pct": 3.559322033898296
+        },
+        {
+          "instrument": "ETH-30OCT26-2350-P",
+          "dte": 4.629990273296215,
+          "premium_usd": 57.45593,
+          "spread_pct": 6.122448979591842,
+          "spread_plus_fee_pct": 8.571428571428577
+        },
+        {
+          "instrument": "ETH-29OCT26-2440-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 16.415,
+          "spread_pct": 14.285714285714285,
+          "spread_plus_fee_pct": 22.857142857142854
+        },
+        {
+          "instrument": "ETH-29OCT26-2260-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 107.87046000000001,
+          "spread_pct": 5.434782608695657,
+          "spread_plus_fee_pct": 6.739130434782613
+        },
+        {
+          "instrument": "ETH-6NOV26-2500-P",
+          "dte": 11.629990273296215,
+          "premium_usd": 188.902105,
+          "spread_pct": 3.105590062111804,
+          "spread_plus_fee_pct": 3.850931677018636
+        },
+        {
+          "instrument": "ETH-28OCT26-2180-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 7.268725,
+          "spread_pct": 12.903225806451605,
+          "spread_plus_fee_pct": 32.258064516129025
+        },
+        {
+          "instrument": "ETH-28OCT26-2340-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 38.688375,
+          "spread_pct": 6.060606060606066,
+          "spread_plus_fee_pct": 9.6969696969697
+        },
+        {
+          "instrument": "ETH-29OCT26-2340-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 46.9,
+          "spread_pct": 5.000000000000004,
+          "spread_plus_fee_pct": 8.000000000000004
+        },
+        {
+          "instrument": "ETH-29OCT26-2200-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 159.46,
+          "spread_pct": 4.411764705882357,
+          "spread_plus_fee_pct": 5.294117647058827
+        },
+        {
+          "instrument": "ETH-29OCT26-2480-P",
+          "dte": 3.629990273296215,
+          "premium_usd": 151.2525,
+          "spread_pct": 9.302325581395346,
+          "spread_plus_fee_pct": 10.23255813953488
+        },
+        {
+          "instrument": "ETH-6NOV26-2400-C",
+          "dte": 11.629990273296215,
+          "premium_usd": 64.53177500000001,
+          "spread_pct": 3.63636363636364,
+          "spread_plus_fee_pct": 5.818181818181821
+        },
+        {
+          "instrument": "ETH-28OCT26-2560-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 2.8137,
+          "spread_pct": 16.666666666666657,
+          "spread_plus_fee_pct": 39.58333333333333
+        },
+        {
+          "instrument": "ETH-29OCT26-2180-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 177.04749999999999,
+          "spread_pct": 3.973509933774838,
+          "spread_plus_fee_pct": 4.768211920529805
+        },
+        {
+          "instrument": "ETH-13NOV26-2450-P",
+          "dte": 18.629990273296215,
+          "premium_usd": 171.40254,
+          "spread_pct": 4.109589041095876,
+          "spread_plus_fee_pct": 4.931506849315054
+        },
+        {
+          "instrument": "ETH-28OCT26-2360-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 32.8265,
+          "spread_pct": 7.1428571428571495,
+          "spread_plus_fee_pct": 11.428571428571436
+        },
+        {
+          "instrument": "ETH-28OCT26-2280-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 18.758,
+          "spread_pct": 6.250000000000005,
+          "spread_plus_fee_pct": 13.750000000000007
+        },
+        {
+          "instrument": "ETH-28OCT26-2240-P",
+          "dte": 2.629990273296215,
+          "premium_usd": 12.896069999999998,
+          "spread_pct": 14.545454545454536,
+          "spread_plus_fee_pct": 25.454545454545446
+        },
+        {
+          "instrument": "ETH-28OCT26-2180-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 173.51149999999998,
+          "spread_pct": 3.378378378378381,
+          "spread_plus_fee_pct": 4.189189189189192
+        },
+        {
+          "instrument": "ETH-29OCT26-2220-C",
+          "dte": 3.629990273296215,
+          "premium_usd": 141.8725,
+          "spread_pct": 4.9586776859504065,
+          "spread_plus_fee_pct": 5.950413223140489
+        },
+        {
+          "instrument": "ETH-28OCT26-2280-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 85.58337499999999,
+          "spread_pct": 6.849315068493138,
+          "spread_plus_fee_pct": 8.493150684931495
+        },
+        {
+          "instrument": "ETH-30OCT26-2450-C",
+          "dte": 4.629990273296215,
+          "premium_usd": 18.76112,
+          "spread_pct": 12.5,
+          "spread_plus_fee_pct": 20.0
+        },
+        {
+          "instrument": "ETH-28OCT26-2380-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 24.61977,
+          "spread_pct": 9.52380952380953,
+          "spread_plus_fee_pct": 15.238095238095244
+        },
+        {
+          "instrument": "ETH-28OCT26-2550-C",
+          "dte": 2.629990273296215,
+          "premium_usd": 3.048175,
+          "spread_pct": 15.384615384615374,
+          "spread_plus_fee_pct": 38.46153846153846
+        }
+      ]
+    }
+  },
+  "option_fee_source": "https://support.deribit.com/hc/en-us/articles/25944746248989-Fees",
+  "option_limit": "One contemporaneous snapshot; inverse option premium and underlying USD valuation assumed; no historical option strategy or future return inferred"
+}

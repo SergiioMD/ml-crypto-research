@@ -1,0 +1,20 @@
+{
+  "candidates": 18,
+  "active_candidates": 14,
+  "profitable_validation_candidates": 0,
+  "purged_fits": 144,
+  "checks": {
+    "validation": {
+      "trades": 45,
+      "cash_reconciled": 195.08542287862196,
+      "all_funding_available_before_decision": true
+    },
+    "test": {
+      "trades": 6,
+      "cash_reconciled": 198.48051120193665,
+      "all_funding_available_before_decision": true
+    }
+  },
+  "frozen_model_hash_verified": true,
+  "tests_passed": 70
+}

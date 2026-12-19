@@ -1,0 +1,93 @@
+{
+  "selected": "cash",
+  "validation": [
+    {
+      "horizon_seconds": 60,
+      "days": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        }
+      ]
+    },
+    {
+      "horizon_seconds": 300,
+      "days": [
+        {
+          "day": "2025-12-08",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        },
+        {
+          "day": "2025-12-09",
+          "metrics": {
+            "Net PnL": 0.0,
+            "ROI": 0.0,
+            "Win Rate": 0.0,
+            "Profit Factor": null,
+            "Max Drawdown": 0.0,
+            "Total Trades": 0,
+            "Avg Trade": 0.0,
+            "Costs": 0.0,
+            "Final Equity": 10000.0
+          },
+          "halted": false
+        }
+      ]
+    }
+  ],
+  "test": [
+    {
+      "day": "2025-12-10",
+      "metrics": {
+        "Net PnL": 0.0,
+        "ROI": 0.0,
+        "Win Rate": 0.0,
+        "Profit Factor": null,
+        "Max Drawdown": 0.0,
+        "Total Trades": 0,
+        "Avg Trade": 0.0,
+        "Costs": 0.0,
+        "Final Equity": 10000.0
+      },
+      "halted": false
+    }
+  ],
+  "conclusion": "No validated trading edge; cash retained."
+}

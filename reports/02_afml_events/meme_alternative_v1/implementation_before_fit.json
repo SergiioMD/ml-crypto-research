@@ -1,0 +1,2278 @@
+{
+  "code_hashes": {
+    "research/run_memes.py": "40c4964912ff27d69694d4c63bc939eeaed0819561cdc1040a0ca3e5a57c5527",
+    "research/meme_engine.py": "48ffc433f604753b3bcd19f00a5185954a92532a3d1fc327b10e71eafdab0234",
+    "research/meme_config.py": "0e0c1be6db85f0f3c19dd9160cf57aa1202c91b36cf46e50fdc1780fc0cff4fd",
+    "research/candle_engine.py": "89ece72bbe179a2b5c2b58a3f8b5ad35bde4d730b2efe61f17ace1cc71a360de",
+    "research/run_expected_value.py": "962ca24036cfd0e71f5a19552a5d2f823ce94398932baf141ae279e99a3a3766"
+  },
+  "primary_simultaneous_priority": "relative BTC 24h return / trailing daily volatility, then symbol lexicographically",
+  "ml_simultaneous_priority": "predicted net basis points, then symbol lexicographically",
+  "portfolio": "fractional-quantity reference; current lot filters and base-asset commissions need separate wallet audit",
+  "manifests": {
+    "DOGEUSDT": {
+      "spot": [
+        {
+          "month": "2023-06",
+          "rows": 8640,
+          "sha256": "0b65712609d423ef27b300dbd6ae163e9ec6484dc5211b000e1a832fa4545826",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-07",
+          "rows": 8928,
+          "sha256": "56a6f402624ae985b962120d6f780dd7b037591c4561e799cb3fec8cd70baa92",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-08",
+          "rows": 8928,
+          "sha256": "b3c3d785899b60ffcb6b4de560d6224ebb66a64158e6e1338dd991b1de501ca5",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-09",
+          "rows": 8640,
+          "sha256": "5c5999c4f2b82175ec244a5b2fb0890200876bcf554e9b18eea4ad349e9445b9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-10",
+          "rows": 8928,
+          "sha256": "6bbd838b573bcc9d2c56861f015ab87f00be12214795b208cb8fbad8d8779b30",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-11",
+          "rows": 8640,
+          "sha256": "4d155d61866f45ccccb1167d9e582ebc3941c9bd57115df64cef9cba8a1deb36",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-12",
+          "rows": 8928,
+          "sha256": "7ecf02b6d9d0d1592fcc367806df88f0f550f70b260637835581f8974e234b88",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2023-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-01",
+          "rows": 8928,
+          "sha256": "2847292fc8aa3d6dc31b5804ea8678a68851b09b0d0b9421de404e313de18c9e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-02",
+          "rows": 8352,
+          "sha256": "c75fc74d3fe6f2acf19c51c9d6816905b9299ff50409efe1085be3d889621e74",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-03",
+          "rows": 8928,
+          "sha256": "0a3475753730447fe35f6ab0bc213e2b9927491d503a137715907ee862709fce",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-04",
+          "rows": 8640,
+          "sha256": "38a6e535b036bacf45898a2d1cd749d19ed386b21a04cf3ad7663736deed5038",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-05",
+          "rows": 8928,
+          "sha256": "98a065810a06db57aad739d612b97c83bc827aa3af83c68f15783009381cd001",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-06",
+          "rows": 8640,
+          "sha256": "1a02e3e8641c3ed4317d01b34af9dc75968be965086668f790137fd0df06b7ca",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-07",
+          "rows": 8928,
+          "sha256": "18eaca44206d3d2bed75c8d4c01bb70bec92e351aca809dbde5977a6faf597da",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-08",
+          "rows": 8928,
+          "sha256": "02d57f3361960ffb3d9828013f939b1235bd6180dbba27a40d7b34ce2dc15e43",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-09",
+          "rows": 8640,
+          "sha256": "de0b83612ba875d41961ce7eb526492b25479d6e49b2dea858c2811efd9cec75",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-10",
+          "rows": 8928,
+          "sha256": "47bfa39dc5f40c4de2a33028ff977232fdf10781d01787d509a4a962d827123e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-11",
+          "rows": 8640,
+          "sha256": "af5707e37cfc4fee7a72bb870953e41b3c42a2a3698ca0ef2311503694aab4c6",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-12",
+          "rows": 8928,
+          "sha256": "3e5b09b12b4903292ca43ad288b58c10a9446e8f4e516e7c76ced11d1913299f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2024-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-01",
+          "rows": 8928,
+          "sha256": "5752a04d34d0c4bd79d26bcb2efd5529c73e72c295c95ff18a6648f7817e6e90",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-02",
+          "rows": 8064,
+          "sha256": "e37c201f49694380a5266c1c7ba2d788cabd8aefd6b9d04cbad413a8f8f1d707",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-03",
+          "rows": 8928,
+          "sha256": "d689fbd139118366a6e5097be43a8a1a1fdb86c6b51c85f9e1d5dc93b9dea3d6",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-04",
+          "rows": 8640,
+          "sha256": "9c246c78eeebd7fc4deea5cd665a20c0ef1738fcf32b2d8aef971f7edf21be25",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-05",
+          "rows": 8928,
+          "sha256": "9c00ea3080fdf11e5bb83c2d2f3b265c1a6b3fe4ab698156ac8338761986d92d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-06",
+          "rows": 8640,
+          "sha256": "3a619104fd98d124f7f3053e7d9a0268e09763d3bbe991e5d444aabd496c0d67",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-07",
+          "rows": 8928,
+          "sha256": "2b35db5db4aaff223428fa49936efe1eca1590ea5240f18f57203c8c566defed",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-08",
+          "rows": 8928,
+          "sha256": "d3ebbd3ced57bf56a187b66aa078cb85b83f7e18864ac980007a5a943fa931e6",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-09",
+          "rows": 8640,
+          "sha256": "61533bec732836bdfa0b5bc960eb1c316c8949983772f3779108545028173108",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-10",
+          "rows": 8928,
+          "sha256": "47264aee1fbae74513fdd250ad2e48672b03fa890cc45a155e5d9706e0e59b3c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-11",
+          "rows": 8640,
+          "sha256": "9c2ee373bdf7a910543b0c95fe1157b776866c35f0247cde9554b40c772bed0f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-12",
+          "rows": 8928,
+          "sha256": "884740f17ab47f837d748ee0b6e96cf0fe7f8f8d6cd4fe89ae30b41bfa95c587",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-01",
+          "rows": 8928,
+          "sha256": "1757d618a6a4230dfeeb89b01282bebde5b9b2e379294c0274ecc66a405ce601",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-02",
+          "rows": 8064,
+          "sha256": "c663a01b922ea06f387706ac92e193a23e3f03f2137eeb97e7e3a1be63932526",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-03",
+          "rows": 8928,
+          "sha256": "8fe559a2f07515092deec4f1528539ba39f26b02e8af68bec87734a4e08a12d9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-04",
+          "rows": 8640,
+          "sha256": "932e220c5d98e0507b2b0a16bbcc882b8eb296405c7e1280ed3bf79f54a0cde5",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-05",
+          "rows": 8928,
+          "sha256": "ceab78914a986c530d7ad301ffbde39e9b51c4e279437ef31459f6515df9253e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-06",
+          "rows": 8640,
+          "sha256": "520d321e7ab49242c68c331cdfefd68474d9051d72549ae6a257df4bd3795596",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-07",
+          "rows": 8928,
+          "sha256": "82c5175ea3860e273bcc1191118bd048c91d71de072f5ec5fa782615cf23fb82",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-08",
+          "rows": 8928,
+          "sha256": "9ffeb4e39a569e7690041999b9918ff92f7fc883825fdc5eac9433a72cb5ad28",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-09",
+          "rows": 8640,
+          "sha256": "e6ac45ce83d9921735c03b2df645291f55c500471c7ea9329a102ff7432fdc1c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        }
+      ],
+      "funding": [
+        {
+          "month": "2023-06",
+          "rows": 90,
+          "sha256": "50cbca0534f27a63cc9146c22559764010fffdffeef8f48e9e8c97fbf4372ea6",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-06.zip"
+        },
+        {
+          "month": "2023-07",
+          "rows": 93,
+          "sha256": "2e92a749e0886d0cfba0d9ebe7061ed0abadf9fc4d16e12d2d00fed555d666dc",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-07.zip"
+        },
+        {
+          "month": "2023-08",
+          "rows": 93,
+          "sha256": "7cdad830df4e60545d222744d9194bbe6044bf3af32b6b1b8dcc9d0649b5aa81",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-08.zip"
+        },
+        {
+          "month": "2023-09",
+          "rows": 90,
+          "sha256": "b3e9ca4090ad3a7a105ece3ca234f06db8502007cbbd6c478b9a953cf87f2d40",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-09.zip"
+        },
+        {
+          "month": "2023-10",
+          "rows": 93,
+          "sha256": "fcaed5a50bb0720e286527ebbfa3675aab166715dfd0a0f26e8372213c53b3ce",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-10.zip"
+        },
+        {
+          "month": "2023-11",
+          "rows": 90,
+          "sha256": "57d8a846e36374ca253c597256c2a795561df0a316887faf1106465ee7ab09e5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-11.zip"
+        },
+        {
+          "month": "2023-12",
+          "rows": 93,
+          "sha256": "d49fa428e457f93c96f6888b589c01372aa6b331da7578b880d103e64a8e9faf",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2023-12.zip"
+        },
+        {
+          "month": "2024-01",
+          "rows": 93,
+          "sha256": "08193c8953cef5f0366877b66391483f4076c5927d433af5fbcbb680b407767c",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-01.zip"
+        },
+        {
+          "month": "2024-02",
+          "rows": 87,
+          "sha256": "769f0fe177bd531b65ab9a0e15d4b3814deb241e27806f8decfd45735456a823",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-02.zip"
+        },
+        {
+          "month": "2024-03",
+          "rows": 93,
+          "sha256": "7c8400239b28b1e96439b229bb483cd7de8637bf58f321547f46ceee160dae61",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-03.zip"
+        },
+        {
+          "month": "2024-04",
+          "rows": 90,
+          "sha256": "b09c688e8f524d879b901f1cba4a15836180af254868b22feabb324268b521cf",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-04.zip"
+        },
+        {
+          "month": "2024-05",
+          "rows": 93,
+          "sha256": "5df5a4bb6733899a885591106626242a3aab4b5ada077b62dd44ac27d14a9e7c",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-05.zip"
+        },
+        {
+          "month": "2024-06",
+          "rows": 90,
+          "sha256": "c6ba303e7c28db0a2bf2f8121482c7b8813793b860d2ef22ecd08dcd95e8185e",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-06.zip"
+        },
+        {
+          "month": "2024-07",
+          "rows": 93,
+          "sha256": "4e9db7b8df1c75627ce56d4010fa84a93fce0162112a93696e98da5138d0f380",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-07.zip"
+        },
+        {
+          "month": "2024-08",
+          "rows": 93,
+          "sha256": "7b44b34f863c02066dfbcf3d343e746ea84058a5d76a94d64c256b78358b89ac",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-08.zip"
+        },
+        {
+          "month": "2024-09",
+          "rows": 90,
+          "sha256": "92bc33954530f8d7bcf13a41d736a9480f4082cd1220d976d4a01bdbb52452b4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-09.zip"
+        },
+        {
+          "month": "2024-10",
+          "rows": 93,
+          "sha256": "c038f18bf93552ca8432d04482839ab50d5b6e903c1b63083c335d479236ba22",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-10.zip"
+        },
+        {
+          "month": "2024-11",
+          "rows": 90,
+          "sha256": "45d7e6671e7bb1efc2ed557fd7139135468d0bea7dbc7906fe0c8b727c2777a0",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-11.zip"
+        },
+        {
+          "month": "2024-12",
+          "rows": 93,
+          "sha256": "5b94b4960510e5e217048ee5268038d60a6dbcf45755063790f9c35602231983",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2024-12.zip"
+        },
+        {
+          "month": "2025-01",
+          "rows": 93,
+          "sha256": "be2ccf953a2fa5e84f49be601917340ba1b220b7ca42566f4066173633c80107",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-01.zip"
+        },
+        {
+          "month": "2025-02",
+          "rows": 84,
+          "sha256": "fa3a34848d0a10af64b9e534bf9209ac317fe0da05378d622dc9d406ca88f69d",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-02.zip"
+        },
+        {
+          "month": "2025-03",
+          "rows": 93,
+          "sha256": "3d9ac62d34961c5bd7b2e2b9f33abef0bcb295fdfae421bd38abab67598b2482",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-03.zip"
+        },
+        {
+          "month": "2025-04",
+          "rows": 90,
+          "sha256": "ef81cc81573c727ba251f68e73593322ccf16db7055de77856b4dd5cd1e7cfc8",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-04.zip"
+        },
+        {
+          "month": "2025-05",
+          "rows": 93,
+          "sha256": "408322bd25a392d3fb10b66ebf214e2d7c0426456bfa1d3dab79da804a511188",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-05.zip"
+        },
+        {
+          "month": "2025-06",
+          "rows": 90,
+          "sha256": "5a18b464cd2d6a6e106c497a5e265327762cff0ee86ebcf8fd20e0150d5a67a5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-06.zip"
+        },
+        {
+          "month": "2025-07",
+          "rows": 93,
+          "sha256": "e56f1173899b2be5b35e14cdd61d6549dfed04bd2eacc1673285fbc067affe11",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-07.zip"
+        },
+        {
+          "month": "2025-08",
+          "rows": 93,
+          "sha256": "c73e14c91a6e44f2a7a4795c845f54f0c82fac1529dd0852c66c52175d76ff53",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-08.zip"
+        },
+        {
+          "month": "2025-09",
+          "rows": 90,
+          "sha256": "1105b391de748f50048b5590f6a5265fcb2a6354ec8a6ac3ba79b5ca734aa9cc",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-09.zip"
+        },
+        {
+          "month": "2025-10",
+          "rows": 93,
+          "sha256": "6217d0bc8ab8abe35dd0c56d18cc008e8a8e36adef2be37ed9ccbf3c91c71d0a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-10.zip"
+        },
+        {
+          "month": "2025-11",
+          "rows": 90,
+          "sha256": "ea4b56653bb13210c5fbdeceb668f632b15a8fe6e7676d1afcbbcb5a019d92f4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-11.zip"
+        },
+        {
+          "month": "2025-12",
+          "rows": 93,
+          "sha256": "8e84dea86eb7fe0cb7b2f9278f0df0479b68ae10ac9b6ade872372888769f874",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-12.zip"
+        },
+        {
+          "month": "2026-01",
+          "rows": 93,
+          "sha256": "73c2760e0bf4a5dd8af31d1f03ba1e6d213aa1ed42da17a8c537f28c7f033f44",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-01.zip"
+        },
+        {
+          "month": "2026-02",
+          "rows": 84,
+          "sha256": "5a82031b9e3009265751cf02853ded1e1649bd3c2c3c764d5e50e64edc944a6e",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-02.zip"
+        },
+        {
+          "month": "2026-03",
+          "rows": 93,
+          "sha256": "f4b2222b88d3cf518939c38a20fdd224629c3844a8d2f710c8c14e4fe9409d85",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-03.zip"
+        },
+        {
+          "month": "2026-04",
+          "rows": 90,
+          "sha256": "1a041267001c6417220e595f9c723919eec3b2e317012a8cfd22f95ac8105ceb",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-04.zip"
+        },
+        {
+          "month": "2026-05",
+          "rows": 93,
+          "sha256": "99411bbfdc7508a498204faf9ce3f02958f484828a5ffd309b6c267b89c89ba6",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-05.zip"
+        },
+        {
+          "month": "2026-06",
+          "rows": 90,
+          "sha256": "b701956a49aa6e9daf692eccbe0c79be94dd3e0dbacde8996852f551a5fbfdba",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-06.zip"
+        },
+        {
+          "month": "2026-07",
+          "rows": 93,
+          "sha256": "c057c34d18f83d10284d62eed9d377cb195e8ba12f0cc272a1cb7c34aafdb40b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-07.zip"
+        },
+        {
+          "month": "2026-08",
+          "rows": 93,
+          "sha256": "e94b7f308b5182da6bc8cd121ff4cde1dd185a75cc755ba774a15446c8909dd9",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-08.zip"
+        },
+        {
+          "month": "2026-09",
+          "rows": 90,
+          "sha256": "c16b0e33fa893bc12f9cdb2a89fd2eef29c50fbe1de5d0b594cbb0cd0e03a7cb",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-09.zip"
+        }
+      ]
+    },
+    "SHIBUSDT": {
+      "spot": [
+        {
+          "month": "2023-06",
+          "rows": 8640,
+          "sha256": "89dd07105fd91084736a0a5d80e1a7fd8d233844d6cbbf22d82af9356f3eb650",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-07",
+          "rows": 8928,
+          "sha256": "3f4f52425a379ecf469bc8d890e33bac87ff8255416755140d55ac3dbf938a2a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-08",
+          "rows": 8928,
+          "sha256": "e88763342b013886bb798fffdc7fd09cb02fd61efb0ebe25cccda98a841ac336",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-09",
+          "rows": 8640,
+          "sha256": "74c29184fbe5faf6fbcd1dccc5aca8aad37d180ba152dc9ce842253ceaa26268",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-10",
+          "rows": 8928,
+          "sha256": "0b15cebaab8029f1b2ebee0beb86faa74d1dcdbfce462de0f17b91dd0aa79fd5",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-11",
+          "rows": 8640,
+          "sha256": "6828f26b5109d88b299c7ee681eed53a47c645d16b5bd0edddebe08160396962",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-12",
+          "rows": 8928,
+          "sha256": "96a713d75c73becc370623957f8da7a4722e84f969aa9d3745972f479089272d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2023-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-01",
+          "rows": 8928,
+          "sha256": "84976fa936b3716364060637f8687ef35a5c22a24dae2fefb2c32ea4e6a1c79a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-02",
+          "rows": 8352,
+          "sha256": "5246fbfb06bb1927191466b47cab2279b8753c20a1ef74c6a14a60378feeca55",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-03",
+          "rows": 8928,
+          "sha256": "dfd5dae4edc7f9bb92946ef497218177a8fdff294c92742c5f59a7d43bc9f7cc",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-04",
+          "rows": 8640,
+          "sha256": "2cd7c0124b0fff09f9719bda55e60abce125b569e5031a48712ec31b28fc705d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-05",
+          "rows": 8928,
+          "sha256": "1c166c7f94228c2ed83fa2354df15c6c3b139f141ed7a0557d18da6f14f0c006",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-06",
+          "rows": 8640,
+          "sha256": "c2b33699cb1cd26da2fdee28c0a18bf4a96306196de3362ba7d850820bbaeff9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-07",
+          "rows": 8928,
+          "sha256": "8041612041ca025f57857542ee85cb70877f837c1a8d0d8a5007a074751c50b8",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-08",
+          "rows": 8928,
+          "sha256": "cb72902dc0417463576d5a83e0a4ac1abde9288db29d194261930cc09514b32c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-09",
+          "rows": 8640,
+          "sha256": "4f3471af804250fca98b0a2922187fb2b50d8bdf1f14b62c2e24e21088d01cfe",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-10",
+          "rows": 8928,
+          "sha256": "fd32e5192ac9b29ceb88cfb69fe2669fa92cb77309467945e76429f02708afe9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-11",
+          "rows": 8640,
+          "sha256": "fc85442403db507119626ea47aa3e73bc21e156a8af73c6e85a0b1808841bb48",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-12",
+          "rows": 8928,
+          "sha256": "616b3fd2136a9bff9bb7a8f5e58fa6381bc466d0096946be214a56fc867b1300",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2024-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-01",
+          "rows": 8928,
+          "sha256": "8cba7f92779baac5a971795b5ad1c75762072613ce43b4b5a794edf252e59e21",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-02",
+          "rows": 8064,
+          "sha256": "4ef473a6674dc6001870d3b0e4f5b4152baca7d476c93a80b015ad715c0a54ae",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-03",
+          "rows": 8928,
+          "sha256": "7a1b8ac1e847e97e9574bf27eaf9c7bf860cdbe57347a535bafa1a2ba2e1e6a0",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-04",
+          "rows": 8640,
+          "sha256": "224db8db20fc303945bed2d268c8b91a3ee62437f954ff6ace3c34227a8e4adc",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-05",
+          "rows": 8928,
+          "sha256": "8199cd61946dae10b049d79eed893b6a6fc0b265a48d98821a4a91ce27072190",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-06",
+          "rows": 8640,
+          "sha256": "9a8db90358307541b2b9d6757d8971d1da29ce3db0811e2517aa43807c9d693e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-07",
+          "rows": 8928,
+          "sha256": "1cc5872c036340a65b0e20de9f65ea95b8d41d084c70831bece91b0f66fd0e7c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-08",
+          "rows": 8928,
+          "sha256": "98ac38445ec8639edab9b5fe23e8c2903c39e655d685e2f1e115a8347661aeb4",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-09",
+          "rows": 8640,
+          "sha256": "9722c54a3def91afd4fa49b51e9c630dd45a75d7e660b9e214e2b7663d03a6b2",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-10",
+          "rows": 8928,
+          "sha256": "b73bd54079c102bead7404f50ded17d5a947c9f1c3566fd45e4932643bb9d5b7",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-11",
+          "rows": 8640,
+          "sha256": "fb86bc86b3ee6ba8f0020a3e45f90bdf51d2054dc9ed2ed88dbc4d3a4a1cc092",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-12",
+          "rows": 8928,
+          "sha256": "0eaae85575b729fb6a43dc0567dc7ea17d522630071942abcbc3f5388032ac96",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2025-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-01",
+          "rows": 8928,
+          "sha256": "6c0fe6fd9c6d770dc92142f7118deef5c50d85071add2b94c495b1b546a06732",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-02",
+          "rows": 8064,
+          "sha256": "faba26e1474e30d78bf9968d212eafb2e94485def5876f7c250dd8ffcde28d04",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-03",
+          "rows": 8928,
+          "sha256": "02fa22c4f1020010b1529ab868c885c750659842d3dd7b9995aef4166c08142a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-04",
+          "rows": 8640,
+          "sha256": "5e98f7ab86a12cfbaff56c1f82712a144df5952e11721b0103e56840647e582d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-05",
+          "rows": 8928,
+          "sha256": "f4bcdc2a60c912274acac4a33a7488e32b22d645118cafd3d7a4e61f2385b182",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-06",
+          "rows": 8640,
+          "sha256": "53b857df8290c708875e3517539f953b0953396e2f2eb7f8737e68ba674ac652",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-07",
+          "rows": 8928,
+          "sha256": "e180fb10d7da7ef4b16645825dabd9c4c9407849367b3605e8f9d3fdafbeb871",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-08",
+          "rows": 8928,
+          "sha256": "7f62b7712a979ebeb6133a6b9e9b0c9f57eb7a50232e42282cda265fe8b4dfa9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-09",
+          "rows": 8640,
+          "sha256": "a4b0ff7fa984a7fd61554191610a1109f460a7af5855542eab829587a75b13c7",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBUSDT/5m/SHIBUSDT-5m-2026-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        }
+      ],
+      "funding": [
+        {
+          "month": "2023-06",
+          "rows": 90,
+          "sha256": "f4424169af21c0fe0b261680c3dc517b2a8345f586168f6f23aa55c93db089ea",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-06.zip"
+        },
+        {
+          "month": "2023-07",
+          "rows": 93,
+          "sha256": "dd1a437f26342206f0fd3564a4cdb0f7de8eb3f7a4dbbc173d6f98a963d88545",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-07.zip"
+        },
+        {
+          "month": "2023-08",
+          "rows": 93,
+          "sha256": "c579ec668e7a4ac4134f9ffe9c8ffd61e31080c06c421e6fbf5e01a42e7b5af5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-08.zip"
+        },
+        {
+          "month": "2023-09",
+          "rows": 90,
+          "sha256": "42df655c6f33919b72ca9aea955a45c8910b4709d4fa433c672ca376cd061b14",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-09.zip"
+        },
+        {
+          "month": "2023-10",
+          "rows": 93,
+          "sha256": "e24b20db83a5154900dfdc016784136e194c948fcbd97e8e8b4ef0327e844252",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-10.zip"
+        },
+        {
+          "month": "2023-11",
+          "rows": 90,
+          "sha256": "05731e0d15ba6805bb421ce2ca7614be882d43815c27c46728c974f70779dfa7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-11.zip"
+        },
+        {
+          "month": "2023-12",
+          "rows": 93,
+          "sha256": "166dcbf679f3fe7ff534526475605d1c02a539ffec519bce728361499b1ac339",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2023-12.zip"
+        },
+        {
+          "month": "2024-01",
+          "rows": 93,
+          "sha256": "a25347d1ebb3520df274a6a81dc8106dc08b19fd1294da349f6b9739d7df604d",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-01.zip"
+        },
+        {
+          "month": "2024-02",
+          "rows": 87,
+          "sha256": "baca35fd5793e252f69a30109327973f3faaf00d50550781b8cf77554befd597",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-02.zip"
+        },
+        {
+          "month": "2024-03",
+          "rows": 93,
+          "sha256": "1cbf4fdc3913dc7f759b8f65276331ee2d945a855c91af1a8b499de6d44da4ad",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-03.zip"
+        },
+        {
+          "month": "2024-04",
+          "rows": 90,
+          "sha256": "5b91f178316b9bc3daf44a0429684399ef9427a4526b753731664754ad1f3131",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-04.zip"
+        },
+        {
+          "month": "2024-05",
+          "rows": 93,
+          "sha256": "ac9e2ba0dbda903e6024576114350f3c19819ebe30dea7c27cb3d5082e5f7100",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-05.zip"
+        },
+        {
+          "month": "2024-06",
+          "rows": 90,
+          "sha256": "ba36ff05b7747d2b0d865fa7225eefc643f71edda475a51a765c324261ce8c94",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-06.zip"
+        },
+        {
+          "month": "2024-07",
+          "rows": 93,
+          "sha256": "3976a0f0332a3d8fe79b2932a7149779547b0a8bb5ac23491d71375ddbdeb688",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-07.zip"
+        },
+        {
+          "month": "2024-08",
+          "rows": 93,
+          "sha256": "a37558e5fd6b2dfb38374ca407947c63d17ada7ca687794ab34a2964cc518529",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-08.zip"
+        },
+        {
+          "month": "2024-09",
+          "rows": 90,
+          "sha256": "694740be4e4600a0e029af6f0fe17526f09c32d8c4bbd82f01fe857b923adf09",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-09.zip"
+        },
+        {
+          "month": "2024-10",
+          "rows": 93,
+          "sha256": "86fab6af579c499a6120fc9ddd75f986287f33e0d022525556a9610ac9e083c4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-10.zip"
+        },
+        {
+          "month": "2024-11",
+          "rows": 90,
+          "sha256": "fedd5010237f5ee433dc6f4c7c33c921d5b80992e43a6e4657dfa8ff89c22b4a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-11.zip"
+        },
+        {
+          "month": "2024-12",
+          "rows": 93,
+          "sha256": "4c961225acd866f23d28e642e8a903d3d76943afa11e4c7768be9094e77edea1",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2024-12.zip"
+        },
+        {
+          "month": "2025-01",
+          "rows": 93,
+          "sha256": "595b894c90a52374f2ebf56cccb033fe979d97025e8a3ac8f1c062ed483259a9",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-01.zip"
+        },
+        {
+          "month": "2025-02",
+          "rows": 84,
+          "sha256": "1ef0f44fd6924075e06a70091190b3418859a199ae7a6ee84dc6f2793ed24ef6",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-02.zip"
+        },
+        {
+          "month": "2025-03",
+          "rows": 93,
+          "sha256": "ea23790dfeddc4f2c7cb2d4378d4c584d9c3ad540f6917914664c76896276091",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-03.zip"
+        },
+        {
+          "month": "2025-04",
+          "rows": 90,
+          "sha256": "6b871649bc9f7ed70aa8db72de73b4f9f277b36a65e2584db1b5792e76f15865",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-04.zip"
+        },
+        {
+          "month": "2025-05",
+          "rows": 93,
+          "sha256": "1aa909e7eacbf6dda6f9490cc6cb98b00785cd5914849d1b75b1b8798ecbbac7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-05.zip"
+        },
+        {
+          "month": "2025-06",
+          "rows": 90,
+          "sha256": "3f1684c17508958da7f36ae20134833ae90cfb997345b7f30a12e39d7ef3f7f4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-06.zip"
+        },
+        {
+          "month": "2025-07",
+          "rows": 93,
+          "sha256": "d7627fed7e65bb7e7e93ff84e15d2ff266bc8f27e6da2fd2cce1218f41c0006a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-07.zip"
+        },
+        {
+          "month": "2025-08",
+          "rows": 93,
+          "sha256": "2eaf24372d81dc661beff4aa85d500886f4731a39c0ad9fe734986d112e071cf",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-08.zip"
+        },
+        {
+          "month": "2025-09",
+          "rows": 90,
+          "sha256": "522d0d67a02b1e45593ded74514398206d3eb5ccc664aa14f623ccbfb01c52a7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-09.zip"
+        },
+        {
+          "month": "2025-10",
+          "rows": 93,
+          "sha256": "d54284f17eca19953e322952455d16b722f62f762f134fb29724b7cae0e86182",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-10.zip"
+        },
+        {
+          "month": "2025-11",
+          "rows": 90,
+          "sha256": "d76eff1f4221ab813ba6d31b96e31f396f5f36bb9163474433199d455f92f878",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-11.zip"
+        },
+        {
+          "month": "2025-12",
+          "rows": 93,
+          "sha256": "132c59d77eff23078d132367cabaee44bf4c8ef24d77a385ac33822549d438c4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2025-12.zip"
+        },
+        {
+          "month": "2026-01",
+          "rows": 93,
+          "sha256": "43bf25614a5a0cf31726bd3dc51c0ecd3b1b61069cbd0fa35946ec475f90a6a8",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-01.zip"
+        },
+        {
+          "month": "2026-02",
+          "rows": 84,
+          "sha256": "7628475888e6dfbf14e3135e1a4648e443c68791ae6d7703204328d3ce09d3be",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-02.zip"
+        },
+        {
+          "month": "2026-03",
+          "rows": 93,
+          "sha256": "3cd15eed38933869874b012ad920b3ff82c56f6b1a16d4a4e797b640ed5e979a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-03.zip"
+        },
+        {
+          "month": "2026-04",
+          "rows": 90,
+          "sha256": "877141f878d7156c470da400e11a7eaa8dbca37b9ff8c5b21b991dff25b5aeb3",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-04.zip"
+        },
+        {
+          "month": "2026-05",
+          "rows": 93,
+          "sha256": "580d14b75a7abc7460ff6e5514e2b6ff62a3ab7b7f1e50590c74e9157627474a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-05.zip"
+        },
+        {
+          "month": "2026-06",
+          "rows": 90,
+          "sha256": "457514414a77ba9ddc8be6cdf4815ad6f940fe50cb17eb3ab3bad83707b10e76",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-06.zip"
+        },
+        {
+          "month": "2026-07",
+          "rows": 93,
+          "sha256": "457807f310ffe4ee8bffb1ce567d65016bdf3bc13dd28d6e516758c629701f4d",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-07.zip"
+        },
+        {
+          "month": "2026-08",
+          "rows": 93,
+          "sha256": "02db47b60757d6ed652e23f2c61e670b3668d5f2509709fa9c00db8d334d1d7a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-08.zip"
+        },
+        {
+          "month": "2026-09",
+          "rows": 90,
+          "sha256": "1ea1dac25060a091920530514e95021b2b28b28df75ede62891774c82804bf2a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000SHIBUSDT/1000SHIBUSDT-fundingRate-2026-09.zip"
+        }
+      ]
+    },
+    "PEPEUSDT": {
+      "spot": [
+        {
+          "month": "2023-06",
+          "rows": 8640,
+          "sha256": "b8ecf70a2f7739f9eeded2edf8f8d3b0311e0b20b776ec554a39f81ba22c272d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-07",
+          "rows": 8928,
+          "sha256": "9700fc06829febee16303cbeac316b506d9be03b63d4dd672ca461ea3513fa43",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-08",
+          "rows": 8928,
+          "sha256": "a126fc110f4d5031a65f814209de78c9b9415fd8003ccdb6535b9932029b084b",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-09",
+          "rows": 8640,
+          "sha256": "d2851aab3a679ce82975e57204be8b6c70ee97d340dfd835e2a08d9841542e10",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-10",
+          "rows": 8928,
+          "sha256": "a39377e34f12d2af5b2ebf1602f78d5ba0e013a067fc2fa2f9522258e3fdd895",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-11",
+          "rows": 8640,
+          "sha256": "26be21dfdee7f396dbcf0800285f5d184539267affd09fafdb88a59039d96642",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-12",
+          "rows": 8928,
+          "sha256": "54b5c82526354410771a7aea9c0200de898e813a3b8d72d65193ff594c531a34",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2023-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-01",
+          "rows": 8928,
+          "sha256": "6ef07f80fc2c8e6457ae8b5ab6afa8ee04ee928952e540c55119886b6074838e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-02",
+          "rows": 8352,
+          "sha256": "bfff2ede60e34929a62a3bb1ee89811b23ea7d0aee9b352f20cce7c271b89db9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-03",
+          "rows": 8928,
+          "sha256": "541cd4f4f691cb33bc1fc8191fa27321e26e20bae6abb5a01b5824e0f9db53ae",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-04",
+          "rows": 8640,
+          "sha256": "aabd1ebdb3f48d847f416c317ff34a37c9667a319d6417bbb40f9bb4ef7243f2",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-05",
+          "rows": 8928,
+          "sha256": "359dadbcc7428e2f299dd305636a5d1aad6d293178c8b0ba335836affe6f0154",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-06",
+          "rows": 8640,
+          "sha256": "54e2844987b80d7e1ded28447a1f7c864d2968dc0454522c0aa9f53dbe61a603",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-07",
+          "rows": 8928,
+          "sha256": "c2a12a520650b793d58361fee3a8b1000ec17e9807190e289e91125c2236c02f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-08",
+          "rows": 8928,
+          "sha256": "b29d0f28eee1ccf0cff012301e7a04f3cff9db73ba03498a9a8527e2e3eec276",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-09",
+          "rows": 8640,
+          "sha256": "060454cc4758aeaeb4cbf9307625e7921c8861349848461f10d42088fac39896",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-10",
+          "rows": 8928,
+          "sha256": "889c64c98166fe15a69ad3f2d37c3ccb4bd1a7acd5a667a2c7fabd5651d7ed92",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-11",
+          "rows": 8640,
+          "sha256": "cf86d186f0a66e4e3c497788c85205d931cc53df764eefa19476d8c68933d23c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-12",
+          "rows": 8928,
+          "sha256": "bf98c05c46e3c4b9cc20760936ecfa6f0a1540ee1e8c07160be96c8e9d343bb1",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2024-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-01",
+          "rows": 8928,
+          "sha256": "a81b87d61c13086403c2ca9c8f81490583da26551a6b9d39f62a65a19a600b4d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-02",
+          "rows": 8064,
+          "sha256": "5260cef83ac6ed6caaa4f679fc49ad10b8589559a08f26f1867c3b049e551f15",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-03",
+          "rows": 8928,
+          "sha256": "4d3428faa50a72eff4de7ea15fe15192111f104ea3846e9f4741e93ef1f6639a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-04",
+          "rows": 8640,
+          "sha256": "ddc1e44752cbab4f9f32517c3c48cdc500f8c0f956ea8554ef7ef7565d40b08c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-05",
+          "rows": 8928,
+          "sha256": "7c318796a7bf954473897a482d0ef120914a0c7165871129568bf75b8d5c3afd",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-06",
+          "rows": 8640,
+          "sha256": "59b48473f12f93078a105d8ea47cc7230dda0ceb246e7e321396403111cb585a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-07",
+          "rows": 8928,
+          "sha256": "490a1275aed322278b7df0373079392edf331ea177848a06896711bb6b9acf15",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-08",
+          "rows": 8928,
+          "sha256": "118aaae347be14034b5aea392dd8e29401b65731607a7c9e94870b9b38d9c93e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-09",
+          "rows": 8640,
+          "sha256": "831752e61e2c3e89b623c204707e59bc23dee9469dd86172be8bb02c551136cc",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-10",
+          "rows": 8928,
+          "sha256": "bb26c82173a7ebb1ea15edd7b120bb76634b6f2a3fcc94cb0fcb974f58899e31",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-11",
+          "rows": 8640,
+          "sha256": "63729f750975b0cc5ea835563905a893d262454666e9c42b75d10148516d068b",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-12",
+          "rows": 8928,
+          "sha256": "b8b001f2e42b58665c957b609086675d283688dbccc24aecb883ad54c51922d6",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2025-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-01",
+          "rows": 8928,
+          "sha256": "36c4a91c3ae67284cee66dc8ea52e69f8468ccec83d5f9a6e353a47edcfd965c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-02",
+          "rows": 8064,
+          "sha256": "26fc14ba347f9aeb5fa4f4e02237b145712d3cfc83bf5497986da523c3058cf7",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-03",
+          "rows": 8928,
+          "sha256": "45baf22b154183b7f3c8e62be174338d21503c04e5b0994dde669865bc753317",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-04",
+          "rows": 8640,
+          "sha256": "635193fdaf0f2f6c0f1a925a5685da76258fe761b488dddbdd206af02ac888f5",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-05",
+          "rows": 8928,
+          "sha256": "28a5813dd1ce12d3d4252602d04581e19d3a7cecb35d8fc2390e1ceb7c78473d",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-06",
+          "rows": 8640,
+          "sha256": "bb582cd091fae414b3e97076049f0ea158d082735d12b221358c6d301a5df147",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-07",
+          "rows": 8928,
+          "sha256": "4c0774422e360d9c1d292065fd0ee32929c4dab14bb1e2018f7ef85414655050",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-08",
+          "rows": 8928,
+          "sha256": "e51e9ecb6a4b05cb679f7f1f63695bb0ba4fa692f85a113be9fb4d864fd7735f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-09",
+          "rows": 8640,
+          "sha256": "973d7c6cc103fbb49d2ec6c3f19876acd66c51f36c928a18e32daa6751f811f6",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEUSDT/5m/PEPEUSDT-5m-2026-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        }
+      ],
+      "funding": [
+        {
+          "month": "2023-06",
+          "rows": 90,
+          "sha256": "714a8d9816e03e33cff87215f0502b29d129b2da52ce1d72615699f29ef713b8",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-06.zip"
+        },
+        {
+          "month": "2023-07",
+          "rows": 93,
+          "sha256": "2d276fa017189112cbbc9e7fbb9278ca67b2cbebfbe05059b5c9d51e558b46b5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-07.zip"
+        },
+        {
+          "month": "2023-08",
+          "rows": 93,
+          "sha256": "6ef12bbac60df138f32af7fa88373949889490413145d00ae4ced84cf769d5ff",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-08.zip"
+        },
+        {
+          "month": "2023-09",
+          "rows": 90,
+          "sha256": "b16e8a8921cb81dcd1e3923fe96f641440b10dd18a8bb25209fddca896d7282e",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-09.zip"
+        },
+        {
+          "month": "2023-10",
+          "rows": 93,
+          "sha256": "20fd6ef6f31e686beb6b5e1e00918d7efc8c0589598b477bf805be121e66ce9b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-10.zip"
+        },
+        {
+          "month": "2023-11",
+          "rows": 90,
+          "sha256": "9198a2b28bfb00a8bc6dc56c6b096596a25a8893ee45dce7bb2cd85506510249",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-11.zip"
+        },
+        {
+          "month": "2023-12",
+          "rows": 93,
+          "sha256": "961700c7d1757ef2397d811a7d4dcb5022784a1a357f9ff0ba0a88077afb5302",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2023-12.zip"
+        },
+        {
+          "month": "2024-01",
+          "rows": 93,
+          "sha256": "03c74f28229b936013962f887e1ab4876c510537bd3bc5f46e3bc2348e44a89a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-01.zip"
+        },
+        {
+          "month": "2024-02",
+          "rows": 87,
+          "sha256": "efd6e4c38706b53a12b3529aae7ccf4032f6515aa1d37709d6b3f18a6e5f8adf",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-02.zip"
+        },
+        {
+          "month": "2024-03",
+          "rows": 93,
+          "sha256": "fbe5a313b040f4438d96826dd18a1c366a068a13969800f331e14b1423dcbed5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-03.zip"
+        },
+        {
+          "month": "2024-04",
+          "rows": 90,
+          "sha256": "af87592c95e6329c7db33182120ed601317fd46d4e99dad10993d7e1a9567a87",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-04.zip"
+        },
+        {
+          "month": "2024-05",
+          "rows": 93,
+          "sha256": "9c474e01062b422732fde94573598ab8915e7096065714c80ffd71472e55d09a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-05.zip"
+        },
+        {
+          "month": "2024-06",
+          "rows": 90,
+          "sha256": "ce701bd5df2772d43a3113faf32c292b4f276a7d79b69ca8bcba98fc2155aab5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-06.zip"
+        },
+        {
+          "month": "2024-07",
+          "rows": 93,
+          "sha256": "2885a5ba95686912ae299629a6544cd778ae8cb4e8ff86450145d739e8695d81",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-07.zip"
+        },
+        {
+          "month": "2024-08",
+          "rows": 93,
+          "sha256": "81a3ddef92e951d51993c3cf657fe3ac3054738e6ad239ffca7967d678625d6a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-08.zip"
+        },
+        {
+          "month": "2024-09",
+          "rows": 90,
+          "sha256": "aa0584345c3d4d1787fae62896f16fa0fe20a83ca5bf96fa5cd639691451fc10",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-09.zip"
+        },
+        {
+          "month": "2024-10",
+          "rows": 93,
+          "sha256": "912b273783d28ff5b0fd48202bd20fc789067dea81ef664d3070e232c91c786b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-10.zip"
+        },
+        {
+          "month": "2024-11",
+          "rows": 90,
+          "sha256": "e7d3b06592bb396862de40d7faa1060f362a4f63fc0ec643d657cdcea403c6c6",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-11.zip"
+        },
+        {
+          "month": "2024-12",
+          "rows": 93,
+          "sha256": "e0048589937679c4f2a02082491f7f8de7e9fc67634974ea472e1e773e04d0c1",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2024-12.zip"
+        },
+        {
+          "month": "2025-01",
+          "rows": 93,
+          "sha256": "87a8234fc9cb97cc82300f9cc3d77cc8bba30b68135abe8df01204e8ebd932ec",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-01.zip"
+        },
+        {
+          "month": "2025-02",
+          "rows": 84,
+          "sha256": "5d94dc6552959d63e470129efcaf9a7897c0c08e6f72e449d61aac02c45fb7c1",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-02.zip"
+        },
+        {
+          "month": "2025-03",
+          "rows": 93,
+          "sha256": "8e80606ec4ebfbc3249d4f8f6925e55fb4f3f6e0c9ed2e6c08a6e2a4582291ff",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-03.zip"
+        },
+        {
+          "month": "2025-04",
+          "rows": 90,
+          "sha256": "5e5757237c922fcee6b0847d6d7bf2143581e8490948fca941e1d39f6d98d1c9",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-04.zip"
+        },
+        {
+          "month": "2025-05",
+          "rows": 93,
+          "sha256": "7cdf992f065ce796c391fc275554adfa85cb1f07bc9abd39210657dfbee876e4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-05.zip"
+        },
+        {
+          "month": "2025-06",
+          "rows": 90,
+          "sha256": "e0319c7a1e71e990d56a665942b43827f7a3d105bc3cdb57767e2f1c75da5a97",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-06.zip"
+        },
+        {
+          "month": "2025-07",
+          "rows": 93,
+          "sha256": "472fadc7490ae705688e66eec1efb4c2a453227f02cd90fe94ca047595620687",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-07.zip"
+        },
+        {
+          "month": "2025-08",
+          "rows": 93,
+          "sha256": "45ea002083e71ba4a1ff6fdacd121bc19bc94176d393f021f129b4bdaa3d61c0",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-08.zip"
+        },
+        {
+          "month": "2025-09",
+          "rows": 90,
+          "sha256": "5e1a9441246fcaca04a20c40f24c3f8f8706de38f060256b30109fb4566e671b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-09.zip"
+        },
+        {
+          "month": "2025-10",
+          "rows": 93,
+          "sha256": "333e6526887ec16ddf65b41c3b8fa355024e32afcb0ed5a2a7dbb579fdfcff0a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-10.zip"
+        },
+        {
+          "month": "2025-11",
+          "rows": 90,
+          "sha256": "54b31a20b76511bfec8cbaeef5773aa1ba6f12611a2086aa9a4badae21a9f2cd",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-11.zip"
+        },
+        {
+          "month": "2025-12",
+          "rows": 93,
+          "sha256": "b7d8f32fda3bdc351e18463212b3a2279726f886264eebb3646047fa22f04cf9",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2025-12.zip"
+        },
+        {
+          "month": "2026-01",
+          "rows": 93,
+          "sha256": "996428ccdca6cab277c5f894ded3622bf10ea4ec2eaa97e232319bb7304e694c",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-01.zip"
+        },
+        {
+          "month": "2026-02",
+          "rows": 84,
+          "sha256": "afd586a297e5841ef45132aab491be7efba7bbe366de81086318c7dba5e004be",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-02.zip"
+        },
+        {
+          "month": "2026-03",
+          "rows": 93,
+          "sha256": "fb2db278f76150be0da5e968a9e41fe009569dd6be25146bf6f99c2e36882252",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-03.zip"
+        },
+        {
+          "month": "2026-04",
+          "rows": 90,
+          "sha256": "67d1995f6a2b5170ac7823b92ce9b4fb0ed6c7c3337aa567bbd582e68d0c8802",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-04.zip"
+        },
+        {
+          "month": "2026-05",
+          "rows": 93,
+          "sha256": "a926a86a73eb373e920052bbc0c86103dc659b481f3e080fb512912c82ac0493",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-05.zip"
+        },
+        {
+          "month": "2026-06",
+          "rows": 90,
+          "sha256": "a4092d042af1b65d7e5ee77806c811b4c950ddead1962fe34743358197773840",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-06.zip"
+        },
+        {
+          "month": "2026-07",
+          "rows": 93,
+          "sha256": "cc2d99bbc288699d451da1f593f44f42671515e355e43fb657cfdd1a8bcfa02b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-07.zip"
+        },
+        {
+          "month": "2026-08",
+          "rows": 93,
+          "sha256": "8e424c0f5dcb7d719e193cf64d4c21c44cfbb1f75cbd4307f319d3fc929bd720",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-08.zip"
+        },
+        {
+          "month": "2026-09",
+          "rows": 90,
+          "sha256": "99885bccd7df96cf3a0325173af8db8ec434cb15c3d00bf7cf53550a27b0a821",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000PEPEUSDT/1000PEPEUSDT-fundingRate-2026-09.zip"
+        }
+      ]
+    },
+    "FLOKIUSDT": {
+      "spot": [
+        {
+          "month": "2023-06",
+          "rows": 8640,
+          "sha256": "2030583073020d01740859e30382b75f0282056a3757abcc5a3bb228f06ce2e8",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-07",
+          "rows": 8928,
+          "sha256": "3d3bd09ba502af5ad0d30ffb0de412d06fd02733d9502075c98d4698db9c3c84",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-08",
+          "rows": 8928,
+          "sha256": "a27ceae41dd4c3b652c947406502d391a11e8ef048b72b1c9ce4104509d28213",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-09",
+          "rows": 8640,
+          "sha256": "1a3777250d477bfc072ca7917e3f9b96480d982640e15fc55280f1f2f7a6f987",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-10",
+          "rows": 8928,
+          "sha256": "72270857cc3b8db96cb1735b238aa6c4c4fec38f939503f377b57ff9384f1cde",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-11",
+          "rows": 8640,
+          "sha256": "909b6b9368b5c446c8d4d51b725e80b61443f86611162846d722b3c5345d5b4e",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2023-12",
+          "rows": 8928,
+          "sha256": "5438ff787687a8c785480dc3507fb0c5e257ea945f625c2baec16cdf8a660a0f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2023-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-01",
+          "rows": 8928,
+          "sha256": "06c8fe15aa21c7932284a9c961b192b878382ed9bc57db2640ba5a8713a99b6b",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-02",
+          "rows": 8352,
+          "sha256": "354be0d52f2731be8ed50699764d8f2a2aa440747f0a6ce38e0482dfe2106e66",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-03",
+          "rows": 8928,
+          "sha256": "335c64f5dff58ba503f7a346024d5c7110ed26c9b6e19776ea9f9adb4a45e2c0",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-04",
+          "rows": 8640,
+          "sha256": "4c04947cd086c8de3fd695ae2fee304292e3758b2c8cb063149a202061049dc3",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-05",
+          "rows": 8928,
+          "sha256": "09cab2f8102e30c73355e6ac4af15cbe309618a6c59609c249ffd98097fbf9af",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-06",
+          "rows": 8640,
+          "sha256": "005d4b01a8d7a83a6901d810d73c00be2752d976a43192c0d9d96b323210ed3b",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-07",
+          "rows": 8928,
+          "sha256": "2ee41db15172838fb337e67365121f4ccee982b84fc003484a2cbb2045dbbda4",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-08",
+          "rows": 8928,
+          "sha256": "f1d86b83cef54ca3b118ffbd279ae2f4d79851ca7e8cd2fb8613a81e9860a3ef",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-09",
+          "rows": 8640,
+          "sha256": "187f71a8a554d273d6c45cd38ca721c1bccb36382ccf1542b00064f78dc87e33",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-10",
+          "rows": 8928,
+          "sha256": "dcf30e23ed368ff39e8528f2d3f06db006e0ce1920eaa8229c604736946ee2db",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-11",
+          "rows": 8640,
+          "sha256": "2d3241daa37bdf35aa58e2ce556b34704e78201834235e49045c7c1367776915",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2024-12",
+          "rows": 8928,
+          "sha256": "bdb6a04d3b474f96a26220621b6d44dbe71a5314d6bf9368f886a61eba4ec511",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2024-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-01",
+          "rows": 8928,
+          "sha256": "f75a24727fd88a6f7985dc51e239006b760f14bc878f489c10938bca129e20b9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-02",
+          "rows": 8064,
+          "sha256": "921b61a18381d54b9853fba90354acca8de2d7f5f85fa1802e6974a1fa58fa8f",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-03",
+          "rows": 8928,
+          "sha256": "c659f3f35b4e3e3e56b2b83993e15f58656df1c96c76edeccf428ba895e62490",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-04",
+          "rows": 8640,
+          "sha256": "5a6a5aa6293c0a6fe911c7f54fa9b3103f22f12d89c0d5098c68f0cf2186e9c7",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-05",
+          "rows": 8928,
+          "sha256": "6b9ac9425da4928cd3ebc1bdb7799a5e94bac90ea44e6f990b7a3169b942d825",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-06",
+          "rows": 8640,
+          "sha256": "958be39c012214af72566f2a88f3fe74c31d9a8ed4642c042cb1c3729e322e4a",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-07",
+          "rows": 8928,
+          "sha256": "340da464e26090a680e7b63b256936a0afab681d1087776fe7c0cea4a06dcebe",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-08",
+          "rows": 8928,
+          "sha256": "1e282442ef9452b07e101e89485cf7e699ae0c499ac40ad6868351f943357bcd",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-09",
+          "rows": 8640,
+          "sha256": "f1e8c1d4894b06a8d02cb7b8b26dd1dbcef9b8f647224afb608384f7c3a15e7c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-10",
+          "rows": 8928,
+          "sha256": "9c250c7989381d78eb2b7f1c17726d64be2aee49f36937b640f920afcc82af93",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-10.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-11",
+          "rows": 8640,
+          "sha256": "249908db181c0fa9d0909ec3cd3b842138dfde54713ced0c746f6b3b58d767e0",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-11.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2025-12",
+          "rows": 8928,
+          "sha256": "9d39706d3e056d5dfbc3de022cd69da3ec41cd0783c22940e20e522f93162d81",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2025-12.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-01",
+          "rows": 8928,
+          "sha256": "edd7f824d813216899e4cbb54a914d621575a77e98749850e84be6e6e0ff805c",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-01.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-02",
+          "rows": 8064,
+          "sha256": "21f95cb4974d81bee58b138c396dece40874bc3486d9eb17d95d4bfaafde9660",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-02.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-03",
+          "rows": 8928,
+          "sha256": "d6402e5c05e25fc77da0c6ed8b19725d483dcd1eecd7f708252920cf98700527",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-03.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-04",
+          "rows": 8640,
+          "sha256": "4fcf57f50cce98fccbfe6affb3878000f38b5d5c05aabac8f1f141f7092eb907",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-04.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-05",
+          "rows": 8928,
+          "sha256": "120e091c49719357bbe2371fd4aeb56e59fe017865871ac17b671747f1d41b04",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-05.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-06",
+          "rows": 8640,
+          "sha256": "bcb5454a2cf4c03050b3ea5a927f927a1a6a8a63fa2740c97716be0863b4dbe9",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-06.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-07",
+          "rows": 8928,
+          "sha256": "84655270e2658f89275c1f1820f2ee2d78b33e87fb157c6eaf7af961f80278ea",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-07.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-08",
+          "rows": 8928,
+          "sha256": "ee18159848da44e578a9a77b7f86bd1ad4190e6d7bcb05f29ad09a6bbac6e879",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-08.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        },
+        {
+          "month": "2026-09",
+          "rows": 8640,
+          "sha256": "f627c72d8fed7ca61e75c17242b1806cc478a31fc165c59e93430eeadd28ec86",
+          "url": "https://data.binance.vision/data/spot/monthly/klines/FLOKIUSDT/5m/FLOKIUSDT-5m-2026-09.zip",
+          "incomplete_candles_dropped": 0,
+          "gaps": 0
+        }
+      ],
+      "funding": [
+        {
+          "month": "2023-06",
+          "rows": 90,
+          "sha256": "5d06a5a7e0ee91472799a9824f68f941af966489fb57ee56a12cf483f86919ad",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-06.zip"
+        },
+        {
+          "month": "2023-07",
+          "rows": 93,
+          "sha256": "5e9f06bfe41871dbde3e8c7eee083181c5d92131154d1a54b0cab11705d4c651",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-07.zip"
+        },
+        {
+          "month": "2023-08",
+          "rows": 93,
+          "sha256": "b8e22346235d9b87580f7327a7a898e35e5e02ab28fa40d135bed1604c3a097b",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-08.zip"
+        },
+        {
+          "month": "2023-09",
+          "rows": 90,
+          "sha256": "bf17b5754047e9fe8079a4a72e28afb4d966575c19347e3498697d2c1de5302f",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-09.zip"
+        },
+        {
+          "month": "2023-10",
+          "rows": 93,
+          "sha256": "023f41a4b51319f051e664529914d5b80b31568cce2ebe024643eb2568c55ee3",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-10.zip"
+        },
+        {
+          "month": "2023-11",
+          "rows": 90,
+          "sha256": "808a140045914fb3034340e8d6bae21363ab98010ddb0971eb780f6fd6d455b2",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-11.zip"
+        },
+        {
+          "month": "2023-12",
+          "rows": 93,
+          "sha256": "cc854fe00bfd6d47cbbaccee515d800c79567c68ee559c0b5f83a9421c9677de",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2023-12.zip"
+        },
+        {
+          "month": "2024-01",
+          "rows": 93,
+          "sha256": "85cc2a9c94ed83cdfeb8279c91f028a01e5ef1c54c0e9b6606386a28b4f2db00",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-01.zip"
+        },
+        {
+          "month": "2024-02",
+          "rows": 87,
+          "sha256": "5ef54ceaf3927844b7f93afe72f5b8786463454c9a63edc3487a950157af3296",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-02.zip"
+        },
+        {
+          "month": "2024-03",
+          "rows": 93,
+          "sha256": "124ed6f1ed54fc1bed1311632468462d7ff3b8c25cc87e73a124043b712fa56f",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-03.zip"
+        },
+        {
+          "month": "2024-04",
+          "rows": 90,
+          "sha256": "ab1513080b7c19ed7fc1c8cf6f38f9d5d67107e2b9aadb199e77b5583c80336f",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-04.zip"
+        },
+        {
+          "month": "2024-05",
+          "rows": 93,
+          "sha256": "b7c183b93cc2e15eaf03ab041ac4394a9c09f10f6d25d3488796cd3f3db741b9",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-05.zip"
+        },
+        {
+          "month": "2024-06",
+          "rows": 90,
+          "sha256": "4ce37233560aa80532347e54beeb36f8aaaa918add3c9a54d6e23e761a8cc149",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-06.zip"
+        },
+        {
+          "month": "2024-07",
+          "rows": 93,
+          "sha256": "c600675e09b7542bf7ae9538b4a7b384ce2911748f7b5034e53ef30d046bfe4e",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-07.zip"
+        },
+        {
+          "month": "2024-08",
+          "rows": 93,
+          "sha256": "9296ab8d68303093092765e863e30df1f65f1376d9ec663e1cb96ca26983a26a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-08.zip"
+        },
+        {
+          "month": "2024-09",
+          "rows": 90,
+          "sha256": "1e2f4573cc25ab6312c946548e9aea3d76cb2708447c0afee8dd254b8eb0260d",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-09.zip"
+        },
+        {
+          "month": "2024-10",
+          "rows": 93,
+          "sha256": "3e9855b8309c3609e48b104b500af9c6e85db9d8ec55a3b3da278e22f4668216",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-10.zip"
+        },
+        {
+          "month": "2024-11",
+          "rows": 90,
+          "sha256": "c5eb616f0471df98035b86f1cff71ca1a4df9f53d7c38998ff5a732de08d84ac",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-11.zip"
+        },
+        {
+          "month": "2024-12",
+          "rows": 93,
+          "sha256": "d21dd21e59e2a68b66900680d7cdda6db0af4a654f229eb2ccd559461aa75a20",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2024-12.zip"
+        },
+        {
+          "month": "2025-01",
+          "rows": 93,
+          "sha256": "713b03781b4f7edad0e301893c3678b984314d9c69e818aeaeaa6d489f5b3a0c",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-01.zip"
+        },
+        {
+          "month": "2025-02",
+          "rows": 84,
+          "sha256": "1b23f0a70f4e5b393ccf192c51863209bcdaf70e4aee8dba240225a6ecbe1d27",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-02.zip"
+        },
+        {
+          "month": "2025-03",
+          "rows": 93,
+          "sha256": "b1926571b3dd212bd8a1a3a8b575b0c16a02af07886ef4d2a238974aaa813dc3",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-03.zip"
+        },
+        {
+          "month": "2025-04",
+          "rows": 90,
+          "sha256": "b5d4d328a8ccb8463f7f511e307bf45be22250fa67ef8623f1c854a9737348b7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-04.zip"
+        },
+        {
+          "month": "2025-05",
+          "rows": 93,
+          "sha256": "774896ad6c2b03bd38748378adb95b905e2f73f491d79b5b1a9c5d7e246ccbc1",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-05.zip"
+        },
+        {
+          "month": "2025-06",
+          "rows": 90,
+          "sha256": "7a6c4261f871a6b186d5449649f1fd08c6ed928cf80c597f8b1055e80531bec0",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-06.zip"
+        },
+        {
+          "month": "2025-07",
+          "rows": 93,
+          "sha256": "9099eb60f3d4ce3b60116a660f09f0bb9f9dd3619af455eaebd7d8ed1c8acca7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-07.zip"
+        },
+        {
+          "month": "2025-08",
+          "rows": 93,
+          "sha256": "0a0c7889d91a8657f2a5f7731f811506eba5125da42186491577e84b28b270d4",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-08.zip"
+        },
+        {
+          "month": "2025-09",
+          "rows": 90,
+          "sha256": "2f7f33645d6464a493a79423b9d16daa4153fad79203bbd500a17e5c12e73fcf",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-09.zip"
+        },
+        {
+          "month": "2025-10",
+          "rows": 93,
+          "sha256": "9919d098946b51480caa1d4e20718d785045db3242143e95b15aada13f891a63",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-10.zip"
+        },
+        {
+          "month": "2025-11",
+          "rows": 90,
+          "sha256": "e5325eb77f6945ffdbe5b1e34d5e6c5c4edb5d9316e1ed452774a9005271668d",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-11.zip"
+        },
+        {
+          "month": "2025-12",
+          "rows": 93,
+          "sha256": "4edaea5f004fd6fdc8770d59be1db8c1d740ec41e23154be0bf6cd3bf05df9ae",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2025-12.zip"
+        },
+        {
+          "month": "2026-01",
+          "rows": 93,
+          "sha256": "007b6b41289c181616da901299677b47436eabc6e823cb10753f088faf26d2b5",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-01.zip"
+        },
+        {
+          "month": "2026-02",
+          "rows": 84,
+          "sha256": "50f81b40d6540bc481be04a651e5efbf14b305a905fcf47ab0f3fa7995616a61",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-02.zip"
+        },
+        {
+          "month": "2026-03",
+          "rows": 93,
+          "sha256": "879b9269dff7a4ce069f575e34e9216f611309bc9fd473993f69bbb6d2db64b8",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-03.zip"
+        },
+        {
+          "month": "2026-04",
+          "rows": 90,
+          "sha256": "bafb8cfe4cb21484fa4572f61637b4d1db0130ad1f2f703acdca5df5eea3ca4a",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-04.zip"
+        },
+        {
+          "month": "2026-05",
+          "rows": 93,
+          "sha256": "c104005020a9da4ece382d15a8fccf6bd1c1d0fe224494318bfd75cbacf1ba76",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-05.zip"
+        },
+        {
+          "month": "2026-06",
+          "rows": 90,
+          "sha256": "7cd5d466a95627e404007f5c68680936a8345e3b78a8818235b7a3899bb9c578",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-06.zip"
+        },
+        {
+          "month": "2026-07",
+          "rows": 93,
+          "sha256": "ce520b1d4db9ae074ebe7ea392467cc0a8f84ddd6c30ca997cced59151981654",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-07.zip"
+        },
+        {
+          "month": "2026-08",
+          "rows": 93,
+          "sha256": "a35e4c2021f8d63810fa5f80a4025f24ea40eb31ac0927445c652dc01fe18bdd",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-08.zip"
+        },
+        {
+          "month": "2026-09",
+          "rows": 90,
+          "sha256": "f7ad10f62b7d85ec68728c518f9d8d981ce5531d592b0cff333b01b09c5858c7",
+          "url": "https://data.binance.vision/data/futures/um/monthly/fundingRate/1000FLOKIUSDT/1000FLOKIUSDT-fundingRate-2026-09.zip"
+        }
+      ]
+    }
+  }
+}
