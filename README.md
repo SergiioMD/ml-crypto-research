@@ -2,7 +2,7 @@
 
 ## The question
 
-Is there an operable edge in crypto markets once realistic costs are accounted for? I
+Is there an operable edge in crypto markets(crypto markets are chosen as the data beacuase they are easy to get information from) once realistic costs are accounted for? I
 tested this on three kinds of data, from tick-level order books to on-chain swaps, and
 tried to make it as hard as possible to fool myself: costs in every simulation, temporal
 validation with purging, test periods held back until the model was frozen, and one study
